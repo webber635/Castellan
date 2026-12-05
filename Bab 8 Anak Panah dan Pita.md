@@ -5,7 +5,7 @@ Langit sudah memerah ketika Neoth meninggalkan barak. Kepalanya masih penuh angk
 
 Dentingan tali busur menghentikan langkahnya.
 
-Bunyinya datang dari area panahan, teratur seperti tetes air. Satu denting, satu hentakan tumpul. Di sana berdiri seseorang bertubuh kecil dan ramping, berambut panjang yang dikuncir tinggi, dengan wajah cantik yang disepuh cahaya senja. Di hadapannya berjajar empat boneka latihan. Bagian tengah tiap sasaran sudah begitu sesak oleh anak panah sampai gagangnya mekar seperti seikat jerami.
+Bunyinya datang dari area panahan, teratur seperti tetes air. Satu denting, satu hentakan tumpul. Di sana berdiri seseorang bertubuh kecil dan ramping, tingginya menurut taksiran Neoth hanya sekitar 150 sentimeter, berambut panjang yang dikuncir tinggi, dengan wajah cantik yang disepuh cahaya senja. Di hadapannya berjajar empat boneka latihan. Bagian tengah tiap sasaran sudah begitu sesak oleh anak panah sampai gagangnya mekar seperti seikat jerami.
 
 Orang itu menarik empat anak panah sekaligus dari tanah dan menjepitnya di sela jari. Empat denting menyusul, nyaris menjadi satu bunyi. Keempat boneka tersentak bergantian. Anak panah terakhir membelah gagang yang sudah lebih dulu tertancap.
 
