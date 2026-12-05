@@ -11,7 +11,7 @@ Neoth baru saja menceritakan pertemuannya dengan Corswain di perpustakaan, terma
 
 Tyberos tertawa begitu keras hingga beberapa orang di meja sebelah menoleh.
 
-"Hahaha! Jadi kamu sudah bertemu Swain? Dia gagah bukan?"
+"Hahaha! Jadi kau sudah bertemu Swain? Dia gagah bukan?"
 
 Neoth menghela napas sambil mengangkat gelasnya.
 
