@@ -72,6 +72,7 @@ Neoth dipanggil dari dunia modern ke dunia sihir berpenghuni banyak ras oleh ker
 ## Catatan penulisan
 
 - Beri subjudul di setiap awal sub cerita, termasuk pembuka bab.
+- gunakan gaya penulisan seperti karya sastra pada umumnya.
 
 ## Ringkasan per bab
 
