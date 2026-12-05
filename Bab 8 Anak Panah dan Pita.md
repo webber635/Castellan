@@ -1,5 +1,4 @@
 
-
 ## Dentingan di Ujung Lapangan
 
 Langit sudah memerah ketika Neoth meninggalkan barak. Kepalanya masih penuh angka: harga tapal, harga zirah, harga menambal tembok yang bisa dilewati kambing. Di sela angka-angka itu berdiri raksasa bermata besi dengan busur sebesar tiang gerbang, yang belum mau pergi sejak siang.
@@ -28,7 +27,7 @@ Neoth bersandar pada pagar kayu, merasa sedikit tersanjung. "Latihannya hebat. T
 
 Tali busur ditarik sampai menyentuh pipi.
 
-"Mohon maaf, tapi aku laki-laki. Sudah dewasa pula."
+"Mohon maaf, tapi aku laki-laki."
 
 _Tak._ Tepat di tengah.
 
@@ -46,9 +45,9 @@ Dari nadanya, kebiasaan itu bukan kebiasaan yang ia sukai.
 
 Raksasa bermata besi itu retak dari kepala sampai kaki, lalu runtuh berkeping-keping. Neoth menunggu seseorang yang lebih besar muncul dari balik gudang dan mengaku sebagai Corswain yang asli. Tidak ada yang muncul.
 
-"Corswain yang... Kastil Bulan? Tali lonceng?"
+"Corswain yang... Luna Wolves?"
 
-"Talinya tebal. Tidak sulit."
+"Ya."
 
 Ia berjalan mencabuti anak panah. Salah satu boneka tertancap begitu dalam sampai Neoth, yang ingin menebus kesalahan, menawarkan bantuan. Ia menarik dengan satu tangan, lalu dua, lalu sambil menjejakkan kaki. Anak panah itu tidak bergerak. Corswain mencabutnya dengan dua jari tanpa berhenti berjalan.
 
@@ -82,7 +81,7 @@ Neoth duduk. Beberapa halaman berlalu sebelum rasa ingin tahunya menang. "Kalau 
 
 Pintu berderit. "Corswain! Aku menemukan pita baru!"
 
-Dalam sekejap kursinya kosong. Tidak ada bunyi langkah, bahkan lilin pun tidak bergoyang. Neoth baru memahami sebagian dari Kastil Bulan.
+Dalam sekejap kursinya kosong. Tidak ada bunyi langkah, bahkan lilin pun tidak bergoyang. Neoth baru memahami mengapa orang ini seorang Luna Wolves.
 
 Castellan Aira, putri tunggal Raja, muncul membawa segenggam pita, dengan jarum pentul berderet di kerah dan noda kapur jahit di pipi. Neoth beberapa kali melihatnya di sisi ayahnya, selalu tegak dan diam. Yang ini berbeda sama sekali.
 
