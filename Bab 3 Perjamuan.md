@@ -1,3 +1,5 @@
+## Semua Lilin Menyala
+
 Sehari sebelum tenggat Neoth habis, undangan bercap raja tiba di setiap rumah di bukit.
 
 Sore harinya, semua lilin di aula istana menyala. Pim memandanginya dengan mulut terbuka. "Tuan tahu berapa harganya?"
