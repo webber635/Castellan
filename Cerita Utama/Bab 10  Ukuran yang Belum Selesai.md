@@ -461,7 +461,7 @@ Corswain menatapnya beberapa saat.
 
 Corswain berpikir sejenak.
 
-“Berinteraksi dengan prajurit lain.”
+“Berinteraksi dengan para prajurit.”
 
 Neoth mengangguk pelan. “Karena mereka menggodamu?”
 
