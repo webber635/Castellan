@@ -1,3 +1,5 @@
+## Memutar Harta
+
 Setelah para benalu disingkirkan, Neoth menggelar rapat bersama Raja dan para menteri.
 
 "Berkat efisiensi yang kita lakukan, kas kembali terisi, dan kita punya cukup harta untuk membayar upeti tahun ini."
