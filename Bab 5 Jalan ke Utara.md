@@ -1,3 +1,5 @@
+## Mencari Pembeli
+
 "Selanjutnya, kita cari pembeli," kata Neoth.
 
 "Tapi siapa yang mau beli?" tanya menteri tertua.
