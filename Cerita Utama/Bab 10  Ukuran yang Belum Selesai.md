@@ -343,7 +343,7 @@ Saat Neoth hendak pulang, ia melihat Corswain berdiri di dekat pintu bengkel.
 
 Rambut panjangnya diikat seperti biasa. Ia mengenakan pakaian sederhana, dengan sebuah buku terselip di bawah lengannya.
 
-“Swain?” panggil Neoth.
+“Corswain?” panggil Neoth.
 
 Corswain menoleh.
 
