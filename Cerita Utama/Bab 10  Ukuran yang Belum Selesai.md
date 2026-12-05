@@ -409,8 +409,6 @@ Neoth sempat ragu. Ia tidak ingin memulai percakapan dengan cara yang membuat Co
 
 Wajah Corswain tidak berubah.
 
-Namun, Neoth merasa ada sesuatu yang sedikit berbeda pada tatapannya.
-
 “Apa yang dia ceritakan?”
 
 “Bahwa kau pernah menyamar sebagai pelayan dan pekerja dapur dalam beberapa misi.”
@@ -421,200 +419,66 @@ Namun, Neoth merasa ada sesuatu yang sedikit berbeda pada tatapannya.
 
 Corswain mengangguk.
 
-Neoth menggaruk dagunya.
+“Dan aku tidak menyukainya,” ucapnya.
 
-“Aku ingin menawarkan sesuatu. Kalau kau tertarik, aku bisa membantumu berlatih beberapa kebiasaan orang yang bekerja sebagai pelayan. Cara membawa barang, berbicara, dan berinteraksi dengan orang lain tanpa menarik perhatian.”
+Ia menghela napas pendek, seolah mengingat sesuatu yang tidak menyenangkan.
 
-Corswain diam.
+“Banyak prajurit menggodaku saat menyamar. Aku berusaha keras menahan amarah.”
 
-Neoth segera melanjutkan.
+“T-tapi itu efektif, kan?” Neoth masih berusaha.
 
-“Tentu saja, kau tidak harus melakukannya. Aku hanya berpikir mungkin ada beberapa hal yang bisa kita latih. Aku pernah hidup di dunia yang berbeda, dan ada beberapa kebiasaan sosial yang mungkin berguna.”
+“Memang iya. Bisa dibilang keberhasilan kami di Kastil Bulan karena penyamaran itu.”
 
-“Seperti apa?”
+Corswain menutup bukunya.
 
-“Misalnya, bagaimana seseorang bersikap ketika sedang tidak ingin diperhatikan. Atau bagaimana cara terlihat sibuk tanpa benar-benar menarik perhatian orang.”
+“Terus terang saja, apa yang Anda inginkan?”
 
-Corswain memiringkan kepala sedikit.
-
-“Kau sedang mengajariku cara menjadi pelayan?”
-
-“Kalau kau menyebutnya begitu, kedengarannya memang aneh.”
-
-“Memang aneh.”
+Ia menatap ke arah Neoth.
 
 Neoth menghela napas.
 
-“Tyberos yang mengusulkan.”
+“Baiklah. Jenderal Tyberos menyukai taktik penyamaranmu dan memintaku mengajarimu agar lebih baik lagi.”
 
-Corswain menatapnya beberapa detik.
+“Ah, orang tua itu. Dia pasti hanya ingin mempermalukanku.”
 
-“Tentu saja.”
+Neoth sedikit gelisah.
 
-Ada jeda singkat.
+“Tapi, jika ini menyangkut misi, bisa dipertimbangkan.”
 
-“Jenderal itu punya terlalu banyak waktu luang,” lanjut Corswain.
+Neoth mengangguk cepat.
 
-“Aku mulai menyadari hal yang sama.”
+“Tentu. Aku juga berpikir ini sebaiknya dianggap sebagai persiapan militer, bukan sekadar latihan aneh.”
+
+Corswain menatapnya beberapa saat.
+
+“Kalau begitu, apa yang ingin Anda ajarkan?”
+
+“Belum kupikirkan semuanya. Aku perlu tahu dulu bagaimana biasanya kau menyamar dan bagian mana yang paling sulit.”
+
+“Bagian paling sulit?”
+
+“Misalnya, cara berbicara, bergerak, atau berinteraksi dengan orang-orang yang kau temui.”
+
+Corswain berpikir sejenak.
+
+“Berinteraksi dengan prajurit lain.”
+
+Neoth mengangguk pelan. “Karena mereka menggodamu?”
+
+“Karena mereka terlalu banyak bicara.”
+
+Neoth hampir tersenyum, tetapi mengurungkannya.
+
+“Baik. Kita mulai dari sana.”
 
 Corswain membuka kembali bukunya.
 
-“Aku akan memikirkannya.”
+“Aku akan mempertimbangkannya. Tapi jangan berharap aku mengenakan pakaian yang tidak nyaman.”
 
-Neoth mengangguk. “Itu saja yang kuminta.”
+“Tidak ada yang memintamu memakai korset.”
 
-Ia tidak mendesak lebih jauh.
+“Bagus.”
 
-Sebelum Neoth sempat pergi, Corswain kembali bicara.
+Neoth merasa percakapan itu berjalan lebih baik daripada dugaannya.
 
-“Namun, ada satu hal.”
-
-Neoth menoleh.
-
-“Jika kau ingin mengajariku cara menjadi pelayan, kau harus tahu dulu bagaimana seorang pelayan bekerja.”
-
-Neoth mengangguk perlahan.
-
-“Masuk akal.”
-
-“Besok pagi, ikut aku ke dapur.”
-
-Neoth terdiam.
-
-“Untuk apa?”
-
-“Melihat pekerjaan mereka.”
-
-“Bukankah kau bisa menjelaskannya?”
-
-“Bisa. Tapi kau tidak akan mengerti hanya dari penjelasan.”
-
-Corswain kembali membaca.
-
-Neoth menatapnya sejenak, lalu menghela napas panjang.
-
-“Baiklah.”
-
----
-
-### 5. Sebuah Pelajaran
-
-Keesokan paginya, Neoth berdiri di dapur istana dengan celemek yang terlalu besar.
-
-Ia tidak tahu bagaimana benda itu bisa sampai di tangannya. Ia juga tidak tahu mengapa Pim, yang berdiri di sebelahnya, terlihat begitu menikmati keadaan tersebut.
-
-Corswain berdiri di depan mereka dengan pakaian sederhana dan ekspresi datar.
-
-“Pertama,” katanya, “jangan berdiri di tengah jalan.”
-
-Neoth bergeser ke samping.
-
-“Kedua, jangan menghalangi orang yang membawa air panas.”
-
-Neoth mundur satu langkah.
-
-“Ketiga, jika seseorang memanggilmu, jangan langsung menoleh seperti prajurit yang mendengar aba-aba.”
-
-Neoth menoleh kepada Corswain.
-
-Corswain memandangnya.
-
-“Seperti itu.”
-
-Pim menutup mulutnya, berusaha menahan tawa.
-
-Neoth menunjuknya.
-
-“Kau juga ikut belajar.”
-
-“Saya?”
-
-“Kau yang tertawa.”
-
-Corswain menyerahkan sebuah keranjang kosong kepada Neoth.
-
-“Bawa ini ke meja persiapan.”
-
-Neoth menerima keranjang itu.
-
-“Isinya apa?”
-
-“Tidak ada.”
-
-“Kalau begitu kenapa harus dibawa?”
-
-“Karena kau sedang belajar.”
-
-Neoth memandang keranjang kosong tersebut, lalu berjalan ke meja yang ditunjuk.
-
-Seorang juru masak lewat sambil membawa panci besar. Neoth segera menyingkir, tetapi justru bergerak ke arah seorang pelayan lain yang membawa nampan.
-
-Ia berhenti mendadak.
-
-Nampan itu bergoyang.
-
-Beberapa sendok berjatuhan ke lantai.
-
-Dapur mendadak sunyi.
-
-Neoth menatap sendok-sendok tersebut.
-
-Corswain menatap Neoth.
-
-Pim menatap lantai.
-
-“Jangan bergerak,” kata Corswain.
-
-Neoth membeku.
-
-Corswain mengambil dua sendok dari lantai, lalu membantu pelayan itu menata kembali nampannya.
-
-“Maaf,” kata Neoth kepada pelayan tersebut.
-
-Pelayan itu mengangguk dan melanjutkan pekerjaannya.
-
-Corswain kembali berdiri di depan Neoth.
-
-“Kau terlalu banyak memperhatikan semua orang sekaligus.”
-
-“Aku hanya berusaha tidak menghalangi.”
-
-“Justru karena itu kau menghalangi.”
-
-Neoth memandang dapur yang kembali sibuk.
-
-Orang-orang bergerak ke segala arah. Ada yang mengambil bahan, ada yang membersihkan meja, ada yang membawa panci, dan ada yang memanggil rekannya dari ujung ruangan.
-
-Tidak seorang pun terlihat sedang memikirkan bagaimana caranya agar tidak diperhatikan.
-
-Mereka hanya bekerja.
-
-Neoth mulai memahami maksud Corswain.
-
-“Jadi, aku harus terlihat seperti orang yang memang punya pekerjaan di sini?”
-
-Corswain mengangguk.
-
-“Jangan berpura-pura menjadi seseorang yang tidak tahu apa yang sedang dilakukannya.”
-
-Neoth melihat keranjang kosong di tangannya.
-
-“Kurasa itu nasihat yang cukup berguna.”
-
-“Bagus. Sekarang bawa keranjang itu ke gudang bahan.”
-
-“Isinya masih kosong.”
-
-“Di sana ada kentang.”
-
-Neoth menatap Corswain.
-
-Corswain membalas tatapannya tanpa ekspresi.
-
-Pim akhirnya tertawa.
-
-Neoth menghela napas, lalu berjalan menuju gudang.
-
-Hari itu, Menteri Keuangan Castellan belajar membawa kentang.
-
-Dan untuk pertama kalinya sejak datang ke dunia itu, ia merasa ada pekerjaan yang mungkin lebih melelahkan daripada menghitung pajak.
+Setidaknya, Corswain belum menembaknya dengan anak panah.
