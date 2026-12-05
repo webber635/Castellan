@@ -229,7 +229,7 @@ Kemudian ia memandang Aira.
 
 Lalu kembali memandang gaun itu.
 
-Sejak kapan ada di sana? gumamnya dalam hati.
+*Sejak kapan ada di sana?* gumamnya dalam hati.
 
 Neoth yang berdiri tidak jauh dari mereka memperhatikan perubahan ekspresi Corswain. Untuk pertama kalinya pagi itu, pemanah tersebut tampak benar-benar kehilangan kata-kata.
 
