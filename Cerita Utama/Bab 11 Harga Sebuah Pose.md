@@ -211,7 +211,7 @@ Ketika keluar, ia mengambil buku kecilnya dari meja.
 
 "Sudah semua, kan? Aku pergi dulu."
 
-## Pakaian keempat 
+## Pakaian Keempat 
 
 Corswain baru saja melangkah ketika Aira bergerak cepat dan memegang tangannya.
 
