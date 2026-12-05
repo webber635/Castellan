@@ -1,3 +1,4 @@
+
 ## Buku Kas
 
 Neoth membuka buku kas pertama, membacanya sampai habis, lalu membacanya lagi dengan harapan ia salah lihat. Ia tidak salah lihat.

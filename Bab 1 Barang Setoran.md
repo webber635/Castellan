@@ -1,3 +1,4 @@
+
 ## Mutu Baik
 
 Hal terakhir yang ia ingat dari dunianya adalah hal yang sama sekali tidak penting: lampu layar, secangkir kopi yang sudah dingin, dan deretan angka yang belum selesai ia periksa. Ia mengusap mata. Ketika tangannya turun, mejanya sudah tidak ada.

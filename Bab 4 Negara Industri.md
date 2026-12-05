@@ -1,3 +1,4 @@
+
 ## Memutar Harta
 
 Setelah para benalu disingkirkan, Neoth menggelar rapat bersama Raja dan para menteri.

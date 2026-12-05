@@ -1,3 +1,4 @@
+
 ## Rak Ketiga
 
 Sepulang dari utara, pesanan menumpuk, dan Neoth sadar setiap gerobak yang berangkat membawa keuntungan sekaligus perhatian. Sebelum bertemu para jenderal, ia ingin tahu sendiri apa yang bisa melindungi gerobak-gerobak itu. Sehari sebelum rapat, ia pergi ke perpustakaan istana mencari catatan perang lama.

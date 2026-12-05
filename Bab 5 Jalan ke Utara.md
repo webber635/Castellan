@@ -1,3 +1,4 @@
+
 ## Mencari Pembeli
 
 "Selanjutnya, kita cari pembeli," kata Neoth.

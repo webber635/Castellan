@@ -1,3 +1,4 @@
+
 ## Bangku Pincang
 
 Tyberos pulang membawa pesanan. Ia meninggalkan empat prajurit dan satu nasihat: "Jangan jilat besi."
