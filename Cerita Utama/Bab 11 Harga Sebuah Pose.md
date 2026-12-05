@@ -349,4 +349,4 @@ Wajahnya berubah muram.
 
 Ia menunduk sedikit, lalu meringkuk seolah ingin menghilang dari pandangan semua orang.
 
-"Ini memalukan," ucapnya sedikit sedih.
+"Ini memalukan," ucapnya.
