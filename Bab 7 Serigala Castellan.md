@@ -53,9 +53,11 @@ Hadrik melirik Tyberos. Tyberos mengangguk sekali. Itu cukup.
 
 "Sebelumnya saya melihat Jenderal Tyberos sangat percaya diri soal kemampuan tempur kita," kata Neoth sambil menarik kursi. "Ada yang bisa menjelaskan alasannya?"
 
-"Ceritanya panjang." Hadrik bangkit dengan lutut berderak dan berdiri di depan peta. Telapak tangannya yang lebar menyapu seluruh garis pudar itu. "Dulu semua ini Castellan. Negeri kita kaya dari menyewakan prajurit bayaran. Kalau seorang raja menyewa seratus orang kita, musuhnya biasanya mengirim utusan damai sebelum kita selesai mendirikan tenda."
+"Ceritanya panjang." Hadrik bangkit dengan lutut berderak dan berdiri di depan peta. Telapak tangannya yang lebar menyapu seluruh garis pudar itu. "Dulu semua ini Castellan. Jangan bayangkan kami lahir sebagai prajurit hebat. Leluhur kami petani, penggembala, dan pemburu. Sialnya, ladang mereka berbatasan langsung dengan kerajaan ras lain."
 
-"Lalu perang antar ras pecah," sambung Selwyn. Senyum santainya hilang. "Perbatasan kita bersentuhan langsung dengan kerajaan ras lawan. Ratusan tahun, Menteri. Kakek dari kakekku bertempur di sungai yang sama dengan cucunya. Kami tidak belajar perang dari buku. Kami belajar dari musuh yang lebih kuat, lebih cepat, atau berumur lebih panjang daripada kami. Yang lambat belajar tidak sempat punya anak."
+"Lalu perang antar ras pecah," sambung Selwyn. Senyum santainya hilang. "Kitalah yang pertama kena. Di tahun-tahun awal kita kalah, Menteri. Berkali-kali. Desa terbakar, barisan bubar sebelum sempat merapat. Musuh kami lebih kuat, lebih cepat, atau berumur lebih panjang. Tapi di belakang kami ada rumah sendiri, jadi tidak ada tempat untuk lari. Kami bangkit, mengingat apa yang membunuh kami kemarin, lalu mencari cara membalasnya."
+
+"Ratusan tahun begitu," kata Hadrik. "Kakek dari kakekku bertempur di sungai yang sama dengan cucunya. Yang lambat belajar tidak sempat punya anak. Sedikit demi sedikit, garis depan berhenti mundur. Lalu mulai maju." Jarinya berhenti di garis terluar. "Ketika kerajaan-kerajaan manusia lain melihat apa yang bisa dilakukan prajurit kami, mereka datang membawa peti. Dari situlah negeri ini kaya, dari menyewakan prajurit bayaran. Kalau seorang raja menyewa seratus orang kita, musuhnya biasanya mengirim utusan damai sebelum kita selesai mendirikan tenda."
 
 Neoth memandangi hamparan bekas wilayah itu, lalu bercak kecil berwarna di tengahnya. "Lalu apa yang terjadi?"
 
