@@ -1,6 +1,5 @@
-Bab 11 — Harga Sebuah Pose
 
-Model untuk Pakaian Anak-Anak
+## Model untuk Pakaian Anak-Anak
 
 Bengkel pagi itu lebih ramai daripada biasanya.
 
@@ -136,7 +135,7 @@ Aira mengambil pakaian berikutnya.
 
 "Kalau begitu, kita lanjut."
 
-Satu Lagi, dan Satu Lagi
+## Satu Lagi, dan Satu Lagi
 
 Pakaian kedua adalah kemeja berwarna biru gelap dengan celana panjang yang dibuat dari kain tebal. Potongannya lebih sederhana daripada mantel, tetapi memiliki jahitan tambahan di bagian siku dan lutut.
 
@@ -212,7 +211,7 @@ Ketika keluar, ia mengambil buku kecilnya dari meja.
 
 "Sudah semua, kan? Aku pergi dulu."
 
-Kejutan Sang Putri
+## Pakaian keempat 
 
 Corswain baru saja melangkah ketika Aira bergerak cepat dan memegang tangannya.
 
