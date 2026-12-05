@@ -1,3 +1,5 @@
+## Buku Kas
+
 Neoth membuka buku kas pertama, membacanya sampai habis, lalu membacanya lagi dengan harapan ia salah lihat. Ia tidak salah lihat.
 
 Pada hari keempat, lantai kamarnya sudah tidak kelihatan. Pim, yang entah sejak kapan merangkap jadi asistennya, melangkahi tumpukan buku sambil membawa sup.
