@@ -223,4 +223,4 @@ Neoth hanya bisa menghela napas.
 
 Ia mulai curiga bahwa bekerja sama dengan para jenderal ternyata jauh lebih berbahaya daripada memeriksa buku kas mereka.
 
-Dan entah bagaimana, kali ini ia baru saja menerima tugas untuk mengajari pemanah terhebat Castellan cara menjadi pelayan yang baik.
+Dan entah bagaimana, kali ini ia baru saja menerima tugas untuk mengajari pemanah terhebat Castellan cara menyamar yang baik.
