@@ -266,7 +266,7 @@ Gerakan tangan Aira berhenti seketika. "Selama ini orang-orang di istana hanya m
 
 "Tentu saja tidak. Seorang perancang busana selalu membutuhkan model tetap. Empat musim dalam setahun, masing-masing tiga pilihan warna."
 
-Corswain duduk kembali di kursinya dengan bahu merosot lemas. "Seharusnya saya tadi diam saja tidak usah bertanya."
+Corswain duduk kembali di kursinya dengan bahu merosot lemas. "Seharusnya saya tadi diam saja."
 
 "Menjadi model peragaan itu adalah pekerjaan profesional," sela Neoth menengahi. "Ada upah bayaran yang jelas untuk setiap sesi, dan Anda berhak menolak jika tidak sesuai. Sedangkan mengenai izin menggunakan perpustakaan ini, biar saya yang mengurusnya langsung lewat Yang Mulia Raja, bebas tanpa syarat apa pun."
 
