@@ -396,7 +396,7 @@ Corswain melirik mantel kerja yang masih dikenakan oleh Pim di sudut ruangan, la
 
 "Kurang lebih begitulah."
 
-"Apakah aku juga harus ikut memakainya hari ini?"
+"Apakah saya juga harus ikut memakainya hari ini?"
 
 "Tidak untuk hari ini."
 
@@ -436,7 +436,7 @@ Raut wajah Corswain sama sekali tidak berubah. "Apa saja yang sudah diceritakan 
 
 "Dan bahwa penyamaranmu itu selalu berhasil dengan sangat baik."
 
-Corswain mengangguk pelan. "Dan aku sama sekali tidak menyukai tugas itu," ucapnya datar. Ia mengembuskan napas pendek, seolah sedang mengingat kembali sebuah kenangan yang sangat tidak menyenangkan. "Banyak prajurit musuh yang bersikap kurang ajar dan menggodaku saat aku menyamar. Aku harus berusaha keras menahan amarah agar tidak langsung mematahkan leher mereka di tempat."
+Corswain mengangguk pelan. "Dan saya sama sekali tidak menyukai tugas itu," ucapnya datar. Ia mengembuskan napas pendek, seolah sedang mengingat kembali sebuah kenangan yang sangat tidak menyenangkan. "Banyak prajurit musuh yang bersikap kurang ajar dan menggoda saya saat saya menyamar. saya harus berusaha keras menahan amarah agar tidak langsung mematahkan leher mereka di tempat."
 
 "T-tapi taktik itu terbukti sangat efektif, bukan?" Neoth masih berusaha mencari celah.
 
@@ -450,7 +450,7 @@ Neoth sedikit gelisah melihat reaksi dingin tersebut. Namun, sebelum ia sempat m
 
 Neoth mengangguk cepat dengan penuh semangat. "Tentu saja! Aku juga berpikir latihan ini sebaiknya dianggap sebagai bagian dari persiapan strategi militer, bukan sekadar latihan aneh-aneh."
 
-Corswain menatap wajah Neoth dengan tatapan menilai selama beberapa saat. "Kalau begitu, hal apa saja yang rencananya ingin Anda ajarkan kepadaku?"
+Corswain menatap wajah Neoth dengan tatapan menilai selama beberapa saat. "Kalau begitu, hal apa saja yang rencananya ingin Anda ajarkan kepada saya?"
 
 "Terus terang, belum kupikirkan semuanya secara rinci. Aku perlu tahu terlebih dahulu bagaimana caramu menyamar selama ini dan bagian mana yang terasa paling sulit untuk dilakukan."
 
