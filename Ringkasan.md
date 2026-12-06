@@ -96,10 +96,13 @@ Neoth dipanggil dari dunia modern ke dunia sihir berpenghuni banyak ras oleh ker
 - Untuk tahun peristiwa gunakan frasa "sekitar 9 tahun lalu" dan "sekitar 4 tahun lalu".
 - Tinggi Corswain (sekitar 150 cm) hanya dimasukkan jika cocok.
 - Teknologi produksi senjata boleh disesuaikan Claude agar masuk akal.
+- Dialog menyesuaikan situasi. Di acara resmi (sidang, perjamuan, perundingan dengan utusan atau ratu) tokoh berbicara formal. Di tempat kerja atau saat berdua (bengkel, perpustakaan, bar, ruang kerja) tokoh berbicara akrab dan non formal, misalnya Aira dan Neoth di bengkel. Register boleh berpindah dalam satu bab, dan perpindahan itu bisa dipakai sebagai humor atau penanda kedekatan.
+- Dialog dibuat ringkas dan terdengar seperti orang bicara. Kalimat panjang dan baku hanya untuk suasana resmi atau penjelasan teknis. Pada bab-bab awal dan masa perkenalan antar tokoh, dialog yang agak kaku masih wajar, tetapi makin akrab hubungannya, makin pendek dan santai ucapannya.
+- Contoh: di bengkel, "Apakah Tuan Putri bersedia menjadi perancang busana resmi di bengkel kerajaan?" lebih cocok menjadi "Tuan Putri mau jadi perancang resmi bengkel?" atau "Kau mau jadi perancang resmi bengkel?" bila sudah akrab.
 
 ### Kata ganti dan panggilan (agar konsisten)
 
-Aturan umum: "aku/kau" untuk situasi akrab atau atasan ke bawahan, "saya/Anda" untuk situasi resmi atau hormat. Tokoh bisa berpindah register sesuai suasana, misalnya Neoth memakai "Anda" kepada Tyberos di rapat resmi dan "kau" saat berdua.
+Aturan umum: "aku/kau" untuk situasi akrab, non formal, atau atasan ke bawahan; "saya/Anda" untuk acara resmi atau saat belum akrab. Contoh: Aira dan Neoth memakai "aku/kau" di bengkel, tetapi kembali ke "Tuan Putri/Anda" dan "saya" di sidang atau perjamuan. Tokoh bisa berpindah register sesuai suasana, misalnya Neoth memakai "Anda" kepada Tyberos di rapat resmi dan "kau" saat berdua.
 
 |Tokoh|Menyebut diri|Menyapa lawan bicara|Catatan|
 |:--|:--|:--|:--|
