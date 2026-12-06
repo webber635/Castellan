@@ -2,7 +2,7 @@
 
 Sepulang dari utara, pesanan dari Tundreos mulai menumpuk di meja kerja, dan Neoth sadar betul bahwa setiap gerobak yang berangkat tidak hanya membawa keuntungan, tetapi juga mengundang perhatian dari kerajaan tetangga. Sebelum menggelar rapat dengan para jenderal, ia ingin memahami sendiri kekuatan apa yang sebenarnya bisa melindungi jalur dagang Castellan. Sehari sebelum pertemuan itu, ia melangkah masuk ke perpustakaan istana untuk mencari catatan sejarah perang lama.
 
-Perpustakaan itu sunyi, luas, dan berbau kertas tua yang berdebu. Catatan perang yang ia temukan ternyata banyak yang hilang dan bolong di sana-sini. Satu jilid buku bahkan melompat begitu saja dari bab berjudul *Pasukan Musuh Berkumpul* langsung ke bab *Perayaan Kemenangan*.
+Perpustakaan itu sunyi, luas, dan berbau kertas tua yang berdebu. Catatan perang yang ia temukan ternyata banyak yang hilang dan bolong di sana-sini. Satu jilid buku bahkan melompat begitu saja dari bab berjudul _Pasukan Musuh Berkumpul_ langsung ke bab _Perayaan Kemenangan_.
 
 Di antara rak buku ketiga yang tinggi, seseorang yang mengenakan gaun biru pucat sedang berjinjit, berusaha meraih sebuah buku tebal di rak atas. Dari potongan rambut hingga pita yang menghiasi pakaiannya, ia tampak persis seperti seorang putri bangsawan.
 
@@ -12,7 +12,7 @@ Di antara rak buku ketiga yang tinggi, seseorang yang mengenakan gaun biru pucat
 
 Mereka akhirnya duduk di meja yang sama, sebab hanya satu meja besar di dekat jendela yang terkena cahaya matahari sore. Orang itu membaca lembaran bukunya tanpa banyak bergerak, begitu sunyi dan tenang sampai Neoth dua kali lupa bahwa ada orang lain di seberangnya. Ketika embusan angin dari jendela menerbangkan lembaran catatan Neoth, sehelai kertas sudah terjepit rapi di antara dua jari orang itu bahkan sebelum Neoth sempat menoleh.
 
-"Refleks yang luar biasa cepat."
+"Refleks yang cepat sekali."
 
 "Kertasnya saja yang terbang lambat."
 
@@ -42,7 +42,7 @@ Hanya suara serutan kayu dari pisau Ysolde yang menjawab perkataannya.
 
 "Terakhir kali ada pejabat istana berpakaian halus datang kemari meminta data pasukan," kata Hadrik dengan suara berat dan pelan, "separuh anggaran pertahanan kami lenyap entah ke mana."
 
-Neoth meletakkan ketiga buku kasnya di atas meja dan mendorongnya meluncur ke seberang. "Kalau begitu, silakan kalian baca catatan milik saya terlebih dahulu. Semuanya terbuka. Termasuk rincian gaji saya sendiri."
+Neoth meletakkan ketiga buku kasnya di atas meja dan mendorongnya meluncur ke seberang. "Kalau begitu, silakan baca catatan milik saya terlebih dahulu. Semuanya terbuka. Termasuk rincian gaji saya sendiri."
 
 Hadrik menarik buku teratas dan membuka halaman pertamanya. Ia membaca cukup lama, telunjuk kanannya yang bengkok menelusuri baris demi baris angka dengan teliti. Alis kelabunya terangkat sedikit di satu bagian. "Gajimu kecil sekali untuk ukuran menteri."
 
@@ -76,7 +76,7 @@ Piala logam tebal di genggaman tangan Tyberos mulai penyok tertekan jemarinya.
 
 "Kami kalah. Sebagai hukumannya, kami diwajibkan membayar upeti tahunan yang mencekik leher, dan jumlah pasukan aktif kami dibatasi secara ketat—sekadar cukup untuk menjaga pagar rumah sendiri. Sementara orang-orang yang menyebabkan kehancuran itu pulang dengan tenang ke bukit dan menyalakan lilin pesta setiap malam." Tyberos meletakkan piala yang bentuknya sudah tidak lagi bundar itu ke atas meja. "Itulah alasan mengapa aku sangat membenci mereka."
 
-Neoth seketika teringat lingkaran sihir di ruang bawah tanah, goresan pena juru tulis yang memeriksa giginya, dan kata *upeti*. Selama ini ia mengira nasib malang yang nyaris menimpanya hanyalah akibat kas kerajaan yang dikorupsi. Ternyata ia berdiri tepat di ujung sebuah rantai sejarah yang panjang, dan mata rantai pertamanya ditempa oleh sembilan orang yang namanya ia bacakan di malam perjamuan.
+Neoth seketika teringat lingkaran sihir di ruang bawah tanah, goresan pena juru tulis yang memeriksa giginya, dan kata _upeti_. Selama ini ia mengira nasib malang yang nyaris menimpanya hanyalah akibat kas kerajaan yang dikorupsi. Ternyata ia berdiri tepat di ujung sebuah rantai sejarah yang panjang, dan mata rantai pertamanya ditempa oleh sembilan orang yang namanya ia bacakan di malam perjamuan.
 
 ## Serigala di Kastil Bulan
 
@@ -84,7 +84,7 @@ Neoth seketika teringat lingkaran sihir di ruang bawah tanah, goresan pena juru 
 
 Ketiga panglima lain di meja itu tidak tersenyum mendengar nama tersebut. Mereka hanya duduk sedikit lebih tegak dari sebelumnya.
 
-"Aku jadi semakin bingung," aku Neoth.
+"Saya jadi semakin bingung," aku Neoth.
 
 "Baiklah, dengarkan baik-baik dan jangan sampai tertidur." Tyberos bangkit berdiri dan menancapkan sebilah pisau belati tepat pada peta, mengenai sebuah simbol benteng di atas tonjolan wilayah yang menjorok ke perbatasan tetangga. "Kastil Bulan. Di penghujung perang empat tahun lalu, beberapa kerajaan tetangga mencium bau darah dan berniat mencaplok sisa wilayah kita. Pasukan utama mereka berkumpul di benteng itu. Temboknya dibangun dari batu putih melengkung, berdiri kokoh di atas tebing curam. Saat itu kami sudah dikhianati dari dalam, dihina, dan dikepung. Malam itu kami melampiaskan seluruh kemarahan kami. Kastil yang dianggap mustahil ditembus itu tunduk hanya dalam waktu lima jam, oleh seribu prajurit yang kupimpin sendiri."
 
@@ -104,13 +104,13 @@ Neoth baru menyadari bahwa ujung pena bulunya sudah lama berhenti bergerak. Tint
 
 "Corswain." Nada bicara Tyberos berubah serius, tanpa ada jejak gurauan sedikit pun. "Dialah kunci kemenangan malam itu. Pemanah terhebat yang pernah dimiliki kerajaan ini. Setiap anak panahnya jatuh tepat di titik yang ia inginkan. Dan jika jarak musuh terlalu dekat untuk menggunakan busur, situasinya justru jauh lebih buruk bagi lawannya, karena ia juga ahli pertarungan jarak dekat dan pembunuh yang mematikan. Suatu saat nanti kau pasti akan bertemu dengannya."
 
-Di dalam kepala Neoth langsung tergambar sesosok prajurit raksasa penuh bekas luka sayatan pedang, bermata sedingin baja, dengan busur raksasa sebesar tiang gerbang kota. Ia memutuskan dalam hati bahwa *suatu saat* itu sebaiknya datang selambat mungkin.
+Di dalam kepala Neoth langsung tergambar sesosok prajurit raksasa penuh bekas luka sayatan pedang, bermata sedingin baja, dengan busur raksasa sebesar tiang gerbang kota. Ia memutuskan dalam hati bahwa _suatu saat_ itu sebaiknya datang selambat mungkin.
 
 "Lalu dari mana asal nama Luna Wolves itu?" tanya Neoth lagi.
 
 Selwyn yang tertawa lebih dulu, disusul senyum tipis di wajah Ysolde.
 
-"Menjelang berakhirnya pengepungan," cerita Tyberos, "komandan tertinggi kastil itu mengirim surat menyerah kepada Raja kita. Tulisannya begitu gemetar ketakutan sampai juru baca istana harus mengulanginya dua kali. Isinya berbunyi: *'Kami menyerah, tolong tarik kembali serigala-serigalamu.'* Serigala yang mengamuk di Kastil Bulan. Sejak malam itulah nama Luna Wolves menempel pada unit kami." Tyberos mencabut kembali belatinya dari peta. "Tapi terus terang, surat itu sangat menyebalkan. Komandan pengecut itu menghentikan pertarungan tepat saat anak buahku sedang mulai menikmatinya."
+"Menjelang berakhirnya pengepungan," cerita Tyberos, "komandan tertinggi kastil itu mengirim surat menyerah kepada Raja kita. Tulisannya begitu gemetar ketakutan sampai juru baca istana harus mengulanginya dua kali. Isinya berbunyi: _'Kami menyerah, tolong tarik kembali serigala-serigalamu.'_ Serigala yang mengamuk di Kastil Bulan. Sejak malam itulah nama Luna Wolves menempel pada unit kami." Tyberos mencabut kembali belatinya dari peta. "Tapi terus terang, surat itu sangat menyebalkan. Komandan pengecut itu menghentikan pertarungan tepat saat anak buahku sedang mulai menikmatinya."
 
 Tidak seorang pun di meja rapat itu tampak menganggap ucapan sang jenderal sebagai lelucon.
 
@@ -140,7 +140,7 @@ Ketiga panglima itu saling pandang, barangkali merasa heran karena seorang pejab
 
 Ketika para jenderal mulai bangkit berdiri untuk bubar, Hadrik mendorong buku-buku kas milik Neoth kembali ke seberang meja. Telapak tangannya yang kasar menahan sampul buku itu sesaat.
 
-"Bulan depan," kata jenderal tua itu datar, "bawa lagi buku-buku ini ke kemari."
+"Bulan depan," kata jenderal tua itu datar, "bawa lagi buku-buku ini kemari."
 
 Di luar ruang strategi, matahari senja sudah condong ke barat, dan bayangan tembok timur yang retak itu jatuh memanjang melintasi lapangan latihan.
 
@@ -174,7 +174,7 @@ Tali busur di tangan orang itu ditarik penuh hingga menyentuh sudut pipinya.
 
 "Mohon maaf sebelumnya, Menteri, tetapi saya adalah seorang laki-laki."
 
-*Tak.* Anak panah itu melesat dan menancap tepat di titik tengah sasaran.
+_Tak._ Anak panah itu melesat dan menancap tepat di titik tengah sasaran.
 
 Neoth membuka mulutnya, lalu menutupnya kembali tanpa suara. Ia buru-buru memeriksa ulang seluruh ingatannya tentang pita biru, lipatan gaun, dan bulu mata lentik yang menunduk tenang di atas buku pembuatan tembikar kemarin. Tidak satu pun potongan ingatan itu membantu menyelamatkan harga dirinya saat ini.
 
@@ -218,7 +218,7 @@ Seluruh susunan kalimat permintaan maaf di kepala Neoth buyar seketika. "Soal ke
 
 "Simpan saja untuk keperluan lain." Corswain membalik halaman bukunya dengan tenang, lalu mendorong kursi kayu di seberang meja menggunakan ujung kakinya.
 
-Neoth menarik kursi itu dan duduk. Beberapa halaman buku berlalu dalam keheningan sebelum rasa ingin tahunya akhirnya menang. "Kalau kau memang tidak suka disangka sebagai perempuan, lalu kenapa kau terus mengenakan pakaian seperti itu?"
+Neoth menarik kursi itu dan duduk. Beberapa halaman buku berlalu dalam keheningan sebelum rasa ingin tahunya akhirnya menang. "Kalau kau memang tidak suka disangka perempuan, kenapa terus pakai baju seperti itu?"
 
 "Ini bagian dari perjanjian dengan Putri Aira. Saya diizinkan bebas membaca koleksi buku di perpustakaan istana ini, dengan syarat saya harus bersedia menjadi boneka rias untuk mencoba gaun-gaun rancangannya. Jujur saja, saya sendiri juga tidak menyukai perjanjian ini."
 
@@ -226,7 +226,7 @@ Neoth menarik kursi itu dan duduk. Beberapa halaman buku berlalu dalam keheninga
 
 Pintu kayu perpustakaan berderit terbuka. "Corswain! Aku baru saja menemukan pita sutra warna baru!"
 
-Dalam sekejap mata, kursi di seberang Neoth sudah kosong melompong. Tidak terdengar bunyi langkah kaki sedikit pun, bahkan nyala api lilin di atas meja pun tidak bergoyang terkena angin gerakan. Neoth baru benar-benar memahami saat itu mengapa pemuda ini dijuluki sebagai salah satu serigala paling mematikan dari *Luna Wolves*.
+Dalam sekejap mata, kursi di seberang Neoth sudah kosong melompong. Tidak terdengar bunyi langkah kaki sedikit pun, bahkan nyala api lilin di atas meja pun tidak bergoyang terkena angin gerakan. Neoth baru benar-benar memahami saat itu mengapa pemuda ini dijuluki sebagai salah satu serigala paling mematikan dari _Luna Wolves_.
 
 Castellan Aira, putri tunggal Raja Bron, melangkah masuk membawa segenggam pita warna-warni, dengan beberapa jarum pentul tersemat rapi di kerah bajunya dan noda putih kapur jahit menempel di pipi kirinya. Neoth sudah beberapa kali melihat sang putri berdiri di sisi singgasana ayahnya dalam sidang istana, selalu bersikap tegak dan diam seribu bahasa. Gadis yang berdiri di hadapannya sekarang terasa seperti orang yang berbeda sama sekali.
 
@@ -246,17 +246,17 @@ Dari balik rak buku yang tinggi, Corswain melangkah keluar sambil mengembuskan n
 
 Sementara Aira sibuk melilitkan pita baru di pinggang gaun yang dikenakan Corswain, Neoth mengamati detail lipatan dan kelim jahitan pada gaun tersebut dengan saksama. "Berapa banyak biaya kas istana yang terpakai untuk membuat semua gaun ini?"
 
-"Waspada sekali Anda, Menteri. Nol keping. Semuanya adalah gaun-gaun lama milik saya dan mendiang Nenek. Saya bongkar dan permak ulang dengan tangan saya sendiri."
+"Waspada sekali Anda, Menteri. Nol keping. Semuanya gaun lama milik saya dan mendiang Nenek. Saya bongkar dan permak ulang sendiri."
 
-Neoth mendekat dan membalik sedikit ujung lengan gaun itu. Jahitan di bagian bahunya dilipat ganda dengan sangat rapi, dan pola potongannya jatuh pas membungkus tubuh Corswain yang ukurannya jauh berbeda dari tubuh pemilik aslinya. Maren pasti akan menyukai kerapian ini. Sementara Oswin di utara sana pasti akan marah karena diam-diam mengaguminya. "Apakah Tuan Putri bersedia menjadi perancang busana resmi di bengkel kerajaan?"
+Neoth mendekat dan membalik sedikit ujung lengan gaun itu. Jahitan di bagian bahunya dilipat ganda dengan sangat rapi, dan pola potongannya jatuh pas membungkus tubuh Corswain yang ukurannya jauh berbeda dari tubuh pemilik aslinya. Maren pasti akan menyukai kerapian ini. Sementara Oswin di utara sana pasti akan marah karena diam-diam mengaguminya. "Tuan Putri mau jadi perancang busana resmi di bengkel kerajaan?"
 
 Gerakan tangan Aira berhenti seketika. "Selama ini orang-orang di istana hanya menyebut kegiatan saya sebagai main boneka."
 
 "Saya menyebutnya komoditas bernilai jual tinggi."
 
-"Pilihan kata yang terdengar buruk sekali," komentarnya, meskipun kedua sudut bibirnya terangkat naik menahan senyum. "Apakah saya akan digaji seperti pekerja lainnya?"
+"Pilihan kata yang buruk sekali," komentarnya, meskipun kedua sudut bibirnya terangkat naik menahan senyum. "Saya akan digaji seperti pekerja lain?"
 
-"Anda akan digaji sesuai standar, dan setiap rancangan Anda berhak ditolak oleh Maren jika dianggap tidak layak produksi."
+"Anda akan digaji sesuai standar, dan Maren berhak menolak rancangan Anda jika tidak layak produksi."
 
 "Berani sekali syaratnya." Aira tampak sangat bersemangat mendengar tantangan itu.
 
@@ -264,32 +264,32 @@ Gerakan tangan Aira berhenti seketika. "Selama ini orang-orang di istana hanya m
 
 "Kalau Tuan Putri mulai bekerja secara resmi di bengkel," tanya Corswain datar, "apakah itu berarti perjanjian konyol kita di sini selesai?"
 
-"Tentu saja tidak. Seorang perancang busana selalu membutuhkan model tetap. Empat musim dalam setahun, masing-masing tiga pilihan warna."
+"Tentu saja tidak. Perancang busana selalu butuh model tetap. Empat musim dalam setahun, masing-masing tiga warna."
 
 Corswain duduk kembali di kursinya dengan bahu merosot lemas. "Seharusnya saya tadi diam saja."
 
-"Menjadi model peragaan itu adalah pekerjaan profesional," sela Neoth menengahi. "Ada upah bayaran yang jelas untuk setiap sesi, dan Anda berhak menolak jika tidak sesuai. Sedangkan mengenai izin menggunakan perpustakaan ini, biar saya yang mengurusnya langsung lewat Yang Mulia Raja, bebas tanpa syarat apa pun."
+"Menjadi model peragaan itu pekerjaan profesional," sela Neoth menengahi. "Ada upahnya untuk setiap sesi, dan kau berhak menolak kalau tidak sesuai. Soal izin perpustakaan ini, biar aku yang mengurusnya langsung lewat Yang Mulia Raja, bebas tanpa syarat."
 
 Aira terdiam mendengar ucapan itu. Pita sutra di tangannya terkulai turun. "Kamu sebenci itu dengan perjanjian kita?"
 
 Corswain memandangi pita di tangan sang putri cukup lama sebelum menjawab. "Saya tidak pernah membenci teman membacanya. Saya hanya membenci korsetnya yang mencekik."
 
-"Kenapa tidak pernah bilang dari dulu?"
+"Kenapa tidak bilang dari dulu?"
 
-"Saya takut izin meminjam bukunya ikut ditarik."
+"Saya takut izin pinjam bukunya ikut ditarik."
 
-Aira meletakkan pita-pitanya di atas meja dengan gerakan pelan. "Buku-buku di sini tidak akan pernah hilang darimu," katanya lembut. "Maafkan aku." Setelah terdiam beberapa saat, ia kembali menambahkan dengan nada ragu, "Tanpa memakai korset, kalau begitu. Kalau kamu masih mau membantuku."
+Aira meletakkan pita-pitanya di atas meja dengan gerakan pelan. "Buku-buku di sini tidak akan pernah hilang darimu," katanya lembut. "Maafkan aku." Setelah terdiam beberapa saat, ia kembali menambahkan dengan nada ragu, "Tanpa korset, kalau begitu. Kalau kamu masih mau bantu aku."
 
-Corswain melirik angka perkiraan upah harian yang baru saja ditulis Neoth di atas secarik kertas. "Setelah dipikir-pikir ulang, sepertinya saya menyesal lebih sedikit sekarang."
+Corswain melirik angka perkiraan upah harian yang baru saja ditulis Neoth di atas secarik kertas. "Setelah dipikir ulang, sepertinya saya menyesal lebih sedikit sekarang."
 
-Aira tersenyum lega dan mulai mengumpulkan kembali pita-pitanya. Di ambang pintu perpustakaan, ia berbalik menoleh ke arah Neoth. "Menteri, rancangan pakaian kerja pertama saya akan saya bawa ke bengkel besok sore. Jangan hanya mengirim Pim untuk melihatnya."
+Aira tersenyum lega dan mulai mengumpulkan kembali pita-pitanya. Di ambang pintu perpustakaan, ia berbalik menoleh ke arah Neoth. "Menteri, rancangan pakaian kerja pertama saya akan dibawa ke bengkel besok sore. Jangan hanya kirim Pim untuk melihatnya."
 
-"Saya akan memeriksa jadwal rapat saya terlebih dahulu."
+"Saya periksa jadwal rapat dulu."
 
 "Sudah saya periksa di meja sekretaris. Jadwal Anda besok sore kosong."
 
 Pintu perpustakaan tertutup. Corswain sama sekali tidak mengangkat mata dari halaman bukunya. "Kedua telinga Anda memerah."
 
-"Udara di ruangan ini memang agak panas."
+"Udara di sini memang agak panas."
 
 "Tidak."

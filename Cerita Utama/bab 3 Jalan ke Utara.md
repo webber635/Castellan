@@ -12,7 +12,7 @@ Jari telunjuk Neoth bergeser menyusuri garis pantai dan pegunungan ke arah utara
 
 Di sudut ruangan, Jenderal Tyberos bangkit dari kursinya yang berderit. "Aku sendiri yang akan memimpin pasukan pengawal ke utara."
 
-Neoth menoleh heran. "Jenderal? Bukankah barak membutuhkanmu di sini?"
+Neoth menoleh heran. "Jenderal? Bukankah barak membutuhkan Anda di sini?"
 
 "Kalau kau mati membeku atau dirampok di tengah jalan, aku yang harus membaca buku kasmu yang memusingkan itu," jawab Tyberos datar. "Aku lebih memilih menghadapi badai salju."
 
@@ -74,7 +74,7 @@ Malam itu juga, Neoth menuliskan seluruh teknik jahitan bahu tersebut ke dalam s
 
 Neoth menghabiskan malam-malam berikutnya di utara dengan menghitung hari di kalender catatannya. Badai salju besar sempat turun dan menutup jalur celah pegunungan selama sepekan penuh, membuat Neoth gelisah hingga sang Ratu mengirim pelayan pribadinya hanya untuk membawakan teh hangat dan menanyakan kabarnya.
 
-Meski terhambat badai, iring-iringan gerobak kiriman pertama dari Castellan tetap muncul di gerbang kota tiga hari lebih awal dari tenggat waktu. Ketika peti-peti dibuka, seluruh bagian bahu mantel telah dijahit ulang dengan rapi menggunakan teknik lipatan ganda. Di dalam peti teratas terselip surat pendek dari Maren yang hanya berisi satu kalimat: *Tanya orang tua utara itu, lilin benangnya pakai campuran apa.*
+Meski terhambat badai, iring-iringan gerobak kiriman pertama dari Castellan tetap muncul di gerbang kota tiga hari lebih awal dari tenggat waktu. Ketika peti-peti dibuka, seluruh bagian bahu mantel telah dijahit ulang dengan rapi menggunakan teknik lipatan ganda. Di dalam peti teratas terselip surat pendek dari Maren yang hanya berisi satu kalimat: _Tanya orang tua utara itu, lilin benangnya pakai campuran apa._
 
 Pembayaran perak, gulungan bulu, dan peti bijih besi dilunasi sepenuhnya oleh bendahara kerajaan utara, dan Ratu Tundreos langsung membicarakan rencana penambahan pesanan untuk musim dingin tahun depan. Saat Neoth bersiap naik ke gerobak untuk pulang, Oswin muncul di gerbang kota dan menyodorkan sebuah penutup wajah berlapis bulu rubah yang dijahit halus. "Pakai ini. Supaya hidungmu tidak copot membeku di jalan."
 
