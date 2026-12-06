@@ -106,7 +106,7 @@ Raja Bron memejamkan kedua matanya sejenak sambil memijat pangkal hidungnya. "Pa
 
 Corswain sedang duduk tenang di kursi favoritnya di dekat jendela perpustakaan ketika Neoth melangkah mendekat dan meletakkan surat keputusan bercap merah itu tepat di atas halaman buku yang sedang dibacanya. Pemanah itu mengambil kertas tersebut, membacanya dengan teliti sampai baris terakhir, lalu kembali mengulang membacanya dari baris pertama.
 
-"Lalu, imbalan apa yang harus ku berikan kepada Anda untuk surat ini?" tanyanya datar.
+"Lalu, imbalan apa yang harus saya berikan kepada Anda untuk surat ini?" tanyanya datar.
 
 "Tidak ada."
 
@@ -124,7 +124,7 @@ Neoth sebenarnya sudah menyiapkan kalimat pembelaan diri yang panjang. Namun, se
 
 Aira berkedip heran sejenak, lalu wajahnya kembali cerah. "Tentu saja masih berlaku!"
 
-"Kalau begitu, sesi berikutnya kita lakukan lusa. Setelah jadwal latihan penyamaranku selesai."
+"Kalau begitu, sesi berikutnya kita lakukan lusa. Setelah jadwal latihan penyamaran saya selesai."
 
 Senyum lebar Aira langsung merekah penuh kemenangan. "Kebetulan sekali, aku baru saja menggambar rancangan gaun baru dengan tiga lapis hiasan renda."
 
@@ -204,7 +204,7 @@ Lima hari setelah pertemuan darurat tersebut, pintu ruang kerja Neoth diketuk pe
 
 Neoth segera meletakkan pena bulunya. "Apakah ada orang di penginapan yang menyadari penyamaranmu?"
 
-"Seorang pelayan senior penginapan sempat menyuruh ku membantu mengupas dua keranjang bawang di dapur belakang."
+"Seorang pelayan senior penginapan sempat menyuruh saya membantu mengupas dua keranjang bawang di dapur belakang."
 
 "Bagaimana dengan rekan pengawasmu?"
 

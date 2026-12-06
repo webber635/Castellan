@@ -16,7 +16,7 @@ Mereka akhirnya duduk di meja yang sama, sebab hanya satu meja besar di dekat je
 
 "Kertasnya saja yang terbang lambat."
 
-Lama kemudian, di sela kesunyian ruangan, orang itu tiba-tiba bergumam pelan, "Gambar tungku di buku ini salah. Ibuku dulu selalu membuat lubang anginnya lebih rendah dari ini."
+Lama kemudian, di sela kesunyian ruangan, orang itu tiba-tiba bergumam pelan, "Gambar tungku di buku ini salah. Ibu saya dulu selalu membuat lubang anginnya lebih rendah dari ini."
 
 "Beliau seorang perajin?" tanya Neoth tertarik.
 
@@ -172,7 +172,7 @@ Neoth menyandarkan lengannya pada pagar kayu, merasa sedikit tersanjung. "Kemamp
 
 Tali busur di tangan orang itu ditarik penuh hingga menyentuh sudut pipinya.
 
-"Mohon maaf sebelumnya, Menteri, tetapi sayaadalah seorang laki-laki."
+"Mohon maaf sebelumnya, Menteri, tetapi saya adalah seorang laki-laki."
 
 *Tak.* Anak panah itu melesat dan menancap tepat di titik tengah sasaran.
 
@@ -180,7 +180,7 @@ Neoth membuka mulutnya, lalu menutupnya kembali tanpa suara. Ia buru-buru memeri
 
 "Maaf. Saya... saya benar-benar minta maaf."
 
-"Tidak masalah. sayasudah terbiasa."
+"Tidak masalah. Saya sudah terbiasa."
 
 Dari nada suaranya yang datar, kebiasaan disangka sebagai perempuan itu jelas bukanlah kebiasaan yang ia sukai.
 
@@ -220,7 +220,7 @@ Seluruh susunan kalimat permintaan maaf di kepala Neoth buyar seketika. "Soal ke
 
 Neoth menarik kursi itu dan duduk. Beberapa halaman buku berlalu dalam keheningan sebelum rasa ingin tahunya akhirnya menang. "Kalau kau memang tidak suka disangka sebagai perempuan, lalu kenapa kau terus mengenakan pakaian seperti itu?"
 
-"Ini bagian dari perjanjian dengan Putri Aira. sayadiizinkan bebas membaca koleksi buku di perpustakaan istana ini, dengan syarat sayaharus bersedia menjadi boneka rias untuk mencoba gaun-gaun rancangannya. Jujur saja, sayasendiri juga tidak menyukai perjanjian ini."
+"Ini bagian dari perjanjian dengan Putri Aira. Saya diizinkan bebas membaca koleksi buku di perpustakaan istana ini, dengan syarat saya harus bersedia menjadi boneka rias untuk mencoba gaun-gaun rancangannya. Jujur saja, saya sendiri juga tidak menyukai perjanjian ini."
 
 ## Putri dan Pitanya
 
@@ -266,21 +266,21 @@ Gerakan tangan Aira berhenti seketika. "Selama ini orang-orang di istana hanya m
 
 "Tentu saja tidak. Seorang perancang busana selalu membutuhkan model tetap. Empat musim dalam setahun, masing-masing tiga pilihan warna."
 
-Corswain duduk kembali di kursinya dengan bahu merosot lemas. "Seharusnya sayatadi diam saja tidak usah bertanya."
+Corswain duduk kembali di kursinya dengan bahu merosot lemas. "Seharusnya saya tadi diam saja tidak usah bertanya."
 
 "Menjadi model peragaan itu adalah pekerjaan profesional," sela Neoth menengahi. "Ada upah bayaran yang jelas untuk setiap sesi, dan Anda berhak menolak jika tidak sesuai. Sedangkan mengenai izin menggunakan perpustakaan ini, biar saya yang mengurusnya langsung lewat Yang Mulia Raja, bebas tanpa syarat apa pun."
 
 Aira terdiam mendengar ucapan itu. Pita sutra di tangannya terkulai turun. "Kamu sebenci itu dengan perjanjian kita?"
 
-Corswain memandangi pita di tangan sang putri cukup lama sebelum menjawab. "sayatidak pernah membenci teman membacanya. sayahanya membenci korsetnya yang mencekik."
+Corswain memandangi pita di tangan sang putri cukup lama sebelum menjawab. "Saya tidak pernah membenci teman membacanya. Saya hanya membenci korsetnya yang mencekik."
 
 "Kenapa tidak pernah bilang dari dulu?"
 
-"sayatakut izin meminjam bukunya ikut ditarik."
+"Saya takut izin meminjam bukunya ikut ditarik."
 
 Aira meletakkan pita-pitanya di atas meja dengan gerakan pelan. "Buku-buku di sini tidak akan pernah hilang darimu," katanya lembut. "Maafkan aku." Setelah terdiam beberapa saat, ia kembali menambahkan dengan nada ragu, "Tanpa memakai korset, kalau begitu. Kalau kamu masih mau membantuku."
 
-Corswain melirik angka perkiraan upah harian yang baru saja ditulis Neoth di atas secarik kertas. "Setelah dipikir-pikir ulang, sepertinya sayamenyesal lebih sedikit sekarang."
+Corswain melirik angka perkiraan upah harian yang baru saja ditulis Neoth di atas secarik kertas. "Setelah dipikir-pikir ulang, sepertinya saya menyesal lebih sedikit sekarang."
 
 Aira tersenyum lega dan mulai mengumpulkan kembali pita-pitanya. Di ambang pintu perpustakaan, ia berbalik menoleh ke arah Neoth. "Menteri, rancangan pakaian kerja pertama saya akan saya bawa ke bengkel besok sore. Jangan hanya mengirim Pim untuk melihatnya."
 

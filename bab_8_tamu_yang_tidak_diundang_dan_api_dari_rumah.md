@@ -16,7 +16,7 @@ Kursi kayu di bawah tubuh Tyberos mengerang keras saat sang jenderal mencondongk
 
 Neoth menatap wajah Corswain lama sekali tanpa berkedip. Di dalam kepalanya seketika terbayang sosok seorang pelayan kedai yang mendaratkan cangkir minum di atas meja seperti hendak menggorok leher tamunya, seakan-akan kejadian memalukan di bengkel beberapa hari lalu itu sudah terhapus bersih dari ingatan bumi. Tatapan mata Neoth kira-kira menyarankan agar pemanah legendaris itu segera mencari cermin.
 
-"Kenapa Anda menatap ku seperti itu?" tanya Corswain heran.
+"Kenapa Anda menatap saya seperti itu?" tanya Corswain heran.
 
 "Tidak apa-apa." Neoth mengalihkan pandangannya kembali kepada sang jenderal. "Siapa sebenarnya Arabele itu?"
 
@@ -236,7 +236,7 @@ Sumbat tanah liat di bagian bawah tungku segera dibobol menggunakan batang besi 
 
 Neoth mencoret-coret perhitungan waktu di buku catatannya. Satu bulan penuh dari tenggat waktu lima bulan sudah habis terpakai hanya untuk membangun tanur, dan dari seribu batang tombak yang dijanjikan kepada Arabele, belum ada satu batang pun yang selesai terwujud.
 
-Tepat di sebelah kirinya, Corswain tiba-tiba mengulurkan telapak tangannya yang terbuka lebar. "Upahku."
+Tepat di sebelah kirinya, Corswain tiba-tiba mengulurkan telapak tangannya yang terbuka lebar. "Upah saya."
 
 Neoth menoleh heran. "Upah untuk apa lagi kali ini?"
 
@@ -244,4 +244,4 @@ Neoth menoleh heran. "Upah untuk apa lagi kali ini?"
 
 "Kukira hubungan kita di perpustakaan adalah teman membaca yang saling membantu."
 
-"Anda sendiri yang sering mengatakan bahwa Anda adalah seorang menteri keuangan kerajaan," balas Corswain datar tanpa ekspresi. "Anda tentu tahu persis mana pengetahuan yang gratis dan mana yang harus dibayar." Pemanah itu terdiam berpikir sejenak, lalu menurunkan tangannya sedikit. "Ilmu tembikar dari mendiang ibu saya kuberikan secara gratis. Sedangkan ilmu kayu dari ayah saya, Anda harus membayarnya."
+"Anda sendiri yang sering mengatakan bahwa Anda adalah seorang menteri keuangan kerajaan," balas Corswain datar tanpa ekspresi. "Anda tentu tahu persis mana pengetahuan yang gratis dan mana yang harus dibayar." Pemanah itu terdiam berpikir sejenak, lalu menurunkan tangannya sedikit. "Ilmu tembikar dari mendiang ibu saya berikan secara gratis. Sedangkan ilmu kayu dari ayah saya, Anda harus membayarnya."
