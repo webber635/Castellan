@@ -240,7 +240,7 @@ Tepat di sebelah kirinya, Corswain tiba-tiba mengulurkan telapak tangannya yang 
 
 Neoth menoleh heran. "Upah untuk apa lagi kali ini?"
 
-"Untuk dua ilmu pelajaran berharga yang baru saja saya berikan kepada Anda."
+"Untuk dua ilmu berharga yang baru saja saya berikan kepada Anda."
 
 "Kukira hubungan kita di perpustakaan itu teman membaca yang saling bantu."
 
