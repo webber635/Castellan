@@ -1,4 +1,4 @@
-## Model untuk Pakaian Anak-Anak
+ ## Model untuk Pakaian Anak-Anak
 
 Suasana di dalam bengkel kulit pagi itu terdengar jauh lebih sibuk dan ramai daripada biasanya. Beberapa pekerja tampak tekun memotong lembaran kulit sapi di meja panjang, sementara kelompok lainnya sibuk mengukur gulungan kain katun dan memeriksa kerapatan jahitan. Di salah satu sudut ruangan, Maren berdiri tegak dengan kedua tangan bersedekap di dada, mengawasi gerak-gerik para perajin layaknya seorang jenderal perang yang sedang menginspeksi barisan pasukannya.
 
