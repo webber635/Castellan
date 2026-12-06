@@ -312,7 +312,7 @@ Corswain bahkan belum sempat duduk di kursi. Pemuda itu berdiri mematung di amba
 
 "Kau bahkan belum mendengar penjelasan lengkapnya," bujuk Neoth cepat.
 
-"Saya sudah melihat siapa yang berdiri sebagai gurunya di sini."
+"aku sudah melihat siapa yang berdiri sebagai gurunya di sini."
 
 "Tidak akan ada korset," potong Aira cepat sambil mengangkat kedua tangannya. "Tidak ada juga hiasan pita. Kau boleh tetap memakai baju latihanmu sendiri kalau mau."
 
@@ -332,7 +332,7 @@ Corswain menjalankan instruksi itu. Langkah kakinya terdengar sangat ringan dan 
 
 "Mengerikan sekali," komentar Aira sambil menggelengkan kepala. "Pelayan penginapan mana di dunia ini yang berjalan menyajikan minuman seperti seorang pembunuh yang hendak menggorok leher tamunya?"
 
-"Saya sama sekali tidak berniat membunuhnya."
+"aku sama sekali tidak berniat membunuhnya."
 
 "Otot bahumu yang tegang itu tidak tahu niat baikmu." Aira mengambil alih nampan kayu dari tangan Corswain. "Seorang pelayan yang sudah berdiri bekerja sejak subuh itu tubuhnya lelah. Kakinya terasa pegal. Ia tidak sibuk memeriksa letak pintu keluar, melainkan sibuk memikirkan kapan waktu gilirannya bisa duduk beristirahat."
 
@@ -376,7 +376,7 @@ Mereka kembali mengulang simulasi percakapan tersebut. Kali ini, begitu Neoth me
 
 "Nah, itu dia yang kumaksud!" seru Neoth puas.
 
-"Lalu bagaimana jika orang itu nekat mengulurkan tangan dan memegang lengan saya?"
+"Lalu bagaimana jika orang itu nekat mengulurkan tangan dan memegang lengan aku?"
 
 Pertanyaan itu diucapkan dengan nada suara yang tetap datar, tetapi jari-jari tangan Corswain tampak mengetat mencengkeram tepi nampan kayu. Senyum bangga di wajah Neoth perlahan memudar. Ia teringat kembali pada pengakuan pemanah itu mengenai rasa amarah yang harus ditahannya mati-matian selama misi penyamaran.
 
