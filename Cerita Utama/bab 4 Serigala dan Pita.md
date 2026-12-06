@@ -190,7 +190,7 @@ Dari nada suaranya yang datar, kebiasaan disangka sebagai perempuan itu jelas bu
 
 Sosok raksasa bermata besi dengan busur sebesar tiang gerbang di dalam kepala Neoth seketika retak dari kepala hingga kaki, lalu runtuh berkeping-keping menjadi debu. Neoth sempat menoleh ke kanan dan kiri, menunggu kalau-kalau ada prajurit bertubuh besar muncul dari balik gudang senjata dan mengaku sebagai Corswain yang asli. Namun, tidak ada siapa-siapa di sana.
 
-"Corswain yang... komandan lapangan Luna Wolves?" tanya Neoth memastikan.
+"Corswain yang... anggota Luna Wolves?" tanya Neoth memastikan.
 
 "Ya."
 
