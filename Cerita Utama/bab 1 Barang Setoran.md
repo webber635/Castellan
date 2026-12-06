@@ -20,7 +20,7 @@ Tidak ada sorak-sorai penyambutan. Tidak ada yang berlutut memohon bantuan sang 
 
 Ia begitu bingung sampai tanpa sadar menurut. Juru tulis itu mengintip sebentar, lalu mengangguk puas. "Mutu baik."
 
-Kata itulah yang seketika menjernihkan kepalanya. *Mutu.* Orang tidak memakai kata itu untuk menyambut tamu agung.
+Kata itulah yang seketika menjernihkan kepalanya. _Mutu._ Orang tidak memakai kata itu untuk menyambut tamu agung.
 
 ## Ruang Tunggu
 
@@ -62,7 +62,7 @@ Di sisi kanan aula berjajar para bangsawan yang mengenakan pakaian sutra mengila
 
 Seorang menteri tua maju selangkah dan membacakan gulungan surat pengantar dengan suara datar. "Dengan segala hormat, Kerajaan Castellan mempersembahkan kepada Yang Mulia Kaisar, sebagai pelengkap upeti tahun ini, satu orang dari dunia lain—"
 
-"Aku menolak."
+"Saya menolak."
 
 Bacaan itu terhenti seketika. Dua ujung tombak pengawal langsung turun menyilang ke dekat lehernya.
 
@@ -126,17 +126,17 @@ Pada hari keempat, lantai batu kamarnya sudah tidak kelihatan lagi karena tertut
 
 "Apa keadaannya seburuk itu, Tuan?" tanya Pim cemas.
 
-"Kerajaan ini membeli lilin istana dengan berutang, lalu membayar bunga utangnya dengan membuka utang baru," gumam Neoth sambil memijat pangkal hidungnya. "Yang lebih hebat lagi, ada pos pengeluaran rutin untuk biaya perbaikan jembatan selama enam tahun berturut-turut."
+"Kerajaan ini beli lilin pakai utang, lalu bayar bunganya pakai utang baru," gumam Neoth sambil memijat pangkal hidungnya. "Yang lebih hebat lagi, ada pos pengeluaran rutin buat perbaikan jembatan selama enam tahun berturut-turut."
 
 "Jembatan yang mana, Tuan?"
 
-"Itu juga pertanyaanku sejak tadi pagi."
+"Itu juga yang kupikirkan sejak pagi."
 
 "Di kota ini tidak ada sungai, Tuan."
 
 Neoth menjatuhkan dahinya ke atas meja kayu.
 
-Celah terbesarnya baru muncul pada hari kesembilan, bukan dari angka yang tertulis, melainkan dari sesuatu yang *tidak* tertulis. Neoth menyandingkan peta daftar kepemilikan tanah kerajaan dengan catatan setoran pajak tahunan. Petani gandum membayar. Tukang roti membayar. Bahkan janda tua penjual telur di dekat gerbang selatan pun tercatat rutin membayar pajak. Namun, para pemilik ladang terluas, gudang anggur raksasa, dan penggilingan gandum utama hanya meninggalkan kolom kosong melompong, dengan catatan kaki berbunyi *hak istimewa leluhur* yang surat resminya tidak pernah bisa ditemukan di arsip mana pun.
+Celah terbesarnya baru muncul pada hari kesembilan, bukan dari angka yang tertulis, melainkan dari sesuatu yang _tidak_ tertulis. Neoth menyandingkan peta daftar kepemilikan tanah kerajaan dengan catatan setoran pajak tahunan. Petani gandum membayar. Tukang roti membayar. Bahkan janda tua penjual telur di dekat gerbang selatan pun tercatat rutin membayar pajak. Namun, para pemilik ladang terluas, gudang anggur raksasa, dan penggilingan gandum utama hanya meninggalkan kolom kosong melompong, dengan catatan kaki berbunyi _hak istimewa leluhur_ yang surat resminya tidak pernah bisa ditemukan di arsip mana pun.
 
 Lebih jauh lagi, dua penggilingan besar, satu tambang garam di kaki bukit, dan sebidang hutan kayu keras ternyata masih tercatat sah sebagai aset milik negara. Hanya saja, seluruh hasil keuntungannya selama bertahun-tahun mengalir mulus ke rumah-rumah mewah di atas bukit.
 
@@ -202,7 +202,7 @@ Keesokan siangnya, Tyberos berpapasan dengan Neoth di koridor istana yang sedang
 
 Pim bergegas berlutut memunguti buku-buku itu dengan wajah pucat pasi. "Tuan, orang itu benar-benar ingin melihat Tuan celaka."
 
-Neoth mengusap bahunya yang terasa nyeri sambil memandangi punggung lebar sang jenderal sampai menghilang di balik tikungan lorong. "Kelihatannya memang begitu," katanya pelan. "Pim, setelah ini tolong tanyakan kepada kepala dapur, berapa biaya yang dibutuhkan untuk mengadakan sebuah perjamuan besar di aula utama."
+Neoth mengusap bahunya yang terasa nyeri sambil memandangi punggung lebar sang jenderal sampai menghilang di balik tikungan lorong. "Kelihatannya memang begitu," katanya pelan. "Pim, setelah ini tolong tanyakan ke kepala dapur, berapa biaya untuk mengadakan perjamuan besar di aula utama."
 
 "Perjamuan? Sekarang, Tuan? Bukannya Tuan orang yang paling pelit soal pemakaian lilin istana?"
 
