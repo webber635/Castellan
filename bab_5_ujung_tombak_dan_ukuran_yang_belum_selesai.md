@@ -190,7 +190,7 @@ Ketika matahari sore mulai condong ke barat, Neoth akhirnya menutup buku kas bes
 
 "Ya, Tuan?"
 
-"Jangan bayarkan dulu biaya perbaikan roda gerobak itu. Aku ingin melihat sendiri kondisi jalannya besok."
+"Jangan bayarkan dulu biaya perbaikan roda gerobak itu. Aku ingin melihat sendiri kondisi jalannya dalam beberapa hari."
 
 Pim mengangguk mengerti. Neoth segera melangkah keluar ruangan sebelum lembar tagihan keempat sempat muncul di depan matanya.
 
