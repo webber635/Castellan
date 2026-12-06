@@ -20,9 +20,9 @@ Neoth menatap wajah Corswain lama sekali tanpa berkedip. Di dalam kepalanya seke
 
 "Tidak apa-apa." Neoth mengalihkan pandangannya kembali kepada sang jenderal. "Siapa sebenarnya Arabele itu?"
 
-"Constantine Arabele. Adik kandung sang Empress, sekaligus menjabat sebagai panglima tertinggi angkatan bersenjata Kekaisaran." Wajah Tyberos sama sekali tidak menyisakan senyum sedikit pun. "Aku pernah melihatnya memimpin pasukan dari seberang medan perang empat tahun lalu."
+"Constantine Arabele. Adik kandung sang Empress, sekaligus panglima tertinggi angkatan bersenjata Kekaisaran." Wajah Tyberos sama sekali tidak menyisakan senyum sedikit pun. "Aku pernah melihatnya memimpin pasukan dari seberang medan perang sekitar empat tahun lalu."
 
-Neoth menutup buku kas besar di hadapannya perlahan. "Jadi mereka benar-benar datang kemari secara langsung, ya. Kalau begitu, aku harus segera menyiapkan sesuatu untuk menyambutnya."
+Neoth menutup buku kas besar di hadapannya perlahan. "Jadi mereka benar-benar datang kemari secara langsung. Kalau begitu, aku harus segera menyiapkan sesuatu untuk menyambutnya."
 
 ## Kejutan yang Gagal
 
@@ -92,33 +92,33 @@ Lembar perjanjian kerja sama yang berisiko tinggi itu akhirnya ditandatangani ke
 
 "Bagaimana gambaran kekuatan militer mereka yang sebenarnya?" tanya Neoth serius.
 
-"Pasukan darat mereka tidak terlalu istimewa, tapi juga tidak seburuk itu. Kalau saja tidak dibantu oleh perlengkapan zirah dan senjata sihir mahal, kurasa pasukan kita masih sanggup menghancurkan barisan mereka." Sang jenderal mengangkat satu jari telunjuknya yang besar. "Tapi ada satu pasukan khusus yang harus sangat kita waspadai. Unit *Griffin Guard*."
+"Pasukan darat mereka tidak terlalu istimewa, tapi juga tidak seburuk itu. Kalau saja tidak dibantu perlengkapan zirah dan senjata sihir mahal, kurasa pasukan kita masih sanggup menghancurkan barisan mereka." Sang jenderal mengangkat satu jari telunjuknya yang besar. "Tapi ada satu pasukan khusus yang harus sangat kita waspadai. Unit _Griffin Guard_."
 
 "Unit pasukan seperti apa itu?"
 
 "Pasukan elite penunggang griffin. Konon makhluk buas bersayap itu dipanggil langsung oleh leluhur kaisar pertama mereka, dan hanya keluarga Kekaisaran Constantine yang memonopoli rahasia pengendaliannya. Kemampuan bertarung para penunggangnya sebenarnya tidak sehebat makhluk tunggangannya." Tyberos memandang jauh ke luar jendela batu, menatap langit senja yang mulai gelap. "Tapi tembok benteng pertahanan setinggi apa pun sama sekali tidak ada artinya bagi pasukan yang menyerang dari udara."
 
-Sang jenderal terdiam sejenak, membiarkan keheningan menyelimuti ruangan. "Dan sekarang mereka meminta kita memproduksi seribu senjata untuk mereka. Kesepakatan ini pasti merupakan sebuah jebakan."
+Sang jenderal terdiam sejenak, membiarkan keheningan menyelimuti ruangan. "Dan sekarang mereka meminta kita memproduksi seribu senjata untuk mereka. Kesepakatan ini pasti jebakan."
 
 "Tumben sekali kau bisa menyadari hal sehalus itu dengan cepat, Jenderal."
 
 "Aku bisa menyadari banyak hal penting. Misalnya saja, ukuran lehermu yang terlihat kecil sekali untuk dipenggal."
 
-Neoth tanpa sadar mengusap lehernya sendiri, lalu membentangkan selembar kertas kosong di atas meja. "Jika kita gagal memenuhi target seribu tombak, mereka akan mendapatkan diriku. Sebaliknya, jika kita berhasil menyelesaikannya dengan terlalu mudah, mereka akan tahu sejauh mana kapasitas industri kita yang sebenarnya."
+Neoth tanpa sadar mengusap lehernya sendiri, lalu membentangkan selembar kertas kosong di atas meja. "Kalau kita gagal memenuhi target seribu tombak, mereka bakal dapat diriku. Sebaliknya, kalau kita menyelesaikannya terlalu mudah, mereka bakal tahu sejauh mana kapasitas industri kita yang sebenarnya."
 
 "Jadi jalan keluarnya?"
 
-"Jadi kita harus berhasil menyelesaikannya tepat waktu, tanpa membiarkan mata-mata mereka melihat bagaimana cara kita membuatnya."
+"Kita harus berhasil menyelesaikannya tepat waktu, tanpa membiarkan mata-mata mereka melihat cara kita membuatnya."
 
 Neoth meraih sebatang arang gambar dan mulai melukis sebuah cerobong batu yang menjulang tinggi, lalu menggambar sebuah roda kincir air besar tepat di sampingnya. Hasil gambar tangannya terlihat sangat buruk.
 
 Tyberos menyipitkan matanya memandangi kertas itu. "Benda apa yang kau gambar itu? Lumbung penyimpanan gandum?"
 
-"Ini adalah tanur tinggi. Tungku raksasa untuk melelehkan bijih besi dalam jumlah besar sekaligus, dengan embusan angin kencang yang digerakkan oleh tenaga aliran sungai."
+"Ini tanur tinggi. Tungku raksasa buat melelehkan bijih besi dalam jumlah besar sekaligus, dengan embusan angin kencang yang digerakkan tenaga aliran sungai."
 
-"Kau pernah memimpin pembangunan benda seperti ini sebelumnya?"
+"Kau pernah memimpin pembangunan benda begini sebelumnya?"
 
-Neoth menatap coretan gambarnya yang buruk itu cukup lama sebelum menjawab jujur. "Aku pernah membaca cara kerjanya di dalam buku."
+Neoth menatap coretan gambarnya yang buruk itu cukup lama sebelum menjawab jujur. "Aku pernah baca cara kerjanya di buku."
 
 Tyberos memejamkan kedua matanya rapat-rapat dan mengembuskan napas panjang yang berat. "Swain," panggilnya keras ke arah pintu ruang kerja. "Tolong carikan aku bir. Yang banyak."
 
@@ -128,17 +128,17 @@ Sementara itu, di dalam kamar penginapan dekat gerbang selatan kota, Arabele dud
 
 Namun, tepat pada baris terakhir perkamen itu, gerakan pena bulunya berhenti sejenak.
 
-*Orang asing dari dunia lain itu bertubuh kurus, sama sekali tidak membawa senjata, dan berani menawar harga dirinya sendiri di hadapanku.*
+_Orang asing dari dunia lain itu bertubuh kurus, sama sekali tidak membawa senjata, dan berani menawar harga dirinya sendiri di hadapanku._
 
 Ia membaca ulang kalimat yang baru saja ditulisnya itu dalam diam, lalu menambahkan satu kalimat penutup dengan goresan huruf yang tampak sedikit lebih bulat dan lembut daripada baris-baris sebelumnya.
 
-*Kakak pasti akan sangat menyukainya. Justru hal itulah yang membuatku merasa khawatir.*
+_Kakak pasti akan sangat menyukainya. Justru hal itulah yang membuatku merasa khawatir._
 
 ## Surat di Meja Empress
 
 Beberapa hari kemudian di ibu kota Kekaisaran, Empress Constantine Erda membaca baris terakhir surat laporan adiknya itu untuk yang ketiga kalinya, lalu tertawa lepas memecah kesunyian ruang takhta.
 
-"Berani menawar harga dirinya sendiri," ulang sang Empress kepada ruangan luas yang hanya berisi seorang juru tulis istana. "Dan dia benar-benar menolak undanganku untuk datang ke mari?"
+"Berani menawar harga dirinya sendiri," ulang sang Empress kepada ruangan luas yang hanya berisi seorang juru tulis istana. "Dan dia benar-benar menolak undanganku untuk datang kemari?"
 
 "Menurut laporan resmi Panglima Arabele, benar demikian, Yang Mulia."
 
@@ -172,7 +172,7 @@ Neoth segera duduk di atas sebuah bongkahan batu kali dan membuka buku catatan k
 
 "Tanah liat yang kalian pakai ini terlalu murni sehingga mudah menyusut. Campurkan adonannya dengan pasir sungai dan pecahan tembikar lama yang ditumbuk halus. Tambahkan juga potongan jerami cincang sebagai pengikat. Bangun dindingnya secara bertahap sedikit demi sedikit, jangan langsung tinggi sekaligus. Setiap retakan rambut yang muncul harus segera ditambal sebelum membesar."
 
-"Lalu bagaimana caranya kau tahu bahwa suhu api di dalam tungku sudah cukup panas?" tanya Neoth lagi.
+"Lalu bagaimana caramu tahu suhu api di dalam tungku sudah cukup panas?" tanya Neoth lagi.
 
 "Lihat dari perubahan warnanya. Nyala api berwarna merah artinya belum cukup panas. Tunggu sampai berubah menjadi jingga terang, lalu kuning menyilaukan. Ibu selalu menyuruh saya duduk mengawasi lubang api tungku sampai saya hafal betul perubahan warnanya." Pemanah bertubuh mungil itu terdiam sejenak, ibu jarinya mengusap sisa debu tanah liat yang menempel di telunjuknya. "Dulu saya sering merasa bosan saat disuruh menjaganya."
 
@@ -196,11 +196,11 @@ Tanpa berkata apa-apa, Corswain mengambil tombak kedua, menyeimbangkannya di ata
 
 "Ini bukan bagian dari seribu pesanan, tapi bagian dari daftar prajurit yang akan mati konyol di medan perang." Corswain mengangkat patahan gagang kayu itu ke depan wajah Neoth. "Arah serat kayunya terpotong miring. Ayah saya dulu selalu membelah batang kayu mengikuti garis seratnya secara alami, bukan memotongnya dengan gergaji sesuka hati. Setelah itu kayunya harus dikeringkan perlahan di tempat yang teduh agar tidak melengkung."
 
-"Lalu bagaimana dengan pemasangan mata tombaknya agar tidak goyang?"
+"Lalu bagaimana dengan pemasangan mata tombaknya supaya tidak goyang?"
 
 "Lubang pangkal mata tombaknya harus ditempa mengerucut ke dalam. Ujung gagang kayunya kemudian diraut perlahan sampai masuk pas dan seret, barulah dikunci dengan pasak besi. Jika terasa longgar sedikit saja, jangan sekali-kali diganjal dengan potongan kayu kecil. Buang dan raut gagang kayu yang baru."
 
-Otak manajerial Neoth langsung berputar cepat. "Jika setiap lubang pangkal mata tombak ditempa menggunakan satu cetakan ukuran yang seragam, maka para pekerja peraut kayu bisa bekerja memproduksi gagang tanpa harus menunggu pandai besi selesai menempa satu per satu!"
+Otak manajerial Neoth langsung berputar cepat. "Kalau setiap lubang pangkal mata tombak ditempa pakai satu cetakan ukuran yang seragam, pekerja peraut kayu bisa produksi gagang tanpa menunggu pandai besi selesai menempa satu per satu!"
 
 Corswain mengambil sepotong kayu keras, mencabut pisau kecilnya, dan meraut ujungnya menjadi bentuk kerucut yang sangat presisi, lalu menyerahkannya kepada Rusk. "Gunakan satu cetakan contoh ini untuk membentuk lubang besinya. Dan satu ukuran standar ini untuk meraut gagang kayunya."
 
@@ -226,11 +226,11 @@ Di dalam lubang tungku, warna kobaran api perlahan berubah dari merah tua menjad
 
 Sumbat tanah liat di bagian bawah tungku segera dibobol menggunakan batang besi panjang. Lelehan cairan besi yang menyala terang mengalir deras keluar menyusuri parit cetakan pasir, membuat para pekerja bengkel yang tadinya bergurau mendadak terdiam terpukau. Neoth merasakan hawa panas yang luar biasa menyengat kulit wajahnya. Ia ingin tertawa lega merayakan keberhasilan itu, tetapi kedua lututnya terasa begitu lemas hingga ia lebih ingin duduk bersandar di tanah.
 
-"Apakah cairan menyala itu sudah bisa langsung dicetak menjadi mata tombak?" tanya Tyberos penasaran.
+"Cairan menyala itu sudah bisa langsung dicetak jadi mata tombak?" tanya Tyberos penasaran.
 
 "Belum bisa, Jenderal. Besi tuang pertama ini sifatnya masih terlalu rapuh dan getas. Harus dilebur kembali di tungku kedua dan diaduk terus-menerus untuk membuang kotorannya."
 
-"Berapa lama lagi waktu yang dibutuhkan sampai benda itu benar-benar bisa dipakai menusuk musuh?"
+"Berapa lama lagi waktunya sampai benda itu benar-benar bisa dipakai menusuk musuh?"
 
 "Jika tidak ada lagi dinding tungku yang runtuh, dalam waktu dua minggu pertama mata tombak sudah bisa mulai ditempa."
 
@@ -242,6 +242,6 @@ Neoth menoleh heran. "Upah untuk apa lagi kali ini?"
 
 "Untuk dua ilmu pelajaran berharga yang baru saja saya berikan kepada Anda."
 
-"Kukira hubungan kita di perpustakaan adalah teman membaca yang saling membantu."
+"Kukira hubungan kita di perpustakaan itu teman membaca yang saling bantu."
 
 "Anda sendiri yang sering mengatakan bahwa Anda adalah seorang menteri keuangan kerajaan," balas Corswain datar tanpa ekspresi. "Anda tentu tahu persis mana pengetahuan yang gratis dan mana yang harus dibayar." Pemanah itu terdiam berpikir sejenak, lalu menurunkan tangannya sedikit. "Ilmu tembikar dari mendiang ibu saya berikan secara gratis. Sedangkan ilmu kayu dari ayah saya, Anda harus membayarnya."
