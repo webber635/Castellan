@@ -14,7 +14,7 @@ Sore harinya, untuk pertama kalinya dalam bertahun-tahun, seluruh tempat lilin d
 
 Pim memperhatikan jari-jari Neoth yang sejak tadi berkali-kali melipat dan membuka kembali selembar kertas kecil. "Tuan gugup?"
 
-"Kalau satu orang saja dari pihak kita berubah pikiran malam ini, besok pagi aku sudah berada di dalam kereta tahanan menuju Kekaisaran," jawab Neoth pelan, lalu menyelipkan kertas itu ke balik rompi dalamnya. "Jadi, ya. Sedikit."
+"Kalau satu orang saja dari pihak kita berubah pikiran malam ini, besok pagi aku sudah di dalam kereta tahanan menuju Kekaisaran," jawab Neoth pelan, lalu menyelipkan kertas itu ke balik rompi dalamnya. "Jadi, ya. Sedikit."
 
 ## Para Tamu
 
@@ -24,7 +24,7 @@ Menjelang malam, para bangsawan mulai berdatangan mengenakan pakaian sutra terba
 
 "Saya juga berharap tidak perlu mengadakan acara yang memakan biaya sebesar ini lagi, Tuan Varric," balas Neoth dengan senyum yang sama tenangnya.
 
-Di dekat pintu utama aula, Jenderal Tyberos berdiri tegak dengan kedua tangan bersedekap dan wajah masam seperti biasa. Sesekali, di sela denting piala anggur dan tawa sopan, mata para bangsawan melirik ke arah sang jenderal dengan tatapan penuh arti. *Besok*, begitu arti lirikan mereka.
+Di dekat pintu utama aula, Jenderal Tyberos berdiri tegak dengan kedua tangan bersedekap dan wajah masam seperti biasa. Sesekali, di sela denting piala anggur dan tawa sopan, mata para bangsawan melirik ke arah sang jenderal dengan tatapan penuh arti. _Besok_, begitu arti lirikan mereka.
 
 Di meja utama, Raja Castellan Bron duduk diam tanpa menyentuh hidangan di piringnya. "Kau yakin dengan langkah ini?" tanya sang raja pelan, nyaris tanpa menggerakkan bibir.
 
@@ -128,11 +128,11 @@ Untuk memimpin mutu pekerjaan, Neoth mendatangkan Maren, perajin kulit tertua da
 
 "Saya sudah menyamak, memotong pola, dan menjahit dengan tangan saya sendiri sejak umur dua belas tahun," protes Maren sambil mengetukkan pisau potongnya ke meja kayu. "Sekarang Tuan menyuruh saya berdiri di sini hanya untuk memotong pola kulit seharian?"
 
-"Potongan tangan Anda adalah yang paling rapi dan presisi di seluruh kerajaan ini, Tuan Maren," jelas Neoth sabar. "Saya ingin tiga puluh pekerja lainnya menjahit berdasarkan hasil potongan Anda, supaya kita bisa menghasilkan puluhan pasang sepatu dalam sehari, bukan dua pasang dalam seminggu."
+"Potongan tangan Anda paling rapi dan presisi di seluruh kerajaan ini, Tuan Maren," jelas Neoth. "Tiga puluh pekerja lain akan menjahit berdasar potongan Anda. Dengan begitu kita bisa hasilkan puluhan pasang sepatu sehari, bukan dua pasang seminggu."
 
 "Lalu kalau jahitan mereka berantakan dan sepatunya jelek, itu tetap akan disebut sepatu buatan siapa?"
 
-Neoth terdiam sejenak. Pertanyaan tentang kebanggaan seorang perajin tidak tertulis di diagram ekonominya. "Anda yang memegang hak penuh untuk menolaknya. Tidak ada satu pun barang yang boleh keluar dari gudang ini tanpa cap persetujuan Anda, dan upah bulanan Anda saya naikkan dua kali lipat."
+Neoth terdiam sejenak. Pertanyaan tentang kebanggaan seorang perajin tidak tertulis di diagram ekonominya. "Anda yang pegang hak penuh menolaknya. Tidak ada barang keluar tanpa cap Anda, dan upah bulanan Anda saya naikkan dua kali lipat."
 
 Maren menimbang-nimbang pisaunya di telapak tangan, melirik para pemuda yang menunggu arahan di meja jahit, lalu mendengus pelan. "Satu bulan. Kita lihat hasilnya."
 
@@ -176,4 +176,4 @@ Sebulan kemudian, rak-rak kayu di bekas gudang anggur itu telah penuh sesak oleh
 
 Seluruh prajurit barak sudah mendapatkan jatah mereka, penduduk kota Castellan sendiri tidak memiliki daya beli untuk memborong stok sebanyak itu, sementara sisa kas kerajaan yang boleh dipakai untuk modal usaha tinggal cukup untuk membiayai operasional selama dua bulan ke depan.
 
-Malam itu juga Neoth memanggil seluruh menteri dan panglima untuk rapat darurat. Di papan tulis di belakang kursinya, hanya ada satu agenda yang ditulis dengan huruf besar-besar: *Jalur Perdagangan*.
+Malam itu juga Neoth memanggil seluruh menteri dan panglima untuk rapat darurat. Di papan tulis di belakang kursinya, hanya ada satu agenda yang ditulis dengan huruf besar-besar: _Jalur Perdagangan_.
