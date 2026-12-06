@@ -72,7 +72,7 @@ Raja Bron terdiam lama sekali, memandangi wajah sembilan orang yang selama ini m
 
 Larut malam, pesta telah bubar dan aula yang megah itu kembali sunyi. Hanya tersisa tiga orang di meja utama, ditemani Pim yang berkeliling meniup lilin satu per satu atas perintah hemat menteri keuangan.
 
-"Pukulan bahumu di koridor kemarin siang itu," kata Neoth sambil meringis memijat pundaknya yang masih terasa ngilu, "apa memang harus sekeras itu?"
+"Pukulan bahumu di koridor beberapa hari lalu itu," kata Neoth sambil meringis memijat pundaknya yang masih terasa ngilu, "apa memang harus sekeras itu?"
 
 "Itu sudah kutahan agar pelan."
 
