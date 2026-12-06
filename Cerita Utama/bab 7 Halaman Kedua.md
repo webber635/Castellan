@@ -44,7 +44,7 @@ Seluruh ruangan rapat itu mendadak sunyi senyap. Tyberos menatap lurus ke mata N
 
 Tyberos menggaruk janggut kasarnya dengan gerakan pelan. Tidak ada satu pun gurauan atau tawa yang keluar dari mulutnya kali ini.
 
-Ysolde, yang sejak awal rapat sibuk meraut batang anak panah dengan pisau kecilnya, meniup serbuk kayu halus dari ujung bilah pisaunya. "Tiga ketukan," ucapnya tenang. Ia mengetukkan pangkal anak panah kayunya ke permukaan meja dengan irama jelas. *Tok, tok, tok.* "Bisa diketukkan pada cangkir minum, panci dapur, atau dinding kayu. Benda apa saja yang ada di dekatnya. Rekan satu tim yang berada paling dekat harus segera datang menghampiri dengan membawa alasan pengalih perhatian."
+Ysolde, yang sejak awal rapat sibuk meraut batang anak panah dengan pisau kecilnya, meniup serbuk kayu halus dari ujung bilah pisaunya. "Tiga ketukan," ucapnya tenang. Ia mengetukkan pangkal anak panah kayunya ke permukaan meja dengan irama jelas. _Tok, tok, tok._ "Bisa diketukkan pada cangkir minum, panci dapur, atau dinding kayu. Benda apa saja yang ada di dekatnya. Rekan satu tim yang berada paling dekat harus segera datang menghampiri dengan membawa alasan pengalih perhatian."
 
 "Dan bagaimana jika kebetulan tidak ada rekan satu tim yang berada di dekatnya saat itu?" tanya Neoth memastikan.
 
@@ -58,25 +58,25 @@ Corswain tidak mengucapkan sepatah kata pun sepanjang diskusi itu. Namun, ketika
 
 "Itu dia lubang jalan yang dikeluhkan para kusir gerobak, Tuan."
 
-Neoth berdiri mematung di tepi jalan tanah yang becek, memandangi sebuah genangan air berlumpur cokelat yang luasnya nyaris menyamai permukaan meja makan besar di istana. "Ini bukan lagi disebut lubang jalan. Ini sudah berubah menjadi kolam ikan."
+Neoth berdiri mematung di tepi jalan tanah yang becek, memandangi sebuah genangan air berlumpur cokelat yang luasnya nyaris menyamai permukaan meja makan besar di istana. "Ini bukan lagi disebut lubang jalan. Ini sudah berubah jadi kolam ikan."
 
 Pim segera membuka buku catatannya dan menulis dengan cepat. Maren, yang sengaja ikut datang meninjau lokasi karena dua kiriman gulungan kulitnya sempat tiba di bengkel dalam keadaan kotor terpercik lumpur, berdiri bersedekap di tepi jalan dengan raut wajah masam.
 
-"Selagi kau berdiri di sini dan tidak sibuk di meja kerjamu," buka Maren ketus, "aku ingin menanyakan soal campuran lilin benang milik orang-orang utara itu. Racikan lilin milik bengkel kita masih retak jika kulitnya ditekuk dalam suhu dingin yang ekstrem. Sementara campuran lilin buatan mereka sama sekali tidak retak."
+"Selagi kau berdiri di sini dan tidak sibuk di meja kerjamu," buka Maren ketus, "aku mau tanya soal campuran lilin benang milik orang-orang utara itu. Racikan lilin bengkel kita masih retak kalau kulitnya ditekuk dalam suhu dingin ekstrem. Sementara campuran lilin buatan mereka sama sekali tidak retak."
 
-"Apakah menurutmu serikat penjahit utara mau begitu saja memberi tahu resep rahasia mereka?"
+"Menurutmu serikat penjahit utara mau begitu saja kasih tahu resep rahasia mereka?"
 
-"Itu sepenuhnya menjadi urusanmu. Kau pejabat yang pandai bernegosiasi."
+"Itu urusanmu. Kau pejabat yang pandai bernegosiasi."
 
-"Baiklah. Aku akan segera menulis surat kepada Oswin dan menawarkan sebuah imbalan pengetahuan sebagai gantinya. Mungkin kita bisa menukarnya dengan pola penguat jahitan siku rancangan baru, tentu saja kalau Putri Aira setuju."
+"Baiklah. Aku segera tulis surat ke Oswin dan tawarkan imbalan pengetahuan sebagai gantinya. Mungkin kita bisa tukar dengan pola penguat jahitan siku rancangan baru, tentu kalau Putri Aira setuju."
 
-Maren menimbang-nimbang tawaran tukar menukar itu sejenak. "Boleh saja. Tapi jangan sekali-kali kau berikan pola potongan bahu yang baru kita revisi kemarin."
+Maren menimbang-nimbang tawaran tukar menukar itu sejenak. "Boleh saja. Tapi jangan sekali-kali kau kasih pola potongan bahu yang baru kita revisi kemarin."
 
 Mengenai masalah jalan tanah yang rusak parah, Neoth segera memanggil dua orang pekerja harian untuk menimbun bagian lubang yang paling dalam menggunakan batu kali dan kerikil kasar, lalu memerintahkan mereka untuk menggali sebuah parit saluran air kecil di sisi tepi jalan.
 
 "Kenapa harus repot-repot menggali parit di pinggirnya juga, Tuan?" tanya Pim heran.
 
-"Karena kalau air hujan yang turun tidak punya jalan keluar untuk mengalir pergi, bulan depan kita pasti akan bertemu lagi dengan kolam lumpur raksasa ini."
+"Soalnya kalau air hujan tidak punya jalan keluar buat mengalir pergi, bulan depan kita bakal ketemu lagi sama kolam lumpur raksasa ini."
 
 Pim mengangguk paham dan mencatat penjelasan teknis itu dengan lebih cepat lagi.
 
@@ -112,7 +112,7 @@ Corswain sedang duduk tenang di kursi favoritnya di dekat jendela perpustakaan k
 
 "Anda adalah seorang menteri keuangan kerajaan."
 
-"Justru karena aku menteri keuangan, aku tahu persis mana barang yang memang seharusnya diberikan secara gratis."
+"Justru karena aku menteri keuangan, aku tahu persis mana barang yang memang harus diberikan gratis."
 
 Corswain melipat lembar surat resmi itu dengan sangat hati-hati dan menyelipkannya dengan rapi ke dalam saku bagian dalam bajunya.
 
@@ -126,11 +126,11 @@ Aira berkedip heran sejenak, lalu wajahnya kembali cerah. "Tentu saja masih berl
 
 "Kalau begitu, sesi berikutnya kita lakukan lusa. Setelah jadwal latihan penyamaran saya selesai."
 
-Senyum lebar Aira langsung merekah penuh kemenangan. "Kebetulan sekali, aku baru saja menggambar rancangan gaun baru dengan tiga lapis hiasan renda."
+Senyum lebar Aira langsung merekah penuh kemenangan. "Kebetulan sekali, aku baru menggambar rancangan gaun baru dengan tiga lapis hiasan renda."
 
 "Cukup satu lapis renda saja," tawar Corswain datar.
 
-"Dua lapis renda, dan aku sendiri yang akan membawakan kue manis dari dapur istana."
+"Dua lapis renda, dan aku sendiri yang bakal bawakan kue manis dari dapur istana."
 
 Corswain tampak mempertimbangkan tawaran kompromi itu dengan sangat sungguh-sungguh. Melihat pemandangan itu, Neoth menarik sebuah kursi kayu dan duduk santai di seberang meja mereka. Untuk pertama kalinya sejak ia terlempar ke dunia ini, ada sebuah proses tawar-menawar ekonomi di dalam istana yang sama sekali tidak membutuhkan campur tangannya.
 
@@ -144,19 +144,19 @@ Maren langsung merebut gumpalan lilin kekuningan itu bahkan sebelum jari Neoth s
 
 "Apa kata orang tua utara itu soal harga penawaran kita?" tanya Maren tanpa mengalihkan mata dari ember air.
 
-Neoth membuka lembaran surat itu dan membaca halaman pertamanya. "Dia bersedia menerima penawaran pola penguat jahitan siku dari kita. Selain itu, dia juga menulis bahwa kualitas jahitan tepi kita masih membuatnya merasa sedih."
+Neoth membuka lembaran surat itu dan membaca halaman pertamanya. "Dia bersedia menerima tawaran pola penguat jahitan siku dari kita. Selain itu, dia juga menulis kualitas jahitan tepi kita masih membuatnya sedih."
 
-"Orang tua cerewet tidak tahu diri." Maren mengangkat potongan kulit dari dalam ember dingin dan melipatnya dengan keras sekali lagi. Permukaan kulit itu tetap lentur tanpa ada satu pun garis retakan. Kedua sudut bibir Maren bergerak naik sedikit menahan kepuasan. "Takaran racikan lilin ini akan langsung kucoba hari ini."
+"Orang tua cerewet tidak tahu diri." Maren mengangkat potongan kulit dari dalam ember dingin dan melipatnya dengan keras sekali lagi. Permukaan kulit itu tetap lentur tanpa ada satu pun garis retakan. Kedua sudut bibir Maren bergerak naik sedikit menahan kepuasan. "Takaran racikan lilin ini bakal langsung kucoba hari ini."
 
 Neoth membalik kertas surat itu dan beralih membaca halaman kedua. Senyum ringan di wajahnya hanya bertahan sampai baris ketiga.
 
 ## Halaman Kedua
 
-*Tiga hari sebelum surat balasan ini kutulis,* tulis Oswin dengan goresan tinta yang tampak terburu-buru, *dua orang asing yang mengenakan lencana resmi Kekaisaran datang berkunjung ke balai serikat penjahit kami. Mereka mengaku sebagai petugas pemungut bea cukai perbatasan. Namun sepanjang hidupku menjadi perajin, belum pernah ada petugas pemungut bea yang tertarik menanyakan detail teknik jahitan bahu sebuah mantel.*
+_Tiga hari sebelum surat balasan ini kutulis,_ tulis Oswin dengan goresan tinta yang tampak terburu-buru, _dua orang asing yang mengenakan lencana resmi Kekaisaran datang berkunjung ke balai serikat penjahit kami. Mereka mengaku sebagai petugas pemungut bea cukai perbatasan. Namun sepanjang hidupku menjadi perajin, belum pernah ada petugas pemungut bea yang tertarik menanyakan detail teknik jahitan bahu sebuah mantel._
 
-*Mereka mengajukan banyak pertanyaan memancing: dari mana kerajaan kecil seperti Castellan memperoleh modal usaha sebesar ini, berapa jumlah pekerja yang bekerja di bengkel kalian, apakah sepatu bot tahan air yang kalian buat juga dipakai oleh pasukan militer kerajaan, dan yang terakhir, siapa nama orang yang pertama kali mengusulkan sistem pembagian kerja dengan serikat kami.*
+_Mereka mengajukan banyak pertanyaan memancing: dari mana kerajaan kecil seperti Castellan memperoleh modal usaha sebesar ini, berapa jumlah pekerja yang bekerja di bengkel kalian, apakah sepatu bot tahan air yang kalian buat juga dipakai oleh pasukan militer kerajaan, dan yang terakhir, siapa nama orang yang pertama kali mengusulkan sistem pembagian kerja dengan serikat kami._
 
-*Yang Mulia Ratu Tundreos sudah menjawab dengan tegas bahwa seluruh urusan dagang utara adalah kedaulatan penuh Tundreos. Aku sendiri juga menjawab bahwa aku sudah terlalu tua dan pelupa untuk mengingat nama orang selatan. Namun, jumlah murid penjahit di serikatku sangat banyak, dan tidak semuanya pandai menjaga rahasia mulut mereka. Berhati-hatilah mengawasi langkahmu, Menteri.*
+_Yang Mulia Ratu Tundreos sudah menjawab dengan tegas bahwa seluruh urusan dagang utara adalah kedaulatan penuh Tundreos. Aku sendiri juga menjawab bahwa aku sudah terlalu tua dan pelupa untuk mengingat nama orang selatan. Namun, jumlah murid penjahit di serikatku sangat banyak, dan tidak semuanya pandai menjaga rahasia mulut mereka. Berhati-hatilah mengawasi langkahmu, Menteri._
 
 Neoth membaca ulang isi halaman kedua itu sekali lagi dalam diam. Suara ketukan palu kayu dan gesekan gunting para pekerja di sekeliling ruangan bengkel masih terdengar sama seperti tadi, tetapi mendadak terdengar sangat jauh dari telinganya.
 
@@ -174,9 +174,9 @@ Di ruang kerja istana, Raja Bron membaca lembaran surat peringatan dari Oswin it
 
 "Apakah perdagangan kita dengan utara melanggar salah satu isi perjanjian damai?" tanya Raja Bron tenang.
 
-"Tidak sama sekali, Yang Mulia. Perjanjian damai empat tahun lalu hanya membatasi jumlah pasukan aktif dan mewajibkan pembayaran upeti tahunan. Tidak ada satu pasal pun yang melarang kerajaan kita menjual sepatu bot atau pakaian hangat."
+"Tidak sama sekali, Yang Mulia. Perjanjian damai sekitar empat tahun lalu hanya membatasi jumlah pasukan aktif dan mewajibkan pembayaran upeti tahunan. Tidak ada satu pasal pun yang melarang kerajaan kita menjual sepatu bot atau pakaian hangat."
 
-"Empat tahun lalu, kerajaan kita tercatat pernah melanggar perjanjian," ujar Raja Bron dengan nada rendah. "Sejak hari kekalahan itu, pihak Kekaisaran tidak lagi membutuhkan alasan hukum yang kuat untuk mencurigai setiap gerak-gerik kita."
+"Sekitar empat tahun lalu, kerajaan kita tercatat pernah melanggar perjanjian," ujar Raja Bron dengan nada rendah. "Sejak hari kekalahan itu, pihak Kekaisaran tidak lagi membutuhkan alasan hukum yang kuat untuk mencurigai setiap gerak-gerik kita."
 
 Tyberos mendengus kasar. "Dua ekor tikus penyelidik mulai mengendus-endus. Aku bisa mengirimkan beberapa orang ke utara untuk memastikan kedua tikus itu tidak pernah pulang melaporkan apa pun."
 
@@ -198,11 +198,11 @@ Lima hari setelah pertemuan darurat tersebut, pintu ruang kerja Neoth diketuk pe
 
 "Ada seorang pedagang garam baru," lapor Corswain dengan suara datar. "Ia menyewa kamar di penginapan dekat gerbang selatan kota. Namun anehnya, tumpukan karung garam dagangannya sama sekali tidak berkurang sejak dua hari lalu."
 
-"Mungkin saja barang dagangannya memang sedang tidak laku di pasar."
+"Mungkin saja barang dagangannya memang tidak laku di pasar."
 
 "Ia bahkan tidak pernah repot-repot menawarkannya kepada pembeli. Ia justru lebih sering duduk di kedai dan membelikan minuman untuk para pekerja bengkel kulit kita saat jam pulang kerja."
 
-Neoth segera meletakkan pena bulunya. "Apakah ada orang di penginapan yang menyadari penyamaranmu?"
+Neoth segera meletakkan pena bulunya. "Ada orang di penginapan yang sadar penyamaranmu?"
 
 "Seorang pelayan senior penginapan sempat menyuruh saya membantu mengupas dua keranjang bawang di dapur belakang."
 
@@ -210,11 +210,11 @@ Neoth segera meletakkan pena bulunya. "Apakah ada orang di penginapan yang menya
 
 "Duduk berjaga di meja makan sebelah. Tidak ada keadaan darurat yang perlu diketuk."
 
-Neoth mengangguk lega mendengar sistem pengamanan tim itu berjalan lancar. "Informasi apa saja yang ditanyakan oleh pedagang garam palsu itu kepada para pekerja?"
+Neoth mengangguk lega mendengar sistem pengamanan tim itu berjalan lancar. "Informasi apa saja yang ditanyakan pedagang garam palsu itu ke para pekerja?"
 
 "Ia terus memancing pembicaraan mengenai sosok menteri keuangan yang baru. Berasal dari keluarga bangsawan mana, lahir di wilayah mana, dan sejak kapan mulai bekerja di dalam istana."
 
-"Lalu apa jawaban para pekerja kita?"
+"Lalu apa jawaban pekerja kita?"
 
 "Tidak ada satu pun yang tahu asal-usul Anda."
 
@@ -226,11 +226,11 @@ Malam harinya, Neoth meminta Pim untuk mengumpulkan dan membawa seluruh berkas a
 
 Setengah jam kemudian, Pim kembali masuk ke ruangan dengan wajah pucat pasi. "Dokumen daftar upeti asli yang lama memang sudah disimpan rapat di ruang arsip bawah tanah, Tuan. Tetapi... salinan tembusan awalnya ternyata sudah terlanjur dikirimkan melalui kurir berkuda ke ibu kota Kekaisaran sebelum Tuan menolak di aula."
 
-"Apa saja isi tulisan yang tercantum di dalam salinan itu?" tanya Neoth tegang.
+"Apa saja isi tulisan di salinan itu?" tanya Neoth tegang.
 
 "Tercatat satu orang manusia. Dipanggil melalui ritual dari dunia lain." Pim menelan ludahnya dengan susah payah. "Lalu pada bulan berikutnya, istana kita mengirimkan surat ralat resmi. Menyebutkan bahwa barang setoran tersebut diganti dengan pelunasan uang perak."
 
-"Apakah namaku sudah tertulis di surat pertama itu?"
+"Namaku sudah tertulis di surat pertama itu?"
 
 "Belum ada, Tuan. Waktu surat itu dikirim, Tuan sendiri belum memilih nama."
 
