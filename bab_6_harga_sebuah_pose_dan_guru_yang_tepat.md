@@ -418,7 +418,7 @@ Tyberos mendengus keras, meskipun tidak ada sedikit pun tanda kemarahan di wajah
 
 "Aku hanya mencari orang yang paling ahli di bidangnya untuk mengajar. Dan Jenderal, besok kita perlu berbicara serius mengenai penetapan kode tanda bahaya bagi anggota pasukan yang sedang menyamar."
 
-Senyum di wajah Tyberos perlahan menipis. Ia memandang ke arah pintu tempat Corswain keluar tadi, lalu menganggukkan kepalanya pelan. "Besok pagi. Datanglah ke ruang rapat barak."
+Senyum di wajah Tyberos perlahan menipis. Ia memandang ke arah pintu tempat Corswain keluar tadi, lalu menganggukkan kepalanya pelan. "Pertemuan bulanan di barak sudah dekat. Kita bahas di sana."
 
 Sementara itu, Aira sudah kembali berdiri menghadapi meja sketsa polanya. "Sesi pelajaran penyamaran berikutnya akan diadakan lusa," katanya riang. "Dan jangan sampai lupa menyiapkan jatah kain beludruku."
 
