@@ -8,7 +8,7 @@ Jari telunjuk Neoth bergeser menyusuri garis pantai dan pegunungan ke arah utara
 
 "Dan bagaimana dengan Kekaisaran?" sela menteri lainnya cemas. "Kalau mata-mata atau utusan mereka tahu kita mulai berdagang secara mandiri..."
 
-"Itu masalah yang akan datang di masa depan," potong Neoth tenang. "Gudang yang penuh sesak sementara kas menipis adalah masalah hari ini."
+"Itu masalah nanti," potong Neoth tenang. "Gudang yang penuh sesak sementara kas menipis adalah masalah hari ini."
 
 Di sudut ruangan, Jenderal Tyberos bangkit dari kursinya yang berderit. "Aku sendiri yang akan memimpin pasukan pengawal ke utara."
 
@@ -38,7 +38,7 @@ Aula istana Tundreos dibangun dari batu granit kelabu dengan perapian raksasa ya
 
 "Kalau begitu, mari kita uji di dingin utara, Yang Mulia," tawar Neoth tenang. "Pilih dua orang penjaga gerbang Anda yang paling tangguh. Satu mengenakan pakaian buatan kami, satu lagi mengenakan pakaian musim dingin terbaik buatan serikat Anda. Biarkan keduanya berdiri berjaga di menara luar semalaman penuh. Jika penjaga yang memakai pakaian kami menyerah lebih dulu, seluruh muatan enam gerobak ini menjadi milik Anda secara cuma-cuma."
 
-"Kau baru saja mempertaruhkan upah tiga puluh orang pekerja di belakang punggungku," bisik Tyberos tajam di telinganya.
+"Kau baru saja mempertaruhkan upah tiga puluh pekerja," bisik Tyberos tajam di telinganya.
 
 "Aku tahu. Tolong jangan diingatkan."
 
@@ -64,7 +64,7 @@ Di bengkel serikat penjahit Tundreos, kehadiran Neoth disambut dengan dengusan d
 
 Neoth tidak punya jawaban diplomatis yang cepat untuk anak sekecil itu. Sore harinya, di bawah cahaya lampu minyak, ia duduk menulis ulang rincian pembagian upah pemasangan agar para murid serikat juga ikut dihitung dan menerima bagian resmi, lalu menempelkan lembar perhitungan itu di papan pengumuman bengkel.
 
-Keesokan paginya, ia mencoba ikut menjahit potongan kain sisa untuk mengisi waktu. Hasil tusukannya begitu berantakan dan bengkok sampai Oswin tidak tahan melihatnya dan merebut kain itu dari tangannya. "Kau sedang menjahit atau menyiksa kainnya! Lihat baik-baik. Jahitan bahu harus dilipat dua kali seperti ini, benangnya dilumuri lilin agar tidak putus kena es, dan arah tusukannya harus menghadap ke bawah angin supaya salju tidak menyelip masuk."
+Keesokan paginya, ia mencoba ikut menjahit potongan kain sisa untuk mengisi waktu. Hasil tusukannya begitu berantakan dan bengkok sampai Oswin tidak tahan melihatnya dan merebut kain itu dari tangannya. "Kau ini menjahit atau menyiksa kain! Lihat baik-baik. Jahitan bahu harus dilipat dua kali seperti ini, benangnya dilumuri lilin agar tidak putus kena es, dan arah tusukannya harus menghadap ke bawah angin supaya salju tidak menyelip masuk."
 
 Setelah menyelesaikan seluruh lipatan itu dengan gerakan tangan yang terlatih, barulah Oswin tersadar bahwa ia baru saja membocorkan rahasia teknik bengkelnya kepada pesaing dari selatan. Orang tua itu terdiam kaku dengan jarum masih menggantung di udara.
 

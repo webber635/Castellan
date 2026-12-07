@@ -150,7 +150,7 @@ Langit sore sudah memerah jingga ketika Neoth melangkah meninggalkan kompleks ba
 
 Bunyi dentingan tali busur yang nyaring menghentikan langkah kakinya.
 
-Suara itu datang dari arah lapangan panahan di sisi barat barak, terdengar teratur seperti tetesan air hujan. Satu denting tajam, disusul satu hentakan tumpul kayu yang menancap. Di ujung lapangan latihan itu berdiri seseorang bertubuh kecil dan ramping—tingginya menurut taksiran mata Neoth hanya sekitar seratus lima puluh sentimeter—berambut panjang yang dikuncir tinggi, dengan raut wajah cantik yang disepuh cahaya matahari senja. Di hadapannya berjajar empat buah boneka jerami sasaran. Bagian tengah setiap sasaran sudah begitu sesak dipenuhi anak panah sampai gagang-gagang kayunya mekar menyerupai seikat jerami kering.
+Suara itu datang dari arah lapangan panahan di sisi barat barak, terdengar teratur seperti tetesan air hujan. Satu denting tajam, disusul satu hentakan tumpul kayu yang menancap. Di ujung lapangan latihan itu berdiri seseorang bertubuh kecil dan ramping—tingginya menurut taksiran mata Neoth hanya sekitar seratus lima puluh sentimeter—berambut panjang hitam pekat yang dikuncir tinggi, dengan raut wajah cantik yang disepuh cahaya matahari senja. Di hadapannya berjajar empat buah boneka jerami sasaran. Bagian tengah setiap sasaran sudah begitu sesak dipenuhi anak panah sampai gagang-gagang kayunya mekar menyerupai seikat jerami kering.
 
 Orang itu membungkuk menarik empat batang anak panah sekaligus dari tanah dan menjepitnya dengan lincah di sela-sela jemarinya. Empat denting tali busur menyusul beruntun, saking cepatnya hingga nyaris terdengar menjadi satu bunyi panjang. Keempat boneka sasaran tersentak mundur bergantian. Anak panah terakhir melesat membelah gagang anak panah yang sudah lebih dulu tertancap di pusat sasaran.
 
@@ -168,7 +168,7 @@ Baru ketika pemanah itu menolehkan wajahnya sedikit untuk mengambil anak panah b
 
 "Seluruh orang di istana dan barak tahu nama Anda. Anda pejabat yang membayarkan gaji kami tepat waktu."
 
-Neoth menyandarkan lengannya pada pagar kayu, merasa sedikit tersanjung. "Kemampuan memanahmu luar biasa hebat. Tapi langit sudah hampir gelap. Tidak baik bagi seorang anak gadis berada di lapangan latihan sendirian saat hari mulai gelap. Mau saya panggilkan prajurit pengawal untuk mengantar pulang ke kota?"
+Neoth menyandarkan lengannya pada pagar kayu, merasa sedikit tersanjung. "Kemampuan memanah Anda luar biasa. Tapi langit sudah hampir gelap. Tidak baik bagi seorang anak gadis berada di lapangan latihan sendirian saat hari mulai gelap. Mau saya panggilkan prajurit pengawal untuk mengantar pulang ke kota?"
 
 Tali busur di tangan orang itu ditarik penuh hingga menyentuh sudut pipinya.
 
@@ -184,7 +184,7 @@ Neoth membuka mulutnya, lalu menutupnya kembali tanpa suara. Ia buru-buru memeri
 
 Dari nada suaranya yang datar, kebiasaan disangka sebagai perempuan itu jelas bukanlah kebiasaan yang ia sukai.
 
-"Kalau boleh tahu, siapa namamu? Kemarin sore di perpustakaan saya lupa menanyakannya."
+"Kalau boleh tahu, siapa nama Anda? Kemarin sore di perpustakaan saya lupa menanyakannya."
 
 "Corswain."
 
@@ -262,25 +262,25 @@ Gerakan tangan Aira berhenti seketika. "Selama ini orang-orang di istana hanya m
 
 ## Harga Sebuah Korset
 
-"Kalau Tuan Putri mulai bekerja secara resmi di bengkel," tanya Corswain datar, "apakah itu berarti perjanjian konyol kita di sini selesai?"
+"Kalau kau resmi kerja di bengkel," tanya Corswain datar, "perjanjian konyol kita selesai?"
 
 "Tentu saja tidak. Perancang busana selalu butuh model tetap. Empat musim dalam setahun, masing-masing tiga warna."
 
-Corswain duduk kembali di kursinya dengan bahu merosot lemas. "Seharusnya saya tadi diam saja."
+Corswain duduk kembali di kursinya dengan bahu merosot lemas. "Seharusnya aku diam saja."
 
 "Menjadi model peragaan itu pekerjaan profesional," sela Neoth menengahi. "Ada upahnya untuk setiap sesi, dan kau berhak menolak kalau tidak sesuai. Soal izin perpustakaan ini, biar aku yang mengurusnya langsung lewat Yang Mulia Raja, bebas tanpa syarat."
 
 Aira terdiam mendengar ucapan itu. Pita sutra di tangannya terkulai turun. "Kamu sebenci itu dengan perjanjian kita?"
 
-Corswain memandangi pita di tangan sang putri cukup lama sebelum menjawab. "Saya tidak pernah membenci teman membacanya. Saya hanya membenci korsetnya yang mencekik."
+Corswain memandangi pita di tangan sang putri cukup lama sebelum menjawab. "Aku tidak pernah benci teman membacanya. Aku cuma benci korsetnya."
 
 "Kenapa tidak bilang dari dulu?"
 
-"Saya takut izin pinjam bukunya ikut ditarik."
+"Aku takut izin bukunya ikut ditarik."
 
 Aira meletakkan pita-pitanya di atas meja dengan gerakan pelan. "Buku-buku di sini tidak akan pernah hilang darimu," katanya lembut. "Maafkan aku." Setelah terdiam beberapa saat, ia kembali menambahkan dengan nada ragu, "Tanpa korset, kalau begitu. Kalau kamu masih mau bantu aku."
 
-Corswain melirik angka perkiraan upah harian yang baru saja ditulis Neoth di atas secarik kertas. "Setelah dipikir ulang, sepertinya saya menyesal lebih sedikit sekarang."
+Corswain melirik angka perkiraan upah harian yang baru saja ditulis Neoth di atas secarik kertas. "Setelah dipikir lagi, sepertinya aku tidak terlalu menyesal."
 
 Aira tersenyum lega dan mulai mengumpulkan kembali pita-pitanya. Di ambang pintu perpustakaan, ia berbalik menoleh ke arah Neoth. "Menteri, rancangan pakaian kerja pertama saya akan dibawa ke bengkel besok sore. Jangan hanya kirim Pim untuk melihatnya."
 
@@ -288,7 +288,7 @@ Aira tersenyum lega dan mulai mengumpulkan kembali pita-pitanya. Di ambang pintu
 
 "Sudah saya periksa di meja sekretaris. Jadwal Anda besok sore kosong."
 
-Pintu perpustakaan tertutup. Corswain sama sekali tidak mengangkat mata dari halaman bukunya. "Kedua telinga Anda memerah."
+Pintu perpustakaan tertutup. Corswain sama sekali tidak mengangkat mata dari halaman bukunya. "Telingamu merah."
 
 "Udara di sini memang agak panas."
 

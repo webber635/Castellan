@@ -16,7 +16,7 @@ Kursi kayu di bawah tubuh Tyberos mengerang keras saat sang jenderal mencondongk
 
 Neoth menatap wajah Corswain lama sekali tanpa berkedip. Di dalam kepalanya seketika terbayang sosok seorang pelayan kedai yang mendaratkan cangkir minum di atas meja seperti hendak menggorok leher tamunya, seakan-akan kejadian memalukan di bengkel beberapa hari lalu itu sudah terhapus bersih dari ingatan bumi. Tatapan mata Neoth kira-kira menyarankan agar pemanah legendaris itu segera mencari cermin.
 
-"Kenapa Anda menatap saya seperti itu?" tanya Corswain heran.
+"Kenapa kau menatapku begitu?" tanya Corswain heran.
 
 "Tidak apa-apa." Neoth mengalihkan pandangannya kembali kepada sang jenderal. "Siapa sebenarnya Arabele itu?"
 
@@ -60,7 +60,7 @@ Arabele mengamati wajah kurus Neoth dalam diam selama beberapa detik, lalu untuk
 
 "Silakan sebutkan permintaannya."
 
-"Seribu batang tombak perang berkualitas baik. Waktu pengerjaan lima bulan. Penuhi pesanan itu tepat waktu, dan menteri keuanganmu ini diizinkan untuk tetap tinggal di Castellan."
+"Seribu batang tombak perang berkualitas baik. Waktu pengerjaan lima bulan. Penuhi pesanan itu tepat waktu, dan menteri keuangan ini diizinkan untuk tetap tinggal di Castellan."
 
 "Dan bagaimana jika kami gagal memenuhinya?"
 
@@ -194,7 +194,7 @@ Tanpa berkata apa-apa, Corswain mengambil tombak kedua, menyeimbangkannya di ata
 
 "Padahal sepuluh tombak itu sudah kuhitung sebagai bagian dari seribu pesanan," protes Neoth lemas.
 
-"Ini bukan bagian dari seribu pesanan, tapi bagian dari daftar prajurit yang akan mati konyol di medan perang." Corswain mengangkat patahan gagang kayu itu ke depan wajah Neoth. "Arah serat kayunya terpotong miring. Ayah saya dulu selalu membelah batang kayu mengikuti garis seratnya secara alami, bukan memotongnya dengan gergaji sesuka hati. Setelah itu kayunya harus dikeringkan perlahan di tempat yang teduh agar tidak melengkung."
+"Ini bukan bagian dari seribu pesanan, tapi bagian dari daftar prajurit yang akan mati konyol di medan perang." Corswain mengangkat patahan gagang kayu itu ke depan wajah Neoth. "Arah serat kayunya terpotong miring. Ayahku dulu selalu membelah batang kayu mengikuti garis seratnya secara alami, bukan memotongnya dengan gergaji sesuka hati. Setelah itu kayunya harus dikeringkan perlahan di tempat yang teduh agar tidak melengkung."
 
 "Lalu bagaimana dengan pemasangan mata tombaknya supaya tidak goyang?"
 
@@ -206,7 +206,7 @@ Corswain mengambil sepotong kayu keras, mencabut pisau kecilnya, dan meraut ujun
 
 "Dan setiap batang tombak yang selesai dirakit harus diuji kekuatannya dengan cara kasar yang barusan kaulakukan tadi," tambah Neoth tegas.
 
-"Ayah saya sebenarnya hanya seorang pembuat busur panah dan perkakas pertanian. Namun beliau selalu berpesan bahwa senjata atau perkakas yang akan dipegang oleh orang lain harus diuji jauh lebih keras daripada barang yang akan dipakai sendiri."
+"Ayahku cuma pembuat busur dan perkakas tani. Tapi dia selalu bilang, barang yang dipegang orang lain harus diuji lebih keras daripada barang sendiri."
 
 ## Warna Kuning
 
@@ -236,12 +236,12 @@ Sumbat tanah liat di bagian bawah tungku segera dibobol menggunakan batang besi 
 
 Neoth mencoret-coret perhitungan waktu di buku catatannya. Satu bulan penuh dari tenggat waktu lima bulan sudah habis terpakai hanya untuk membangun tanur, dan dari seribu batang tombak yang dijanjikan kepada Arabele, belum ada satu batang pun yang selesai terwujud.
 
-Tepat di sebelah kirinya, Corswain tiba-tiba mengulurkan telapak tangannya yang terbuka lebar. "Upah saya."
+Tepat di sebelah kirinya, Corswain tiba-tiba mengulurkan telapak tangannya yang terbuka lebar. "Upahku."
 
 Neoth menoleh heran. "Upah untuk apa lagi kali ini?"
 
-"Untuk dua ilmu berharga yang baru saja saya berikan kepada Anda."
+"Untuk dua ilmu yang barusan kuberikan."
 
 "Kukira hubungan kita di perpustakaan itu teman membaca yang saling bantu."
 
-"Anda sendiri yang sering mengatakan bahwa Anda adalah seorang menteri keuangan kerajaan," balas Corswain datar tanpa ekspresi. "Anda tentu tahu persis mana pengetahuan yang gratis dan mana yang harus dibayar." Pemanah itu terdiam berpikir sejenak, lalu menurunkan tangannya sedikit. "Ilmu tembikar dari mendiang ibu saya berikan secara gratis. Sedangkan ilmu kayu dari ayah saya, Anda harus membayarnya."
+"Kau sendiri yang sering bilang kau menteri keuangan," balas Corswain datar tanpa ekspresi. "Pasti tahu mana ilmu yang gratis dan mana yang harus dibayar." Pemanah itu terdiam berpikir sejenak, lalu menurunkan tangannya sedikit. "Ilmu ibuku gratis. Ilmu ayahku, kau bayar."

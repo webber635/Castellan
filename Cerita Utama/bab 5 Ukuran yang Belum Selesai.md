@@ -40,7 +40,7 @@ Tyberos mengangkat sebelah alisnya yang tebal. "Model?"
 
 "Untuk pakaian rancangan Putri Aira. Corswain sepakat jadi model peragaan di bengkel. Kesepakatan kerja mereka berdua sudah cukup jelas sekarang."
 
-"Ah, urusan gaun dan pita itu." Tyberos menggaruk janggut kasarnya. Ia tampak berpikir serius sejenak. "Kegiatan begitu tidak akan menumpulkan anak panahnya, kan?"
+"Ah, urusan gaun dan pita itu." Tyberos menggaruk janggut kasarnya. Ia tampak berpikir serius sejenak. "Itu tidak bikin panahnya tumpul, kan?"
 
 Neoth tersenyum tipis. "Kurasa tidak."
 
@@ -328,7 +328,7 @@ Pim menatap mantel kain tebal di tangannya dengan bingung. "Ini dibuat untuk say
 
 "Ya. Pakai saja dulu."
 
-"Apakah ada yang salah dengan pakaian dinas saya yang sekarang?"
+"Pakaian saya yang sekarang ada yang salah, Tuan Putri?"
 
 "Tidak ada. Aku cuma mau uji kenyamanan rancangan baruku."
 
@@ -384,11 +384,11 @@ Di dunia asalnya dulu, Neoth sudah terlalu sering bertemu dengan atasan maupun r
 
 ## Tawaran Kedua
 
-Saat matahari sudah tenggelam dan Neoth hendak berpamitan pulang ke istana, ia melihat sosok Corswain berdiri tenang di dekat pintu masuk bengkel. Rambut panjangnya yang kemerahan diikat tinggi seperti biasa. Ia mengenakan pakaian latihan yang sederhana, dengan sebuah buku bacaan kecil terselip di bawah ketiaknya.
+Saat matahari sudah tenggelam dan Neoth hendak berpamitan pulang ke istana, ia melihat sosok Corswain berdiri tenang di dekat pintu masuk bengkel. Rambut panjangnya yang hitam pekat diikat tinggi seperti biasa. Ia mengenakan pakaian latihan yang sederhana, dengan sebuah buku bacaan kecil terselip di bawah ketiaknya.
 
 "Corswain?" panggil Neoth menyapa.
 
-Pemuda itu menoleh. "Saya datang mencari Aira."
+Pemuda itu menoleh. "Aku cari Aira."
 
 "Dia masih di ruangan belakang."
 
@@ -396,7 +396,7 @@ Corswain melirik mantel kerja yang masih dikenakan oleh Pim di sudut ruangan, la
 
 "Kurang lebih begitu."
 
-"Saya juga harus ikut memakainya hari ini?"
+"Aku harus ikut pakai hari ini?"
 
 "Tidak untuk hari ini."
 
@@ -404,7 +404,7 @@ Corswain melirik mantel kerja yang masih dikenakan oleh Pim di sudut ruangan, la
 
 Neoth mengangkat sebelah alisnya. "Kau bahkan belum lihat bentuk pakaiannya."
 
-"Saya sudah lihat deretan jarum pentul di atas meja kerja di dalam."
+"Aku sudah lihat jarum pentul di meja dalam."
 
 Neoth tertawa kecil mendengar alasan logis tersebut. Corswain melangkah masuk ke dalam ruangan kerja dan menyapa Aira dengan anggukan singkat. Mereka berdua berbincang sebentar mengenai rancangan pakaian baru, lalu Aira menunjukkan salah satu lembar gambar sketsa pakaian luar. Corswain mengamati gambar tersebut beberapa saat tanpa banyak berkomentar.
 
@@ -424,7 +424,7 @@ Neoth memperhatikan percakapan teknis di antara mereka berdua. Ia baru menyadari
 
 Ketika Aira kembali tenggelam dalam kesibukan menggambar revisi polanya, Neoth melangkah mendekati Corswain yang bersandar di dekat rak kayu. "Aku sebenarnya mau membicarakan sesuatu yang penting denganmu."
 
-Corswain menutup buku kecil di tangannya. "Silakan bicara."
+Corswain menutup buku kecil di tangannya. "Bicaralah."
 
 Neoth sempat merasa ragu sejenak. Ia tidak ingin memulai percakapan ini dengan nada yang membuat Corswain merasa sedang diperintah oleh pejabat sipil. "Jenderal Tyberos kemarin malam sempat cerita kepadaku soal pengalamanmu dalam misi penyamaran."
 
@@ -436,21 +436,21 @@ Raut wajah Corswain sama sekali tidak berubah. "Apa saja yang diceritakan orang 
 
 "Dan penyamaranmu itu selalu berhasil dengan sangat baik."
 
-Corswain mengangguk pelan. "Dan saya sama sekali tidak menyukai tugas itu," ucapnya datar. Ia mengembuskan napas pendek, seolah sedang mengingat kembali sebuah kenangan yang sangat tidak menyenangkan. "Banyak prajurit musuh yang bersikap kurang ajar dan menggoda saya saat saya menyamar. Saya harus berusaha keras menahan amarah agar tidak langsung mematahkan leher mereka di tempat."
+Corswain mengangguk pelan. "Dan aku sama sekali tidak suka tugas itu," ucapnya datar. Ia mengembuskan napas pendek, seolah sedang mengingat kembali sebuah kenangan yang sangat tidak menyenangkan. "Banyak prajurit musuh kurang ajar dan menggodaku. Susah sekali menahan diri supaya tidak langsung mematahkan leher mereka."
 
 "T-tapi taktik itu terbukti efektif sekali, bukan?" Neoth masih berusaha mencari celah.
 
-"Memang iya. Bisa dibilang keberhasilan penyusupan kami menaklukkan Kastil Bulan dulu salah satunya karena bantuan penyamaran itu." Corswain menutup bukunya rapat-rapat dan menatap lurus ke arah Neoth. "Terus terang saja, Menteri, sebenarnya apa yang Anda inginkan dari saya?"
+"Memang. Kastil Bulan dulu jatuh salah satunya karena penyamaran itu." Corswain menutup bukunya rapat-rapat dan menatap lurus ke arah Neoth. "Terus terang saja, Menteri. Kau mau apa dariku?"
 
 Neoth menghela napas pasrah, memutuskan untuk tidak berputar-putar lagi. "Baiklah. Jenderal Tyberos sangat menyukai efektivitas taktik penyamaranmu dan memintaku mengajarimu cara bersikap supaya penyamaranmu jauh lebih alami lagi."
 
-"Ah, sudah saya duga orang tua itu. Dia pasti hanya berniat mencari cara baru untuk mempermalukan saya."
+"Sudah kuduga. Orang tua itu cuma cari cara baru buat mempermalukanku."
 
-Neoth sedikit gelisah melihat reaksi dingin tersebut. Namun, sebelum ia sempat membela diri, Corswain kembali bersuara. "Tapi, jika hal ini memang menyangkut kelancaran misi kerajaan ke depannya, tawarannya masih bisa dipertimbangkan."
+Neoth sedikit gelisah melihat reaksi dingin tersebut. Namun, sebelum ia sempat membela diri, Corswain kembali bersuara. "Tapi kalau memang demi misi, masih bisa kupertimbangkan."
 
 Neoth mengangguk cepat dengan penuh semangat. "Tentu saja! Aku juga berpikir latihan ini sebaiknya dianggap bagian dari persiapan strategi militer, bukan latihan aneh-aneh."
 
-Corswain menatap wajah Neoth dengan tatapan menilai selama beberapa saat. "Kalau begitu, hal apa saja yang rencananya ingin Anda ajarkan kepada saya?"
+Corswain menatap wajah Neoth dengan tatapan menilai selama beberapa saat. "Lalu kau mau mengajariku apa?"
 
 "Terus terang, belum kupikirkan semuanya secara rinci. Aku perlu tahu dulu bagaimana caramu menyamar selama ini dan bagian mana yang paling sulit dilakukan."
 
@@ -466,7 +466,7 @@ Neoth mengangguk pelan. "Karena mereka sering menggodamu?"
 
 Neoth hampir saja tersenyum mendengar jawaban jujur itu, tetapi buru-buru mengurungkannya. "Baiklah. Kita mulai melatihnya dari bagian itu."
 
-Corswain membuka kembali halaman bukunya yang tertunda. "Saya akan mempertimbangkan tawarannya. Tapi jangan pernah berharap saya mau mengenakan pakaian yang menyiksa dan tidak nyaman selama latihan."
+Corswain membuka kembali halaman bukunya yang tertunda. "Kupertimbangkan. Tapi jangan harap aku mau pakai baju yang menyiksa."
 
 "Tenang saja, tidak ada yang memintamu pakai korset."
 

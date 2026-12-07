@@ -16,9 +16,9 @@ Neoth memandangi deretan pakaian-pakaian mungil di atas meja, lalu kembali menat
 
 Aira mengangkat kedua bahunya santai. "Kita lihat saja hasilnya sebentar lagi."
 
-Seolah-olah dipanggil oleh percakapan mereka berdua, pintu kayu bengkel berderit terbuka. Corswain melangkah masuk dengan rambut panjang kemerahannya yang diikat tinggi seperti biasa. Ia mengenakan pakaian latihan yang sederhana dan membawa sebuah buku bacaan kecil di tangan kanannya.
+Seolah-olah dipanggil oleh percakapan mereka berdua, pintu kayu bengkel berderit terbuka. Corswain melangkah masuk dengan rambut panjang hitam pekatnya yang diikat tinggi seperti biasa. Ia mengenakan pakaian latihan yang sederhana dan membawa sebuah buku bacaan kecil di tangan kanannya.
 
-"Saya datang," ucapnya singkat.
+"Aku datang," ucapnya singkat.
 
 Wajah Aira langsung berseri-seri menyambutnya. "Tepat waktu sekali!"
 
@@ -26,15 +26,15 @@ Corswain melirik ke arah meja panjang. Langkah kakinya terhenti seketika saat ta
 
 "Benar sekali."
 
-Corswain perlahan menolehkan kepalanya menatap Neoth. "Saya tetap akan dibayar penuh untuk sesi ini, kan?" ucapnya dengan nada sedikit kesal.
+Corswain perlahan menolehkan kepalanya menatap Neoth. "Aku tetap dibayar penuh, kan?" ucapnya dengan nada sedikit kesal.
 
 Neoth mengangguk mantap. "Tentu saja. Itu sudah bagian resmi dari kesepakatan kerja kalian."
 
-"Bagus." Corswain meletakkan buku kecilnya dengan hati-hati di sudut meja yang bersih. "Kalau begitu, mari kita segera selesaikan."
+"Bagus." Corswain meletakkan buku kecilnya dengan hati-hati di sudut meja yang bersih. "Kalau begitu, cepat selesaikan."
 
 Aira tampak sangat puas melihat sikap kooperatif tersebut. "Kamu tidak perlu memasang wajah sesengsara itu."
 
-"Saya hanya ingin tahu berapa lama sesi ini akan berlangsung."
+"Aku cuma mau tahu ini berapa lama."
 
 "Tidak akan lama."
 
@@ -64,9 +64,9 @@ Pemuda itu melakukannya. Aira mengangguk-angguk puas. "Bagian lingkar lengannya 
 
 Maren ikut melangkah mendekat untuk memeriksa mutu jahitannya. Perajin tua itu menarik-narik sedikit sambungan kain di bagian bahu dengan jemarinya yang kasar. "Jahitan di sebelah sini harus diperkuat lagi pakai benang rangkap. Anak-anak kecil sering narik pakaian mereka kasar-kasar waktu main. Kalau jahitannya terlalu tipis, bagian bahu ini bakal cepat robek."
 
-Aira segera mengambil sepotong kapur jahit dari sakunya dan membuat tanda garis kecil di bahu mantel tersebut. "Baik, Tuan Maren. Akan langsung kuperbaiki polanya."
+Aira segera mengambil sepotong kapur jahit dari sakunya dan membuat tanda garis kecil di bahu mantel tersebut. "Baik, Nyonya Maren. Akan langsung kuperbaiki polanya."
 
-Corswain berdiri diam menunggu mereka berdua selesai berdiskusi. "Apakah pemeriksaan mantel ini sudah selesai?"
+Corswain berdiri diam menunggu mereka berdua selesai berdiskusi. "Mantelnya sudah?"
 
 "Belum. Coba jalan ke depan beberapa langkah."
 
@@ -78,7 +78,7 @@ Corswain mempercepat langkah kakinya.
 
 "Berhenti! Bagus. Sekarang coba berjongkok."
 
-Corswain menolehkan kepalanya menatap sang putri. "Untuk apa saya harus berjongkok?"
+Corswain menolehkan kepalanya menatap sang putri. "Buat apa jongkok?"
 
 "Aku mau lihat apa lipatan kain di bawah mantel ini mengganggu gerakan kaki waktu anak-anak main di tanah."
 
@@ -106,7 +106,7 @@ Aira mengangguk paham. "Mungkin kita bisa tambah lubang tali pengikat di bagian 
 
 "Ide itu jauh lebih baik dan awet."
 
-Corswain berdiri tegak menunggu di tengah ruangan. "Apakah saya masih perlu melakukan gerakan sesuatu lagi?"
+Corswain berdiri tegak menunggu di tengah ruangan. "Masih ada gerakan lain?"
 
 Aira memandangi penampilan Corswain dari ujung kepala hingga ke ujung kaki. "Tidak perlu. Ganti saja ke pakaian berikutnya."
 
@@ -132,11 +132,11 @@ Aira mengangguk patuh dan mencatat masukan berharga itu. Neoth, yang sejak tadi 
 
 "Anak-anak kecil di kota bawah bisa jauh lebih susah diatur daripada pasukan prajurit di barak," sahut Maren ketus tanpa mengalihkan pandangannya dari garis jahitan.
 
-Neoth sama sekali tidak punya alasan untuk membantah pernyataan itu. Corswain menatap wajah Aira dengan penuh harap. "Apakah sesi pengujian hari ini sudah selesai semuanya?"
+Neoth sama sekali tidak punya alasan untuk membantah pernyataan itu. Corswain menatap wajah Aira dengan penuh harap. "Hari ini sudah selesai semua?"
 
 Aira memeriksa daftar catatan di tangannya. "Sepertinya sudah selesai."
 
-Corswain mengangguk pelan. Ia segera berjalan kembali masuk ke balik tirai dan berganti mengenakan pakaian latihannya semula. Ketika melangkah keluar, ia langsung meraih buku kecilnya dari atas meja. "Sudah beres semua, kan? Kalau begitu saya permisi pergi dulu."
+Corswain mengangguk pelan. Ia segera berjalan kembali masuk ke balik tirai dan berganti mengenakan pakaian latihannya semula. Ketika melangkah keluar, ia langsung meraih buku kecilnya dari atas meja. "Beres, kan? Aku pergi."
 
 ## Pakaian Keempat
 
@@ -186,7 +186,7 @@ Corswain berdiri mematung diam di tengah ruangan, hanya mengikuti arah gerakan A
 
 "Hm?"
 
-"Apakah pengukurannya sudah cukup?"
+"Ukurannya sudah cukup?"
 
 "Sebentar lagi." Aira masih asyik menuliskan ukuran dan memberikan beberapa tanda koreksi pada gambar sketsa gaun tersebut.
 
@@ -198,7 +198,7 @@ Neoth mengangguk-angguk pelan, otaknya langsung menghitung potensi keuntungan ba
 
 "Tepat sekali!"
 
-Corswain melirik ke arah mereka berdua dengan tatapan jengah. "Sudah selesai, ya, saya mau ganti baju."
+Corswain melirik ke arah mereka berdua dengan tatapan jengah. "Sudah, ya. Aku mau ganti baju."
 
 "Tunggu sebentar!" seru Aira cepat. "Aku juga butuh ekspresi wajah yang pas buat lihat keserasian gaunnya. Coba lakukan pose anggun seperti yang pernah kuajarkan di perpustakaan."
 
@@ -312,7 +312,7 @@ Corswain bahkan belum sempat duduk di kursi. Pemuda itu berdiri mematung di amba
 
 "Kau bahkan belum dengar penjelasan lengkapnya," bujuk Neoth cepat.
 
-"Saya sudah melihat siapa yang berdiri sebagai gurunya di sini."
+"Aku sudah lihat siapa gurunya."
 
 "Tidak bakal ada korset," potong Aira cepat sambil mengangkat kedua tangannya. "Tidak ada juga hiasan pita. Kamu boleh tetap pakai baju latihanmu sendiri kalau mau."
 
@@ -332,7 +332,7 @@ Corswain menjalankan instruksi itu. Langkah kakinya terdengar sangat ringan dan 
 
 "Mengerikan sekali," komentar Aira sambil menggelengkan kepala. "Pelayan penginapan mana di dunia ini yang jalan menyajikan minuman seperti pembunuh yang mau menggorok leher tamunya?"
 
-"Saya sama sekali tidak berniat membunuhnya."
+"Aku tidak berniat membunuhnya."
 
 "Otot bahumu yang tegang itu tidak tahu niat baikmu." Aira mengambil alih nampan kayu dari tangan Corswain. "Pelayan yang sudah berdiri kerja dari subuh itu tubuhnya lelah. Kakinya pegal. Dia tidak sibuk periksa letak pintu keluar, tapi mikirin kapan gilirannya bisa duduk istirahat."
 
@@ -362,7 +362,7 @@ Hawa di dalam ruangan kecil itu seakan-akan turun beberapa derajat dalam sekejap
 
 "Kalau aku prajurit sungguhan di markas musuh, tatapanmu barusan langsung bikin aku curiga dan panggil teman-temanku."
 
-"Kalau Anda prajurit sungguhan yang kurang ajar, Anda sudah saya buat diam sebelum sempat berteriak."
+"Kalau kau prajurit sungguhan, kau sudah kubuat diam sebelum sempat teriak."
 
 "Justru di situ masalah utamanya. Tujuanmu menyamar bukan buat bikin musuh diam di tempat. Tujuanmu pergi meninggalkan ruangan tanpa diingat siapa pun." Neoth mengusap dagunya berpikir. "Di dunia asalku dulu, para pekerja yang melayani pelanggan sering ketemu tamu menyebalkan begini. Kuncinya, siapkan beberapa kalimat jawaban yang terdengar membosankan, dan selalu punya alasan mendesak buat cepat pergi."
 
@@ -376,13 +376,13 @@ Mereka kembali mengulang simulasi percakapan tersebut. Kali ini, begitu Neoth me
 
 "Nah, itu dia yang kumaksud!" seru Neoth puas.
 
-"Lalu bagaimana jika orang itu nekat mengulurkan tangan dan memegang lengan saya?"
+"Kalau orang itu nekat memegang lenganku?"
 
 Pertanyaan itu diucapkan dengan nada suara yang tetap datar, tetapi jari-jari tangan Corswain tampak mengetat mencengkeram tepi nampan kayu. Senyum bangga di wajah Neoth perlahan memudar. Ia teringat kembali pada pengakuan pemanah itu mengenai rasa amarah yang harus ditahannya mati-matian selama misi penyamaran.
 
 "Kalau sampai terjadi kontak fisik begitu, kita juga harus siapkan jalan keluarnya," jawab Neoth serius. "Kau bisa menjatuhkan panci atau gelas dengan sengaja biar bikin suara berisik yang menarik perhatian orang lain, atau cepat sebut nama kepala juru masak yang galak. Dan yang paling penting, kalau keadaannya sudah melewati batas aman, rekan satu timmu yang berjaga di sekitar situ harus tahu kode tandanya dan segera datang bantu. Kau tidak perlu menanggung beban misi penyusupan itu sendirian. Aku akan bicarakan aturan kode bahaya ini langsung dengan Jenderal Tyberos."
 
-Corswain terdiam memandangi wajah Neoth selama beberapa saat. "Prosedur bantuan seperti itu belum pernah ada di dalam rencana misi kami sebelumnya."
+Corswain terdiam memandangi wajah Neoth selama beberapa saat. "Aturan begitu belum pernah ada di misi kami."
 
 "Sekarang aturan itu ada."
 

@@ -106,11 +106,11 @@ Raja Bron memejamkan kedua matanya sejenak sambil memijat pangkal hidungnya. "Pa
 
 Corswain sedang duduk tenang di kursi favoritnya di dekat jendela perpustakaan ketika Neoth melangkah mendekat dan meletakkan surat keputusan bercap merah itu tepat di atas halaman buku yang sedang dibacanya. Pemanah itu mengambil kertas tersebut, membacanya dengan teliti sampai baris terakhir, lalu kembali mengulang membacanya dari baris pertama.
 
-"Lalu, imbalan apa yang harus saya berikan kepada Anda untuk surat ini?" tanyanya datar.
+"Aku harus bayar apa untuk surat ini?" tanyanya datar.
 
 "Tidak ada."
 
-"Anda adalah seorang menteri keuangan kerajaan."
+"Kau menteri keuangan."
 
 "Justru karena aku menteri keuangan, aku tahu persis mana barang yang memang harus diberikan gratis."
 
@@ -120,11 +120,11 @@ Tak lama kemudian, pintu kayu perpustakaan berderit terbuka. Aira melangkah masu
 
 "Dasar menteri pengkhianat," tuduhnya kesal. "Sekarang aku pasti kehilangan model peragaan terbaikku."
 
-Neoth sebenarnya sudah menyiapkan kalimat pembelaan diri yang panjang. Namun, sebelum ia sempat membuka mulut, Corswain sudah lebih dulu membalik halaman bukunya dengan tenang. "Apakah kesepakatan upah bayaran untuk menjadi model di bengkel masih tetap berlaku?"
+Neoth sebenarnya sudah menyiapkan kalimat pembelaan diri yang panjang. Namun, sebelum ia sempat membuka mulut, Corswain sudah lebih dulu membalik halaman bukunya dengan tenang. "Upah jadi model di bengkel masih berlaku?"
 
 Aira berkedip heran sejenak, lalu wajahnya kembali cerah. "Tentu saja masih berlaku!"
 
-"Kalau begitu, sesi berikutnya kita lakukan lusa. Setelah jadwal latihan penyamaran saya selesai."
+"Kalau begitu, sesi berikutnya kita lakukan lusa. Setelah latihan penyamaranku."
 
 Senyum lebar Aira langsung merekah penuh kemenangan. "Kebetulan sekali, aku baru menggambar rancangan gaun baru dengan tiga lapis hiasan renda."
 
@@ -190,7 +190,7 @@ Neoth membuka buku kas besarnya di atas meja. "Jika kita berusaha menutupi dan m
 
 Neoth terdiam tidak langsung menjawab. Aira memandang wajah Neoth sejenak, lalu menoleh menatap wajah ayahnya, dan seketika itu juga ia tidak perlu bertanya lebih lanjut.
 
-"Yang dimaksud oleh Tuan Putri barusan," ucap Tyberos sambil menatap lurus ke arah Neoth, "adalah keberadaan dirimu."
+"Yang dimaksud Tuan Putri," ucap Tyberos sambil menatap lurus ke arah Neoth, "itu dirimu."
 
 ## Mata di Pasar
 
@@ -204,7 +204,7 @@ Lima hari setelah pertemuan darurat tersebut, pintu ruang kerja Neoth diketuk pe
 
 Neoth segera meletakkan pena bulunya. "Ada orang di penginapan yang sadar penyamaranmu?"
 
-"Seorang pelayan senior penginapan sempat menyuruh saya membantu mengupas dua keranjang bawang di dapur belakang."
+"Pelayan senior di sana menyuruhku mengupas dua keranjang bawang."
 
 "Bagaimana dengan rekan pengawasmu?"
 
@@ -216,7 +216,7 @@ Neoth mengangguk lega mendengar sistem pengamanan tim itu berjalan lancar. "Info
 
 "Lalu apa jawaban pekerja kita?"
 
-"Tidak ada satu pun yang tahu asal-usul Anda."
+"Tidak ada yang tahu asal-usulmu."
 
 Justru di titik inilah letak bahaya terbesarnya. Seorang menteri kerajaan bisa saja berasal dari keluarga rakyat biasa atau datang dari desa terpencil yang jauh. Namun, seasing apa pun seseorang, pasti selalu ada tetangga yang mengenal ibunya, atau pedagang yang pernah berutang kepada mendiang ayahnya. Sebaliknya, Neoth sama sekali tidak memiliki jejak masa lalu di benua ini. Riwayat hidupnya di dunia ini baru dimulai di sebuah ruang bawah tanah istana, terdata sebagai barang setoran yang hendak dikirimkan sebagai upeti.
 
