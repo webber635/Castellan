@@ -150,7 +150,7 @@ Langit sore sudah memerah jingga ketika Neoth melangkah meninggalkan kompleks ba
 
 Bunyi dentingan tali busur yang nyaring menghentikan langkah kakinya.
 
-Suara itu datang dari arah lapangan panahan di sisi barat barak, terdengar teratur seperti tetesan air hujan. Satu denting tajam, disusul satu hentakan tumpul kayu yang menancap. Di ujung lapangan latihan itu berdiri seseorang bertubuh kecil dan ramping—tingginya menurut taksiran mata Neoth hanya sekitar seratus lima puluh sentimeter—berambut panjang yang dikuncir tinggi, dengan raut wajah cantik yang disepuh cahaya matahari senja. Di hadapannya berjajar empat buah boneka jerami sasaran. Bagian tengah setiap sasaran sudah begitu sesak dipenuhi anak panah sampai gagang-gagang kayunya mekar menyerupai seikat jerami kering.
+Suara itu datang dari arah lapangan panahan di sisi barat barak, terdengar teratur seperti tetesan air hujan. Satu denting tajam, disusul satu hentakan tumpul kayu yang menancap. Di ujung lapangan latihan itu berdiri seseorang bertubuh kecil dan ramping—tingginya menurut taksiran mata Neoth hanya sekitar seratus lima puluh sentimeter—berambut panjang hitam pekat yang dikuncir tinggi, dengan raut wajah cantik yang disepuh cahaya matahari senja. Di hadapannya berjajar empat buah boneka jerami sasaran. Bagian tengah setiap sasaran sudah begitu sesak dipenuhi anak panah sampai gagang-gagang kayunya mekar menyerupai seikat jerami kering.
 
 Orang itu membungkuk menarik empat batang anak panah sekaligus dari tanah dan menjepitnya dengan lincah di sela-sela jemarinya. Empat denting tali busur menyusul beruntun, saking cepatnya hingga nyaris terdengar menjadi satu bunyi panjang. Keempat boneka sasaran tersentak mundur bergantian. Anak panah terakhir melesat membelah gagang anak panah yang sudah lebih dulu tertancap di pusat sasaran.
 
@@ -224,7 +224,7 @@ Neoth menarik kursi itu dan duduk. Beberapa halaman buku berlalu dalam keheninga
 
 ## Putri dan Pitanya
 
-Pintu kayu perpustakaan berderit terbuka. "Swain! Aku baru saja menemukan pita sutra warna baru!"
+Pintu kayu perpustakaan berderit terbuka. "Corswain! Aku baru saja menemukan pita sutra warna baru!"
 
 Dalam sekejap mata, kursi di seberang Neoth sudah kosong melompong. Tidak terdengar bunyi langkah kaki sedikit pun, bahkan nyala api lilin di atas meja pun tidak bergoyang terkena angin gerakan. Neoth baru benar-benar memahami saat itu mengapa pemuda ini dijuluki sebagai salah satu serigala paling mematikan dari _Luna Wolves_.
 
