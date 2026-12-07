@@ -14,7 +14,7 @@ Tidak ada sorak-sorai penyambutan. Tidak ada yang berlutut memohon bantuan sang 
 
 "Gigi."
 
-"Tunggu dulu, aku ada di mana?"
+"Tunggu dulu, saya ada di mana?"
 
 "Kerajaan Castellan. Gigi, tolong."
 
@@ -36,7 +36,7 @@ Penjaga itu mematung, menatap roti tersebut dengan ragu cukup lama sebelum akhir
 
 "Pim, terus terang saja, apa yang akan terjadi padaku?"
 
-Pemuda itu menelan rotinya dengan susah payah, lalu menatap lantai. "Kau akan dikirim ke Kekaisaran. Penguasa semua kerajaan manusia di benua ini. Setiap tahun kami harus menyetor upeti. Tahun ini kas kerajaan kurang."
+Pemuda itu menelan rotinya dengan susah payah, lalu menatap lantai. "Anda akan dikirim ke Kekaisaran. Penguasa semua kerajaan manusia di benua ini. Setiap tahun kami harus menyetor upeti. Tahun ini kas kerajaan kurang."
 
 "Jadi aku tambalannya."
 
@@ -126,7 +126,7 @@ Pada hari keempat, lantai batu kamarnya sudah tidak kelihatan lagi karena tertut
 
 "Apa keadaannya seburuk itu, Tuan?" tanya Pim cemas.
 
-"Kerajaan ini beli lilin pakai utang, lalu bayar bunganya pakai utang baru," gumam Neoth sambil memijat pangkal hidungnya. "Yang lebih hebat lagi, ada pos pengeluaran rutin buat perbaikan jembatan selama enam tahun berturut-turut."
+"Beli lilin pakai utang, bayar bunganya pakai utang baru," gumam Neoth sambil memijat pangkal hidungnya. "Lebih hebat lagi, enam tahun berturut-turut ada biaya perbaikan jembatan."
 
 "Jembatan yang mana, Tuan?"
 
@@ -202,8 +202,8 @@ Keesokan siangnya, Tyberos berpapasan dengan Neoth di koridor istana yang sedang
 
 Pim bergegas berlutut memunguti buku-buku itu dengan wajah pucat pasi. "Tuan, orang itu benar-benar ingin melihat Tuan celaka."
 
-Neoth mengusap bahunya yang terasa nyeri sambil memandangi punggung lebar sang jenderal sampai menghilang di balik tikungan lorong. "Kelihatannya memang begitu," katanya pelan. "Pim, setelah ini tolong tanyakan ke kepala dapur, berapa biaya untuk mengadakan perjamuan besar di aula utama."
+Neoth mengusap bahunya yang terasa nyeri sambil memandangi punggung lebar sang jenderal sampai menghilang di balik tikungan lorong. "Kelihatannya memang begitu," katanya pelan. "Pim, tanyakan ke kepala dapur, berapa biaya perjamuan besar di aula utama."
 
-"Perjamuan? Sekarang, Tuan? Bukannya Tuan orang yang paling pelit soal pemakaian lilin istana?"
+"Perjamuan? Sekarang, Tuan? Bukannya Tuan paling pelit soal lilin?"
 
-"Untuk acara yang satu ini, nyalakan semuanya."
+"Yang ini, nyalakan semuanya."
