@@ -384,7 +384,7 @@ Di dunia asalnya dulu, Neoth sudah terlalu sering bertemu dengan atasan maupun r
 
 ## Tawaran Kedua
 
-Saat matahari sudah tenggelam dan Neoth hendak berpamitan pulang ke istana, ia melihat sosok Corswain berdiri tenang di dekat pintu masuk bengkel. Rambut panjangnya yang kemerahan diikat tinggi seperti biasa. Ia mengenakan pakaian latihan yang sederhana, dengan sebuah buku bacaan kecil terselip di bawah ketiaknya.
+Saat matahari sudah tenggelam dan Neoth hendak berpamitan pulang ke istana, ia melihat sosok Corswain berdiri tenang di dekat pintu masuk bengkel. Rambut panjangnya yang hitam pekat diikat tinggi seperti biasa. Ia mengenakan pakaian latihan yang sederhana, dengan sebuah buku bacaan kecil terselip di bawah ketiaknya.
 
 "Corswain?" panggil Neoth menyapa.
 
