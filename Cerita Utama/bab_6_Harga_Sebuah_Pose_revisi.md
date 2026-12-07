@@ -16,7 +16,7 @@ Neoth memandangi deretan pakaian-pakaian mungil di atas meja, lalu kembali menat
 
 Aira mengangkat kedua bahunya santai. "Kita lihat saja hasilnya sebentar lagi."
 
-Seolah-olah dipanggil oleh percakapan mereka berdua, pintu kayu bengkel berderit terbuka. Corswain melangkah masuk dengan rambut panjang kemerahannya yang diikat tinggi seperti biasa. Ia mengenakan pakaian latihan yang sederhana dan membawa sebuah buku bacaan kecil di tangan kanannya.
+Seolah-olah dipanggil oleh percakapan mereka berdua, pintu kayu bengkel berderit terbuka. Corswain melangkah masuk dengan rambut panjang hitam pekatnya yang diikat tinggi seperti biasa. Ia mengenakan pakaian latihan yang sederhana dan membawa sebuah buku bacaan kecil di tangan kanannya.
 
 "Aku datang," ucapnya singkat.
 
