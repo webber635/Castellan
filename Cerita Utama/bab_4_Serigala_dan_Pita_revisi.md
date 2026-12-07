@@ -224,7 +224,7 @@ Neoth menarik kursi itu dan duduk. Beberapa halaman buku berlalu dalam keheninga
 
 ## Putri dan Pitanya
 
-Pintu kayu perpustakaan berderit terbuka. "Corswain! Aku baru saja menemukan pita sutra warna baru!"
+Pintu kayu perpustakaan berderit terbuka. "Swain! Aku baru saja menemukan pita sutra warna baru!"
 
 Dalam sekejap mata, kursi di seberang Neoth sudah kosong melompong. Tidak terdengar bunyi langkah kaki sedikit pun, bahkan nyala api lilin di atas meja pun tidak bergoyang terkena angin gerakan. Neoth baru benar-benar memahami saat itu mengapa pemuda ini dijuluki sebagai salah satu serigala paling mematikan dari _Luna Wolves_.
 
