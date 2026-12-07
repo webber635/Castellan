@@ -218,7 +218,7 @@ Seluruh susunan kalimat permintaan maaf di kepala Neoth buyar seketika. "Soal ke
 
 "Simpan saja untuk keperluan lain." Corswain membalik halaman bukunya dengan tenang, lalu mendorong kursi kayu di seberang meja menggunakan ujung kakinya.
 
-#Neoth menarik kursi itu dan duduk. Beberapa halaman buku berlalu dalam keheningan sebelum rasa ingin tahunya akhirnya menang. "Kalau kau memang tidak suka disangka perempuan, kenapa terus pakai baju seperti itu?"
+Neoth menarik kursi itu dan duduk. Beberapa halaman buku berlalu dalam keheningan sebelum rasa ingin tahunya akhirnya menang. "Kalau kau memang tidak suka disangka perempuan, kenapa terus pakai baju seperti itu?"
 
 "Ini bagian dari perjanjian dengan Putri Aira. Saya diizinkan bebas membaca koleksi buku di perpustakaan istana ini, dengan syarat saya harus bersedia menjadi boneka rias untuk mencoba gaun-gaun rancangannya. Jujur saja, saya sendiri juga tidak menyukai perjanjian ini."
 
