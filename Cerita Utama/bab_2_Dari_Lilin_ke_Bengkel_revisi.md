@@ -126,7 +126,7 @@ Bengkel produksi pertama Castellan didirikan di dalam bekas gudang anggur raksas
 
 Untuk memimpin mutu pekerjaan, Neoth mendatangkan Maren, perajin kulit tertua dan paling disegani di kota. Namun, hari pertama justru dimulai dengan perdebatan keras.
 
-"Saya sudah menyamak, memotong pola, dan menjahit dengan tangan saya sendiri sejak umur dua belas tahun," protes Maren sambil mengetukkan pisau potongnya ke meja kayu. "Sekarang Tuan menyuruh saya berdiri di sini hanya untuk memotong pola kulit seharian?"
+"Saya #sudah menyamak, memotong pola, dan menjahit dengan tangan saya sendiri sejak umur dua belas tahun," protes Maren sambil mengetukkan pisau potongnya ke meja kayu. "Sekarang Tuan menyuruh saya berdiri di sini hanya untuk memotong pola kulit seharian?"
 
 "Potongan tangan Anda paling rapi dan presisi di seluruh kerajaan ini, Tuan Maren," jelas Neoth. "Tiga puluh pekerja lain akan menjahit berdasar potongan Anda. Dengan begitu kita bisa hasilkan puluhan pasang sepatu sehari, bukan dua pasang seminggu."
 
