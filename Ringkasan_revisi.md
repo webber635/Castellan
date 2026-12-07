@@ -20,7 +20,7 @@ Neoth dipanggil dari dunia modern ke dunia sihir berpenghuni banyak ras oleh ker
 |Tokoh|Peran|Watak dan ciri|
 |:--|:--|:--|
 |**Varric**|Bangsawan tua, pemimpin komplotan|Licik, manis di muka. Harta disita dan diasingkan. Gudang anggurnya jadi bengkel pertama|
-|**Maren**|Perajin kulit tertua, penentu mutu bengkel|Keras, bangga pada keahliannya, realistis dan mengutamakan fungsi pakaian. Menyamak, memotong, dan menjahit sejak umur 12. Mengakui kualitas lawan dengan diam-diam|
+|**Maren**|Perajin kulit tertua, penentu mutu bengkel|Perempuan, ibu-ibu yang disiplin. Keras, bangga pada keahliannya, realistis dan mengutamakan fungsi pakaian. Menyamak, memotong, dan menjahit sejak umur 12. Mengakui kualitas lawan dengan diam-diam|
 |**Hadrik**|Jenderal infanteri|Berjanggut kelabu, telunjuk bengkok, lutut berderak. Curiga pada pejabat, luluh oleh keterbukaan|
 |**Selwyn**|Jenderal kavaleri|Santai, suka bergurau, menaksir orang seperti menaksir kuda|
 |**Ysolde**|Pemimpin pemanah dan penjaga benteng|Pendiam, sering meraut anak panah. Pencetus kode tiga ketukan|
@@ -106,9 +106,9 @@ Aturan umum: "aku/kau" untuk situasi akrab, non formal, atau atasan ke bawahan; 
 
 |Tokoh|Menyebut diri|Menyapa lawan bicara|Catatan|
 |:--|:--|:--|:--|
-|**Neoth**|Resmi (Raja, bangsawan, Ratu, Arabele, rapat jenderal): "saya". Akrab (Tyberos, Pim, Maren, Aira, Corswain): "aku"|Raja: "Yang Mulia". Tyberos: "Jenderal" ("Anda" saat resmi, "kau" saat berdua). Pim: "Pim". Maren: "Tuan Maren" di awal, kini "Maren" dan "kau". Aira: "Tuan Putri/Anda" saat resmi, "Aira/kau" saat bekerja. Corswain: "Corswain/kau" (sebelum tahu siapa dia sempat "Anda"). Arabele dan Ratu: "Anda"|Pikiran batin miring|
+|**Neoth**|Resmi (Raja, bangsawan, Ratu, Arabele, rapat jenderal): "saya". Akrab (Tyberos, Pim, Maren, Aira, Corswain): "aku"|Raja: "Yang Mulia". Tyberos: "Jenderal" ("Anda" saat resmi, "kau" saat berdua). Pim: "Pim". Maren: "Nyonya Maren" di awal, kini "Maren" dan "kau". Aira: "Tuan Putri/Anda" saat resmi, "Aira/kau" saat bekerja. Corswain: "Corswain/kau" (sebelum tahu siapa dia sempat "Anda"). Arabele dan Ratu: "Anda"|Pikiran batin miring|
 |**Corswain**|Resmi atau masih perkenalan: "saya". Akrab: "aku"|Resmi atau belum akrab: "Anda". Akrab: "kau" (Neoth juga bisa disapa "Menteri"). Aira: "Aira" atau "kau", "Tuan Putri" saat resmi, pasrah, atau menyindir. Tyberos: jarang disapa langsung, disebut "orang tua itu". Orang yang dihormati (misalnya Rusk): "saya/Anda"|Kalimat pendek dan datar. Dipanggil "Swain" oleh Tyberos dan Aira ("Swain kecilku" bila Aira usil). Peralihan di bab 4: "saya/Anda" sebelum Aira datang ke perpustakaan, "aku/kau" sejak Aira datang, termasuk kepada Neoth|
-|**Aira**|Ke Neoth: "saya/Anda" di awal pertemuan (bab 4), lalu "aku/kau" sejak bab 5. Ke Corswain: "aku/kamu"|Neoth: "Menteri" (kadang menyindir) atau "kau". Ayahnya: "Ayah". Maren: "Tuan Maren". Corswain: "Corswain" atau "Swain"|Ceria dan jahil saat tidak di depan umum, tegak dan diam di sidang|
+|**Aira**|Ke Neoth: "saya/Anda" di awal pertemuan (bab 4), lalu "aku/kau" sejak bab 5. Ke Corswain: "aku/kamu"|Neoth: "Menteri" (kadang menyindir) atau "kau". Ayahnya: "Ayah". Maren: "Nyonya Maren". Corswain: "Corswain" atau "Swain"|Ceria dan jahil saat tidak di depan umum, tegak dan diam di sidang|
 |**Tyberos**|"aku"|"kau". Neoth: "Menteri" atau "Neoth" (di awal: "barang setoran"). Corswain: "Swain". Raja: "Yang Mulia"|Kasar, blak-blakan. Di depan umum bersandiwara|
 |**Raja Bron**|"aku"; "kami" untuk Castellan di forum diplomasi|Neoth: "kau" atau "Neoth". Para bangsawan: nama atau "kalian". Aira: "putriku"|Tenang dan lelah, tegas bila perlu|
 |**Pim**|"saya"|Neoth: "Tuan". Aira: "Tuan Putri"|Selalu sopan|

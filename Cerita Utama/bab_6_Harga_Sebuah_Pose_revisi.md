@@ -64,7 +64,7 @@ Pemuda itu melakukannya. Aira mengangguk-angguk puas. "Bagian lingkar lengannya 
 
 Maren ikut melangkah mendekat untuk memeriksa mutu jahitannya. Perajin tua itu menarik-narik sedikit sambungan kain di bagian bahu dengan jemarinya yang kasar. "Jahitan di sebelah sini harus diperkuat lagi pakai benang rangkap. Anak-anak kecil sering narik pakaian mereka kasar-kasar waktu main. Kalau jahitannya terlalu tipis, bagian bahu ini bakal cepat robek."
 
-Aira segera mengambil sepotong kapur jahit dari sakunya dan membuat tanda garis kecil di bahu mantel tersebut. "Baik, Tuan Maren. Akan langsung kuperbaiki polanya."
+Aira segera mengambil sepotong kapur jahit dari sakunya dan membuat tanda garis kecil di bahu mantel tersebut. "Baik, Nyonya Maren. Akan langsung kuperbaiki polanya."
 
 Corswain berdiri diam menunggu mereka berdua selesai berdiskusi. "Mantelnya sudah?"
 
