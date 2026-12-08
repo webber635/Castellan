@@ -64,7 +64,7 @@ Bahu Tyberos berguncang. Sesaat Neoth mengira lelaki itu kesakitan, sampai terde
 
 Tyberos meraih gelasnya, tetapi tidak langsung minum. Tawanya surut pelan-pelan, menyisakan sesuatu yang belum pernah Neoth lihat di wajah itu.
 
-"Kami saling mencoba membunuh."
+"Kami hampir saling membunuh."
 
 ## Gubuk di Tengah Hutan
 
