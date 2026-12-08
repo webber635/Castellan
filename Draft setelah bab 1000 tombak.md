@@ -134,7 +134,7 @@ Lama tidak ada yang bicara. Di luar, kayu api berderak dan seseorang mendengkur.
 
 Anak itu mengerjap.
 
-"Aku memukulmu terlalu keras. Meremasmu juga." Ia menggaruk tengkuk. "Dan kami masuk ke rumahmu tanpa mengetuk."
+"Aku memukulmu terlalu keras." Ia menggaruk tengkuk. "Dan kami masuk ke rumahmu tanpa mengetuk."
 
 "...Mereka juga tidak mengetuk."
 
