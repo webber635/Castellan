@@ -2,7 +2,7 @@
 
 ## Premis
 
-Neoth dipanggil dari dunia modern ke dunia sihir berpenghuni banyak ras oleh kerajaan kecil Castellan, untuk dijadikan upeti kepada kekaisaran utama manusia. Ia menolak, membujuk raja dengan pengetahuannya, lalu ditunjuk menjadi menteri keuangan. Selain ekonomi, Neoth juga memberikan pengetahuan dari dunia modern, seperti teknis produksi dan strategi militer. Setelah Castellan mulai berdagang, Kekaisaran mengirim panglimanya sendiri dan memberi syarat: seribu tombak dalam lima bulan, atau Neoth ikut pulang ke ibu kota.
+Neoth dipanggil dari dunia modern ke dunia sihir berpenghuni banyak ras oleh kerajaan kecil Castellan, untuk dijadikan upeti kepada kekaisaran utama manusia. Ia menolak, membujuk raja dengan pengetahuannya, lalu ditunjuk menjadi menteri keuangan. Selain ekonomi, Neoth juga memberikan pengetahuan dari dunia modern, seperti teknis produksi dan strategi militer. Setelah Castellan mulai berdagang, Kekaisaran mengirim panglimanya sendiri dan memberi syarat: seribu tombak dalam lima bulan, atau Neoth ikut pulang ke ibu kota. Pesanan itu terpenuhi di bab 9 meski gudang gagang sempat dibakar mata-mata.
 
 ## Karakter utama
 
@@ -37,7 +37,7 @@ Neoth dipanggil dari dunia modern ke dunia sihir berpenghuni banyak ras oleh ker
 - Castellan dulu kaya dari menyewakan prajurit bayaran dan wilayahnya luas.
 - Sekitar 9 tahun lalu: perselisihan dengan kekaisaran utama. Castellan mengimbangi koalisinya, lalu Kekaisaran menawarkan perundingan damai.
 - Sekitar 4 tahun lalu: para bangsawan menyewa pasukan luar memakai biaya operasional pasukan utama. Perjanjian dilanggar, Castellan dicap penjahat perang, kalah, wilayahnya menyusut, wajib membayar upeti tahunan, dan pasukannya dibatasi. Perjanjian hanya membatasi jumlah pasukan dan mewajibkan upeti, tidak melarang berdagang.
-- **Luna Wolves**: pasukan elit. Di penghujung perang terakhir, 1000 prajurit pimpinan Tyberos menundukkan Kastil Bulan dalam 5 jam lewat penyusupan dan gerilya (di mana Corswain turut menyamar menjadi pelayan/pekerja dapur). Nama berasal dari surat menyerah pemimpin kastil kepada Raja.
+- **Luna Wolves**: pasukan elit yang pada dasarnya unit sabotase dan infiltrasi, merangkap pasukan pendobrak (shock troops). Di penghujung perang terakhir, 1000 prajurit pimpinan Tyberos menundukkan Kastil Bulan dalam 5 jam lewat penyusupan dan gerilya (di mana Corswain turut menyamar menjadi pelayan/pekerja dapur). Nama berasal dari surat menyerah pemimpin kastil kepada Raja.
 - **Kastil Bulan**: bertembok putih melengkung, dibangun di atas tebing.
 - **Tundreos**: kerajaan manusia di utara, dingin hampir sepanjang tahun.
 - **Kekaisaran**: kekuatan utama manusia, di selatan. Pasukan daratnya biasa saja bila tanpa zirah dan senjata sihir mahal. Gemar menekan kerajaan kecil. Memiliki mata-mata di perbatasan (petugas bea palsu di Tundreos, pedagang garam palsu di Castellan).
@@ -54,20 +54,21 @@ Neoth dipanggil dari dunia modern ke dunia sihir berpenghuni banyak ras oleh ker
 - Perbaikan militer bertahap: tapal (lunas), zirah (separuh jalan), dan tembok timur dulu. Kuda baru menunggu daftar prioritas dari Selwyn.
 - Jalan menuju gudang diperbaiki dengan timbunan batu dan parit samping.
 - **Diversifikasi Produk Bengkel**: Selain pakaian musim dingin Tundreos, Aira mulai merancang pakaian kerja fungsional, pakaian anak-anak keluarga pekerja yang tahan banting, pakaian pemanah berlengan ramping, serta gaun bangsawan mewah sebagai potensi produk baru.
-- **Pesanan Kekaisaran**: 1000 tombak perang lengkap dengan gagang kayu, waktu 5 bulan. Contoh standar mutu disepakati di awal. Biaya bijih besi dan upah mengurangi upeti tahun depan sebesar setengah biaya produksi, tanpa uang muka. Setelah selesai, surat permintaan atas Neoth dicabut tertulis dengan cap Empress. Jika gagal, Neoth ikut Arabele ke ibu kota.
+- **Pesanan Kekaisaran**: 1000 tombak perang lengkap dengan gagang kayu, waktu 5 bulan. Contoh standar mutu disepakati di awal. Biaya bijih besi dan upah mengurangi upeti tahun depan sebesar setengah biaya produksi, tanpa uang muka. Setelah selesai, surat permintaan atas Neoth dicabut tertulis dengan cap Empress. Jika gagal, Neoth ikut Arabele ke ibu kota. **Terpenuhi (bab 9)**: surat permintaan atas Neoth sudah dicabut.
 - **Produksi tombak**: tanur tinggi digerakkan kincir air. Tanur pertama retak di hari ke-10 karena dinding tanah masih basah di dalam. Tanur kedua: tanah liat dicampur pasir sungai, pecahan tembikar, dan jerami; bagian dalam dilapisi batu pasir tahan api; dipanaskan api kecil enam hari. Warna api (merah, jingga, kuning) menjadi penanda suhu. Besi tuang pertama masih getas dan harus dilebur ulang. Gagang dibelah mengikuti serat dan dikeringkan perlahan; lubang mata tombak ditempa mengerucut dengan satu cetakan standar, dikunci pasak besi; setiap tombak diuji kasar sebelum diterima.
 - Pasokan arang: hutan negara dibagi menjadi petak tebang dan bibit baru ditanam untuk tahun-tahun berikutnya.
-- Satu bulan dari tenggat lima bulan sudah terpakai untuk membangun tanur. Belum ada satu tombak pun selesai.
+- **Kebakaran gudang (bab 9)**: sebelas hari sebelum tenggat, 860 tombak sudah jadi. Pedagang garam palsu membakar gudang pengering berisi 140 gagang. Kekurangannya ditutup dengan gagang tombak infanteri pinjaman Hadrik (150 batang), diraut agar pas dengan cetakan standar.
 
 ## Hubungan antartokoh
 
-- **Neoth dan Tyberos**: permusuhan di depan umum sebagian sandiwara atas permintaan Raja. Kini cukup akrab hingga bisa minum bersama di bar prajurit. Tyberos menugaskan Neoth melatih Corswain dalam bersikap saat menyamar. Neoth berani menegur Tyberos soal perasaan Corswain.
+- **Neoth dan Tyberos**: permusuhan di depan umum sebagian sandiwara atas permintaan Raja. Kini cukup akrab hingga bisa minum bersama di bar prajurit. Tyberos menugaskan Neoth melatih Corswain dalam bersikap saat menyamar. Neoth berani menegur Tyberos soal perasaan Corswain. Di bab 9 mereka berselisih soal rencana sabotase balasan. Tyberos menyebut Neoth "orang kami" dan menolak membiarkannya dibawa ke ibu kota.
 - **Neoth dan Corswain**: teman membaca di perpustakaan. Corswain menerima latihan penyamaran selama dianggap persiapan militer dan tanpa korset. Neoth mengurus izin perpustakaan tanpa syarat dan tidak meminta imbalan. Corswain membagikan ilmu orang tuanya (ilmu ibu gratis, ilmu ayah berbayar).
 - **Neoth dan Aira**: mulai ada ketertarikan. Aira berterima kasih karena ayahnya bisa tidur, dan keduanya bekerja sama dengan baik dalam mengoptimalkan desain dan efisiensi bahan bengkel. Aira mau menjadi guru latihan penyamaran dengan bayaran setengah gulung beludru.
 - **Aira dan Corswain**: teman membaca. Corswain menjadi model berupah bagi rancangan Aira (termasuk pakaian anak-anak dan gaun). Aira rela membayar ekstra dari gajinya sendiri demi melihat Corswain berpose dengan gaun. Syarat renda kini ditawar (dua lapis).
 - **Neoth dan para jenderal**: kepercayaan terbangun setelah ia membuka buku kasnya. Mereka menerima aturan kode bahaya tiga ketukan untuk semua prajurit penyamar.
 - **Neoth dan Maren**: saling menghormati, Maren tetap ketus.
 - **Neoth dan Arabele**: Arabele terkesan sekaligus waspada karena Neoth berani menawar harga dirinya sendiri.
+- **Neoth dan Hadrik**: Hadrik meminjamkan gagang tombak infanteri dan menagihnya sambil bercanda: 150 gagang, bunga satu tong bir per bulan sampai lututnya sembuh, dan rasa bersalah atas gagang pribadinya yang bertakik (dipakai 20 tahun, kini ikut terkirim ke Kekaisaran).
 - **Neoth dan Erda**: belum pernah bertemu. Erda penasaran dan ingin bertemu langsung.
 
 ## Disimpan untuk nanti
@@ -79,7 +80,9 @@ Neoth dipanggil dari dunia modern ke dunia sihir berpenghuni banyak ras oleh ker
 ## Benang yang masih terbuka
 
 - Reaksi Kekaisaran jika tahu Castellan mulai berdagang. Arabele sudah melapor ke Erda.
-- Pemenuhan 1000 tombak dalam sisa sekitar 4 bulan, tanpa memperlihatkan kapasitas industri sebenarnya kepada mata-mata. Kemungkinan jebakan dan pengaruh Griffin Guard.
+- Laporan Arabele tentang Neoth, termasuk tentang jenderal yang rela menyerahkan gagang tombaknya.
+- Utang Neoth kepada Hadrik, dan gagang baru untuk mengganti milik infanteri.
+- Nama pemberi perintah pembakaran yang disebut pedagang garam. Arabele mengenalnya dan berkata orang itu akan menjawab di hadapan Erda. Nama belum ditentukan.
 - Perluasan jalur dagang dan risiko invasi.
 - Neoth tidak punya jejak masa lalu di dunia ini, sehingga mudah dilacak lewat pertanyaan mata-mata.
 - Pelaksanaan lanjutan latihan penyamaran dan interaksi sosial antara Neoth dan Corswain. Sesi berikutnya diajar Aira.
@@ -122,7 +125,7 @@ Aturan umum: "aku/kau" untuk situasi akrab, non formal, atau atasan ke bawahan; 
 
 ## Ringkasan per bab
 
-Penomoran mengikuti hasil gabungan 16 bab lama menjadi 8 bab. Kolom "Dari bab lama" menunjukkan asalnya.
+Penomoran mengikuti hasil gabungan 16 bab lama menjadi 8 bab; bab 9 dan seterusnya ditulis baru. Kolom "Dari bab lama" menunjukkan asalnya.
 
 |Bab|Judul|Kejadian penting|Status|
 |:--|:--|:--|:--|
@@ -134,3 +137,4 @@ Penomoran mengikuti hasil gabungan 16 bab lama menjadi 8 bab. Kolom "Dari bab la
 |6|Harga Sebuah Pose|Corswain menjadi model uji coba pakaian anak-anak buatan Aira dan Maren di bengkel. Di akhir sesi, Aira menjebak Corswain untuk mencoba gaun merah muda dan membayar ekstra dari gajinya sendiri agar Corswain mau berpose anggun di depan semua pekerja bengkel. Neoth sadar Aira guru yang tepat untuk latihan penyamaran, menawar bayarannya (setengah gulung beludru), dan Corswain berlatih menyajikan minuman, menyiapkan alasan kabur, serta mendapat jalan keluar bila disentuh. Tyberos menguji dengan sengaja berisik, dan Corswain lulus|Draf ada|
 |7|Halaman Kedua|Rapat barak menyepakati kode tiga ketukan untuk semua prajurit penyamar. Jalan ke gudang diperbaiki. Raja menandatangani izin perpustakaan tanpa syarat untuk Corswain. Kiriman dari Tundreos tiba bersama resep lilin, dan surat Oswin memperingatkan petugas bea palsu Kekaisaran yang menyelidiki Neoth. Dibuat catatan pembukuan yang boleh dilihat Kekaisaran, sementara keberadaan Neoth dirahasiakan. Corswain mengawasi pedagang garam palsu. Neoth sadar penolakan di aula dan kemunculannya mudah dihubungkan oleh Kekaisaran|Draf ada|
 |8|Tamu Tanpa Undangan|Corswain melaporkan tamu bertubuh tegak di penginapan, yang ternyata Arabele. Arabele bertemu Raja, menteri, dan Neoth, mengundang Neoth ke ibu kota, ditolak, lalu memesan 1000 tombak dalam 5 bulan. Tyberos menjelaskan Griffin Guard dan curiga ini jebakan. Arabele dan Erda sama-sama tertarik pada Neoth. Tanur tinggi pertama retak. Corswain membagikan ilmu tembikar ibunya dan ilmu kayu ayahnya, dan Rusk menyumbang batu pasir tahan api. Tanur kedua menghasilkan besi tuang pertama setelah sebulan, belum satu tombak pun selesai|Draf ada|
+|9|Seribu Gagang|Tinggal 140 gagang yang menunggu kering. Corswain membuntuti pedagang garam, menangkapnya hidup-hidup, tetapi api keburu menyala. Tyberos merancang surat palsu dan sabotase balasan, dicegah Neoth. Neoth menolak memakai kayu basah. Hadrik datang membawa gagang tombak infanteri. Arabele menerima 1000 tombak, mendengar pengakuan pembakar, membawanya pergi, dan mencabut permintaan atas Neoth. Tyberos mengajak Neoth ke bar|Di-acc|
