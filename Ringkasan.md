@@ -94,7 +94,7 @@ Neoth dipanggil dari dunia modern ke dunia sihir berpenghuni banyak ras oleh ker
 
 - Beri subjudul di setiap awal sub cerita, termasuk pembuka bab.
 - Gunakan gaya penulisan seperti karya sastra pada umumnya.
-- Target 1500 - 2000 kata per-bab.
+- Target 2000 - 3000 kata per-bab (boleh sampai sekitar 3500 - 4000 bila babnya padat). tapi tetap dengan isi yang padat, jangan menambahkan hal hal yang tidak nyambung hanya agar katanya panjang. penjelasan 
 - Narasi sudut pandang orang ketiga, dekat dengan Neoth. Pikiran batin ditulis miring.
 - Untuk tahun peristiwa gunakan frasa "sekitar 9 tahun lalu" dan "sekitar 4 tahun lalu".
 - Tinggi Corswain (sekitar 150 cm) hanya dimasukkan jika cocok.
