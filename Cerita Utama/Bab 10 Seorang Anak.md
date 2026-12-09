@@ -74,7 +74,7 @@ Corswain lewat di depan meja mereka dengan kain di bahu.
 
 Neoth menatap punggungnya yang menjauh. Di sebelahnya, Tyberos meraih gelas dan menyembunyikan sebagian wajah di baliknya. Namun sudut matanya berkerut, dan Neoth tahu persis itu bukan karena bir.
 
-## Anak Kecil
+## Yang Tidak Boleh Disebut
 
 Malam bergulir. Mereka membicarakan wajah Arabele saat menghitung tombak, lutut Hadrik, dan harga arang yang menurut Neoth masih bisa ditekan. Tyberos menyebut yang terakhir itu kejahatan terhadap perayaan, lalu memesan lagi.
 
