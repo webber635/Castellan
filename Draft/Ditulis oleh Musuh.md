@@ -1,4 +1,3 @@
-# Bab 12: Ditulis oleh Musuh
 
 ## Halaman yang Tidak Ada
 
