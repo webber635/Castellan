@@ -56,7 +56,7 @@ Salah seorang menteri tua Castellan di sebelah Neoth menjatuhkan pena bulunya ke
 
 Arabele mengamati wajah kurus Neoth dalam diam selama beberapa detik, lalu untuk pertama kalinya sejak duduk di ruangan itu, ia menyandarkan punggungnya ke sandaran kursi.
 
-"Persenjataan pasukan kami terus menipis akibat peperangan berkepanjangan di perbatasan selatan," ungkap Arabele terus terang, "dan aku mendengar kabar bahwa kerajaan kalian kini sangat andal dalam urusan produksi massal. Apakah kami boleh meminta bantuan sesuatu dari kalian?"
+"Persenjataan pasukan kami terus menipis akibat peperangan berkepanjangan di perbatasan timur," ungkap Arabele terus terang, "dan aku mendengar kabar bahwa kerajaan kalian kini sangat andal dalam urusan produksi massal. Apakah kami boleh meminta bantuan sesuatu dari kalian?"
 
 "Silakan sebutkan permintaannya."
 
