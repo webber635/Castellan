@@ -14,6 +14,16 @@ Neoth menjajarkan tiga peta dari tiga abad berbeda. Senjatanya berubah, nama jen
 
 Di pinggir salah satu peta, seseorang menulis dengan huruf kecil yang letih: Kami berlari sekencang-kencangnya, dan masih di tempat yang sama.
 
+Seberapa jauh mereka berlari baru terasa ketika Neoth menemukan laporan tentang orc.
+
+Di desa-desa kerajaan lain, gerombolan orc liar adalah alasan lonceng dibunyikan dan anak-anak disembunyikan di bawah lantai. Dalam catatan Castellan, mereka hanya mendapat dua baris, di antara persediaan gandum dan perbaikan atap lumbung.
+
+Gerombolan orc, kira-kira tiga ribu, melintas dekat pos timur. Dibereskan sebelum makan siang. Satu kuda terkilir.
+
+Neoth membacanya dua kali, memastikan ia tidak salah menghitung angka nol. Tidak ada nama pahlawan, tidak ada upacara. Perwira yang menulisnya bahkan lebih panjang membahas kaki si kuda.
+
+Bagi bangsa yang terbiasa menjatuhkan wyvern, orc liar tidak lebih dari semut di atas meja makan. Mengganggu, disapu, lalu dilupakan.
+
 Di belakang garis itu, kerajaan-kerajaan manusia lain hidup tenang. Mereka bertani, berpesta, dan membayar Castellan setiap kali butuh pedang. Sebuah surat dari salah satunya meminta dikirimi seribu prajurit, "sebab pasukan kami belum terbiasa menghadapi hal semacam itu". Hal yang dimaksud adalah taktik elf yang, menurut catatan Castellan, sudah usang empat puluh tahun.
 
 Neoth meletakkan surat itu pelan-pelan.
