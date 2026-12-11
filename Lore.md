@@ -5,7 +5,7 @@
 
 ## Ras lain
 
-• Elf: setara dengan Castellan. Politik kerajaannya busuk.
+• Elf: setara dengan Castellan. punya budaya dan pandangan yang berbeda karena umur panjang mereka.
 • Beastfolk: dari ujung timur, banyak dan cepat, senjatanya kuno. Dibayar elf dan lewat tanah elf. Mereka alasan banyak benteng berdiri, asal nama Castellan.
 • Dwarf: awalnya ikut perang, lalu netral dan menjual logistik ke berbagai pihak.
 
