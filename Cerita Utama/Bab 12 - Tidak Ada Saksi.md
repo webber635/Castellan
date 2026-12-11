@@ -50,7 +50,7 @@ Ia keluar. Sambil lewat, tumitnya menyenggol kaki kursi. Kursi yang sudah bertah
 
 Neoth menyalakan lilin pertama dengan sangat khusyuk.
 
-"Satu kata pun," kata Tyberos dari lantai.
+"Kau tidak melihatnya kan," kata Tyberos dari lantai.
 
 "Aku sedang membaca."
 
