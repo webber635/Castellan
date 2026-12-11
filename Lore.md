@@ -1,9 +1,9 @@
-Kekuatan Castellan
+## Kekuatan Castellan Prime
 
-• Ratusan tahun perang yang selalu buntu. Tiap ada teknologi atau taktik baru, Castellan punya cetak birunya, sementara kerajaan manusia lain tertinggal.
-• Perkembangannya begitu cepat sampai orc liar cuma semut.
+• Ratusan tahun perang antar ras yang selalu buntu. Castellan dan lawannya sama sama mengembangkan teknologi dan taktik, namun solusinya selalu ada di bulan yang sama. sementara kerajaan manusia lain tertinggal.
+• Perkembangannya begitu cepat sampai orc liar cuma dianggap semut.
 
-Ras lain
+## Ras lain
 
 • Elf: setara dengan Castellan. Politik kerajaannya busuk.
 • Beastfolk: dari ujung timur, banyak dan cepat, senjatanya kuno. Dibayar elf dan lewat tanah elf. Mereka alasan banyak benteng berdiri, asal nama Castellan.
