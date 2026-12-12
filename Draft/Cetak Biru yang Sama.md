@@ -4,7 +4,7 @@ Neoth menemukan jawabannya tiga gulungan kemudian, dalam tulisan seorang perwira
 
 Catatan elf berikutnya hanya berisi daftar nama.
 
-Mereka tahu duluan.
+*Mereka tahu duluan.*
 
 Namun halaman-halaman selanjutnya tidak bercerita tentang kemenangan. Musim berikutnya, elf menyebar formasi wyvern selebar cakrawala, sehingga satu ledakan tidak lagi merenggut lebih dari seekor. Castellan menjawab dengan balista yang menembak serentak. Elf pindah menyerang malam hari. Castellan menyalakan langit.
 
