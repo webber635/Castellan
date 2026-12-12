@@ -112,6 +112,12 @@ Selwyn bersiul pelan. "Orang ini pernah menghitung ulang harga paku tiga kali di
 
 Sejak tadi tawa Tyberos sudah berhenti. Ia menopang dagu dengan satu tangan, segelas bir di tangan yang lain, dan memandangi Neoth tanpa berkedip. Lama sekali, sampai Selwyn ikut memandangi, lalu Hadrik, lalu Ysolde, yang bahkan berhenti meraut.
 
+Neoth tidak melihat semua itu. Ia masih di depan peta, mencoba menyusun satu kalimat yang seharusnya bisa ia ucapkan kepada Raja selain _saya tidak tahu_. Kalimat itu tidak ketemu. Yang ketemu justru suara lain, dari bengkel semalam. _Ya sudah. Belum tahu._ Diucapkan begitu enteng, sambil memasukkan benang ke lubang jarum.
+
+Dari jarum, pikirannya berpindah ke jari yang memegangnya. Dari jari ke tali ukur, ke ibu jari yang menahan ujungnya di bahunya, ke segaris kapur di pipi. Lalu ke angka di punggung tangan itu. Angka apa sebenarnya? _Gaun tidak butuh ukuran bahu laki-laki._ Memang tidak, jawab gadis itu. Lalu untuk apa dicatat?
+
+Tanpa sadar ibu jarinya mengusap tepi meja, pelan, seperti menghapus sesuatu.
+
 Neoth baru sadar ketika ruangan menjadi sunyi. "Apa?"
 
 "Kau memikirkan apa?"
