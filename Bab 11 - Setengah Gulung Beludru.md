@@ -30,11 +30,21 @@ Neoth butuh waktu lebih lama daripada biasanya untuk mengerti. _Beludru._ Upah m
 
 "Semalam."
 
+Itu tidak sepenuhnya bohong. Semalam ia di bar bersama Tyberos, dan di antara gelas yang satu dengan gelas berikutnya pasti ada saat matanya terpejam.
+
 "Di mana?"
 
-Neoth melirik kursinya.
+Neoth menimbang jawabannya. "Ada mejanya."
 
-"Itu bukan tidur. Itu pingsan sambil duduk." Ia mengambil kembali kapurnya, meniup debunya, lalu menunjuk pintu dengan benda itu seperti menunjuk dengan pedang. "Ayo. Beludrunya diambil sekarang, dan kau yang membawanya."
+Aira mencondongkan badan lebih dekat, mengendus sekali, lalu mundur dengan hidung berkerut. "Kau minum."
+
+"Sedikit."
+
+"Dengan siapa?"
+
+"Jenderal."
+
+"Tidak ada yang minum sedikit dengan Jenderal." Ia mengambil kembali kapurnya, meniup debunya, lalu menunjuk pintu dengan benda itu seperti menunjuk dengan pedang. "Ayo. Beludrunya diambil sekarang, dan kau yang membawanya."
 
 "Pim bisa..."
 
