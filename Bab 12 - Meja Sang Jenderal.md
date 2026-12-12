@@ -166,11 +166,11 @@ Lantai di belakangnya berderak. Tyberos masuk dengan bahu lebih dulu, dan pintu 
 
 *Aku. Aku mau tahu.*
 
-Tyberos sudah membuka yang lain. "Seorang penguasa di tengah baru menikahkan anaknya. Pesta tujuh hari. Utang ke tukang kain belum dibayar." Gulungan itu melayang menyusul yang pertama. Yang ketiga ia baca dengan kening berkerut. "Penyakit kuku pada ternak. Kulit mentah di sana bakal langka sampai musim semi. Memangnya aku harus apa? Menjenguk sapinya?"
+Tyberos sudah membuka yang lain, dan membacanya dengan kening berkerut. "Penyakit kuku pada ternak. Kulit mentah di sana bakal langka sampai musim semi. Memangnya aku harus apa? Menjenguk sapinya?"
 
 "Berikan itu."
 
-Neoth merebut gulungan ketiga. Tulisannya kecil dan padat. Nama tempat, jumlah ternak yang mati, harga selembar kulit minggu ini dibandingkan bulan lalu. Di bagian bawah, catatan tambahan: pembuat sepatu setempat mulai menolak pesanan.
+Neoth merebut gulungan itu. Tulisannya kecil dan padat. Nama tempat, jumlah ternak yang mati, harga selembar kulit minggu ini dibandingkan bulan lalu. Di bagian bawah, catatan tambahan: pembuat sepatu setempat mulai menolak pesanan.
 
 *Ini bukan kabar angin. Ini laporan pasar.*
 

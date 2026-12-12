@@ -18,7 +18,7 @@ Ia membacanya sekali lagi. Di bawahnya ada dua lembar lain dengan tulisan yang s
 
 Neoth menunggu lanjutannya. Tidak ada. Tyberos memandang ke dalam gelas seakan di dasarnya masih ada sesuatu untuk diminum.
 
-Neoth tidak bertanya lagi. Tangannya lanjut menyeleksi tiap lembaran. Garam ke kiri. Utang tukang kain ke kiri. Penguasa yang membeli tiga ratus pelana ke kanan. Sapi sakit ke kiri. Penginapan, juru masak, bahu yang ditepuk.
+Neoth tidak bertanya lagi. Tangannya lanjut menyeleksi tiap lembaran. Garam ke kiri. Penguasa yang membeli tiga ratus pelana ke kanan. Sapi sakit ke kiri. Penginapan, juru masak, bahu yang ditepuk.
 
 Tangannya tiba-tiba terhenti dari memilah lembaran di meja.
 
