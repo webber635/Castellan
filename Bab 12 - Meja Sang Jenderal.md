@@ -286,7 +286,7 @@ Neoth menatap gelas bir di meja, lalu bangku yang ia duduki, lalu teringat bahwa
 
 "Tidak ku ceritakan. Beliau juga tampak tidak ingin mendengarnya."
 
-Neoth tidak langsung menjawab. Ia memungut gulungan yang tadi jatuh, membukanya, lalu membuka satu lagi. Jembatan yang runtuh di sebuah jalur gerobak. Bea masuk yang diturunkan diam-diam untuk pedagang tertentu. Seorang kepala pasar yang bisa dibeli, dan harganya. Setiap lembar menjawab satu pertanyaan yang pagi tadi dibiarkan menggeletak di atas peta, lalu melahirkan tiga pertanyaan baru yang jauh lebih bagus.
+Neoth tidak melanjutkan. Ia memungut gulungan yang tadi jatuh, membukanya, lalu membuka satu lagi. Jembatan yang runtuh di sebuah jalur gerobak. Bea masuk yang diturunkan diam-diam untuk pedagang tertentu. Seorang kepala pasar yang bisa dibeli, dan harganya. Setiap lembar menjawab satu pertanyaan yang pagi tadi dibiarkan menggeletak di atas peta, lalu melahirkan tiga pertanyaan baru yang jauh lebih bagus.
 
 Orang-orang menyamar bertahun-tahun, mempertaruhkan leher untuk mengirim kertas-kertas ini pulang. Lalu kertas-kertas itu dipakai mengganjal gelas, karena tidak ada pedang di dalamnya.
 
