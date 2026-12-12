@@ -18,7 +18,7 @@ Seberapa jauh mereka berlari baru terasa ketika Neoth menemukan laporan tentang 
 
 Di desa-desa kerajaan lain, gerombolan orc liar adalah alasan lonceng dibunyikan dan anak-anak disembunyikan di bawah lantai. Dalam catatan Castellan, mereka hanya mendapat dua baris, di antara persediaan gandum dan perbaikan atap lumbung.
 
-Gerombolan orc, kira-kira tiga ribu, melintas dekat pos timur. Dibereskan sebelum makan siang. Satu kuda terkilir.
+*Gerombolan orc, kira-kira tiga ribu, melintas dekat pos timur. Dibereskan sebelum makan siang. Satu kuda terkilir.*
 
 Neoth membacanya dua kali, memastikan ia tidak salah menghitung angka nol. Tidak ada nama pahlawan, tidak ada upacara. Perwira yang menulisnya bahkan lebih panjang membahas kaki si kuda.
 
