@@ -1,5 +1,3 @@
-# Jurnal Pelabuhan Ilvaren
-
 *Ditemukan di laci meja syahbandar. Sampulnya lengket oleh garam, beberapa halaman terakhir ditulis dengan tergesa.*
 
 ## Pasang Pertama, Hari Ketiga
