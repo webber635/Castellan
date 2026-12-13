@@ -2,7 +2,7 @@
 
 Ruang arsip Valerian berbau lilin lama dan kulit yang lembap. Neoth sudah tiga jam di sana, cukup lama untuk membuat lehernya pegal dan cukup lama pula untuk memahami bahwa orang-orang Valerian sangat rajin mencatat hal yang mereka benci.
 
-Nama Castellan ada di mana-mana. Di pinggir laporan logistik, di balik daftar korban, di sela surat seorang perwira kepada istrinya. Jangan kejar mereka bila mereka mundur. Bila gerbang benteng mereka terbuka, curigai. Seorang juru tulis bahkan menghabiskan setengah halaman untuk memaki seorang jenderal Castellan, lalu di baris terakhir mengakui bahwa ia ingin sekali punya atasan seperti itu.
+Nama Castellan ada di mana-mana. Di pinggir laporan logistik, di balik daftar korban, di sela surat seorang perwira kepada istrinya. *Jangan kejar mereka bila mereka mundur. Bila gerbang benteng mereka terbuka, curigai.* Seorang juru tulis bahkan menghabiskan setengah halaman untuk memaki seorang jenderal Castellan, lalu di baris terakhir mengakui bahwa ia ingin sekali punya atasan seperti itu.
 
 Neoth menutup gulungan itu perlahan.
 
