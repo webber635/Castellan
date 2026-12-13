@@ -70,9 +70,21 @@ Ia tidak dikalahkan. Neoth memandang tumpukan catatan di meja, semua kengerian d
 
 "Kami tidak pernah memintanya," geram Tyberos. Ia masih berdiri. "Satu pun dari kami."
 
-"Memang tidak. Karena itu kubilang karena aku."
+"Memang tidak." Raja menatap lambang di gulungan itu. "Karena aku raja pengecut. Jika mendiang ayahku yang masih memimpin, beliau pasti bertempur habis habisan, dan semua pihak akan mengalami kerugian besar."
 
-"Saya merebut Kastil Bulan dalam lima jam."
+"Jangan." Suara Tyberos rendah. Di ruangan sesempit itu, satu kata tersebut terdengar seperti pintu dibanting. "Jangan sebut diri Anda begitu di depan saya."
+
+"Kau mengenal ayahku. Katakan aku salah."
+
+Tyberos tidak mengatakannya.
+
+"Beliau akan membakar ketiga perbatasan sebelum menyerahkan sejengkal tanah," lanjut Raja. "Elf akan berkabung, Kekaisaran akan pincang, dan orang-orang akan menyanyikan namanya."
+
+"Lalu Castellan?" tanya Neoth.
+
+Raja lama memandangnya. "Mungkin tidak ada lagi yang tersisa untuk ikut bernyanyi."
+
+"Saya merebut Kastil Bulan dalam lima jam," kata Tyberos, seakan tidak mendengar.
 
 "Aku ingat."
 
