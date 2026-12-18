@@ -28,7 +28,9 @@ Neoth dipanggil dari dunia modern ke dunia sihir berpenghuni banyak ras oleh ker
 |**Oswin**|Kepala serikat penjahit Tundreos|Angkuh, mencintai keahliannya, lalu jadi bersahabat. Pemberi peringatan soal petugas bea palsu|
 |**Rusk**|Pandai besi tua kerajaan|Berjanggut kelabu, awalnya iba pada rancangan Neoth, lalu terbuka pada masukan. Menyediakan batu pasir tahan api dari tambang lama|
 |**Constantine Arabele**|Adik Empress, panglima tertinggi Kekaisaran|Disiplin, tegas seperti komandan, terus terang, tidak suka basa-basi, melunak jika menyebut kakaknya. Penyamarannya jelek (terlalu tegak, makan cepat, menghadap pintu)|
-|**Empress Constantine Erda**|Penguasa Kekaisaran|Ramah, suka penasaran, tertawa lepas. Tertarik pada Neoth|
+|**Empress Constantine Erda**|Penguasa Kekaisaran|Ramah, suka penasaran, tertawa lepas. Tertarik pada Neoth. Mewarisi takhta beserta cerita kesucian Kekaisaran, tahu sebagian, dan mulai curiga|
+|**The Oldest One**|Pemersatu suku-suku lizard (mendiang)|Satu-satunya penyihir sekaligus cenayang lizard yang sangat kuat. Bertahan hidup 300 tahun dengan sihir|
+|**Dwarf tua** (belum bernama)|Penyintas perburuan dwarf|Tinggal di ibu kota Castellan sehingga selamat dan bisa pulang. Kelak mengenali Corswain|
 
 ## Dunia dan sejarah
 
@@ -36,15 +38,108 @@ Neoth dipanggil dari dunia modern ke dunia sihir berpenghuni banyak ras oleh ker
 - Leluhur Castellan adalah petani, penggembala, dan pemburu yang berbatasan dengan kerajaan ras lain. Ratusan tahun perang antar ras menempa mereka.
 - Castellan dulu kaya dari menyewakan prajurit bayaran dan wilayahnya luas.
 - Sekitar 9 tahun lalu: perselisihan dengan kekaisaran utama. Castellan mengimbangi koalisinya, lalu Kekaisaran menawarkan perundingan damai.
+- Sekitar 9 tahun lalu juga persekongkolan Kekaisaran dengan elf dimulai.
 - Sekitar 4 tahun lalu: para bangsawan menyewa pasukan luar memakai biaya operasional pasukan utama. Perjanjian dilanggar, Castellan dicap penjahat perang, kalah, wilayahnya menyusut, wajib membayar upeti tahunan, dan pasukannya dibatasi. Perjanjian hanya membatasi jumlah pasukan dan mewajibkan upeti, tidak melarang berdagang.
 - **Luna Wolves**: pasukan elit yang pada dasarnya unit sabotase dan infiltrasi, merangkap pasukan pendobrak (shock troops). Di penghujung perang terakhir, 1000 prajurit pimpinan Tyberos menundukkan Kastil Bulan dalam 5 jam lewat penyusupan dan gerilya (di mana Corswain turut menyamar menjadi pelayan/pekerja dapur). Nama berasal dari surat menyerah pemimpin kastil kepada Raja.
 - **Jaringan intelijen Luna Wolves**: sudah ada sejak sebelum kakek Tyberos bisa berjalan, diturunkan dari mulut ke telinga sehingga tidak bisa disita Kekaisaran. Yang terlihat di barak hanya dua pertiga; sepertiganya menyamar di dalam dan luar negeri (penjual sayur, pengurus kandang, tukang roti). Kebanyakan menyamar sebagai pekerja kasar. Anggota wanita sedang bertugas di luar negeri. Raja tahu, tetapi hanya menerima ringkasan soal ancaman militer.
 - **Kerajaan-kerajaan tengah** (dari laporan, bab 11): harga garam di kota pasar sebelah timur naik dua kali lipat; penyakit kuku ternak membuat kulit mentah langka sampai musim semi; dua penguasa berebut jembatan; seorang penguasa berutang ke tukang kain setelah pesta nikah; ada jembatan jalur gerobak yang runtuh, bea masuk yang diturunkan diam-diam, dan kepala pasar yang bisa dibeli.
 - **Kastil Bulan**: bertembok putih melengkung, dibangun di atas tebing.
 - **Tundreos**: kerajaan manusia di utara, dingin hampir sepanjang tahun.
-- **Kekaisaran**: kekuatan utama manusia, di selatan. Pasukan daratnya biasa saja bila tanpa zirah dan senjata sihir mahal. Gemar menekan kerajaan kecil. Memiliki mata-mata di perbatasan (petugas bea palsu di Tundreos, pedagang garam palsu di Castellan).
+- **Kekaisaran**: kekuatan utama manusia, di ujung barat benua. Pasukan daratnya biasa saja bila tanpa zirah dan senjata sihir mahal. Gemar menekan kerajaan kecil. Memiliki mata-mata di perbatasan (petugas bea palsu di Tundreos, pedagang garam palsu di Castellan).
 - **Griffin Guard**: pasukan elit penunggang griffin. Griffin konon dipanggil leluhur kaisar pertama, dan rahasia pengendaliannya dimonopoli keluarga Constantine. Berbahaya karena menyerang dari udara.
 - Salinan tembusan daftar upeti lama (satu manusia dari dunia lain) sudah terkirim ke ibu kota Kekaisaran sebelum Neoth menolak. Surat ralat menyusul. Nama Neoth belum tercantum di surat pertama.
+
+## Ras dan bangsa
+
+### Fokus teknologi dan kekuatan
+
+|Ras|Fokus|Catatan|
+|:--|:--|:--|
+|**Castellan** (manusia)|Teknologi berbasis batu sihir|Temboknya tidak hancur dihantam elf|
+|**Elf**|Senjata biologis berupa wyvern|Sombong, menganggap diri penguasa benua|
+|**Lizard**|Horde dan pengepungan|Ahli membangun dan merusak, campuran bangunan, teknik sipil|
+|**Dwarf**|Perajin, perancang alat kepung, pedagang|Umur disamakan dengan manusia, sehingga Corswain tidak berumur panjang|
+
+### Lizard
+
+- **Sebelum perang:** hidup bersuku-suku. Umur maksimal sekitar 130-150 tahun.
+- **Penyatuan:** setelah perang pecah, The Oldest One menyatukan hampir semua suku dan membawa mereka ke perang yang mereka sebut suci.
+- **Masa emas:** sangat kuat, teknik pengepungan meningkat pesat, daya juang tinggi. Awalnya menyerang semua kubu, lama-lama mengerucut ke Castellan karena mengincar lawan tangguh.
+- **Sabda** (dicatat di kitab para penafsir): "Kelak bangunan, benteng, dan kota-kota buatan kita akan berdiri di bangsa-bangsa barat."
+- **Salah tafsir:** The Oldest One menganggap "300 tahun" sebagai tenggat. Arti sebenarnya, ramalan itu terjadi 300 tahun ke depan. Tanggal sabda dan tanggal Neoth dipanggil sama, terpaut tepat 300 tahun.
+- **Kematian The Oldest One** (berdekatan dengan awal persekongkolan, sekitar 9 tahun lalu): merasa gagal dan waktunya habis, ia memutuskan tidak bertahan lebih lama.
+- **Sekarang:** terguncang secara politik dan adat, perang suci dipertanyakan.
+
+### Elf
+
+- Menganggap diri penguasa benua.
+- Di awal perang membakar satu atau dua kerajaan di timur Castellan yang berbatasan langsung dengan mereka, sehingga mengira perluasan ke barat akan mudah, sampai berhadapan dengan Castellan.
+- Menghantam tembok Castellan tanpa ada yang hancur. Tidak bisa bekerja sama dengan lizard karena keduanya bermusuhan, sehingga menyewa dwarf.
+
+### Dwarf
+
+- **Awal perang:** dibayar elf untuk merencanakan pengepungan dan membuat alat kepung. Lama-lama sadar benteng macam apa yang mereka hadapi.
+- **Sesudahnya:** netral, hanya berdagang, dengan pakta netralitas.
+- **Hubungan dengan Castellan:** Castellan berdagang dengan dwarf dan meminta perajin terbaik mereka. Kebanyakan tinggal di wilayah terluar Castellan.
+- **Perburuan:** saat Castellan diserang dari belakang, Kekaisaran memburu semua non-manusia. Para dwarf lengah karena merasa dilindungi pakta, dan Castellan tidak bisa melindungi mereka. Kekaisaran tidak peduli pada pakta, hanya pada ras. Hanya yang tinggal di ibu kota yang selamat dan bisa pulang.
+
+## Perang antar ras dan kondisi sekarang
+
+### Linimasa
+
+1. Sekitar 300 tahun lalu: perang antar ras. The Oldest One menyatukan suku lizard dan mengucapkan sabda.
+2. Elf membakar kerajaan di timur, lalu tertahan di Castellan.
+3. Sekitar 9 tahun lalu: persekongkolan Kekaisaran-elf dimulai. The Oldest One meninggal di sekitar waktu itu.
+4. Sekitar 4 tahun lalu: Castellan kalah, di akhir perebutan Kastil Bulan.
+5. Sekarang: Neoth muncul, waktu sabda yang sebenarnya tiba.
+
+### Stagnansi front timur
+
+- Dipimpin Kekaisaran. Macet karena Kekaisaran, elf, dan lizard sama-sama lemah, bukan karena lomba teknologi.
+- Kekaisaran menyebutnya kemenangan.
+
+### Sifat Kekaisaran
+
+- Menjaga citra suci. Membenci ras non-manusia, tetapi tidak akan mengakuinya terang-terangan.
+- Memandang kerja sama dengan non-manusia sebagai pengkhianatan, sekalipun secara hukum sah.
+
+## Latar keluarga Corswain
+
+Konsep yang belum diungkap di bab.
+
+- Ayahnya salah satu perajin dwarf terbaik yang diminta Castellan. Keluarganya tinggal di wilayah terluar.
+- Ayahnya ditangkap, diadili, dan dihukum mati di alun-alun Kekaisaran.
+- Corswain, umur 10, mengejar sampai ke Kekaisaran dan hanya pulang membawa surat kabar berisi daftar nama dwarf yang tertangkap beserta apa yang mereka alami.
+- Ibunya jatuh sakit sejak itu dan meninggal dua tahun kemudian.
+- Bisa menjadi alasan Corswain pendiam dan dingin.
+
+## Rencana jangka jauh
+
+### Kontak dengan lizard
+
+- Luna Wolves melaporkan: "Mereka berdoa, pada masa depan tidak mereka sebut secara spesifik dalam doanya."
+- Neoth mencari informasi lewat Luna Wolves, menjalin komunikasi rahasia dengan para pemimpin suku yang membutuhkan, lalu mengadakan pertemuan rahasia.
+- Di pertemuan itu ia disuguhi kitab tafsiran, salah fokus pada tanggal sabda, dan menyinggungnya. Para penafsir lalu mengkaji ulang.
+
+### Kerja sama dengan suku pesisir (setelah aneksasi Valerian)
+
+- Suku pertama yang bekerja sama mungkin suku pesisir.
+- Castellan memberi penghangat, kayu bakar kering, dan desain tungku.
+- Lizard memberi teknik membangun, rahasia campuran bangunan, dan teknik sipil.
+- Transaksi rahasia lewat kurir lizard yang menyelam di bawah laut.
+- Neoth bisa mengaku beton itu rancangannya sendiri dari dunia asalnya. Arabele tidak pernah atau jarang memimpin perang laut, dan laut saat itu tenang tanpa pertempuran besar.
+- Kelak Neoth mengambil hati sepertiga suku lizard yang terpecah, didukung penafsir lokal yang menafsirkan bahwa menguasai tidak sama dengan menduduki.
+
+### Kerja sama dengan dwarf
+
+- Raja Bron ikut mempertimbangkan perdagangan dengan dwarf. Ia bisa saja ikut ke kerajaan dwarf dan bersujud meminta maaf.
+
+### Persidangan Kekaisaran
+
+- Celah hukum: bekerja sama dengan dwarf sah. Perjanjian damai tidak melarang berdagang.
+- Pertanyaan Neoth: "Kalian melawan ras lain demi kedamaian, atau kebencian?"
+- Kartu persekongkolan dengan elf disimpan, tidak dipakai di sidang.
+- Sesudah sidang, di kamarnya, Erda mempertanyakan tujuan Kekaisaran dan mengapa bekerja sama dengan ras netral dianggap kejahatan.
 
 ## Ekonomi dan kerja sama
 
@@ -77,7 +172,7 @@ Neoth dipanggil dari dunia modern ke dunia sihir berpenghuni banyak ras oleh ker
 
 ## Disimpan untuk nanti
 
-- Masa lalu Corswain di rumah hutan: pertemuan pertama dengan Tyberos sudah diceritakan di bab 10. Belum dijelaskan: nasib orang tua Corswain, siapa dua orang yang tewas di gubuk, dan benda berharga yang dibawa Tyberos dari sana.
+- Masa lalu Corswain di rumah hutan: pertemuan pertama dengan Tyberos sudah diceritakan di bab 10. Belum diceritakan di bab: nasib orang tua Corswain (konsepnya ada di "Latar keluarga Corswain"), siapa dua orang yang tewas di gubuk, dan benda berharga yang dibawa Tyberos dari sana.
 - Corswain berumur 14 tahun saat pengepungan Kastil Bulan (konteks saja, tidak ditulis langsung di cerita).
 - Isi bisikan Corswain kepada perwira di Kastil Bulan tidak diungkap.
 - Konflik besar tetap dibuka tipis-tipis.
@@ -99,6 +194,7 @@ Neoth dipanggil dari dunia modern ke dunia sihir berpenghuni banyak ras oleh ker
 - Catatan lama bertulisan Tyberos, "Jangan kirim anak itu sendirian lagi", sudah dibaca Neoth tetapi tidak ditanyakan.
 - Rincian sepertiga Luna Wolves di luar ditulis Neoth di buku kas sebagai "belum" boleh ditanyakan.
 - Kursi Tyberos yang patah: dibebankan ke pos senjata (usul Corswain) atau pos kerusakan dengan potong upah (usul Neoth).
+- Kebutuhan dagang lizard, sikap penjaga sumpah, dan reaksi Kekaisaran atas kerja sama dengan lizard.
 
 ## Catatan penulisan
 
