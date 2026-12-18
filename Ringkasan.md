@@ -34,8 +34,8 @@ Neoth dipanggil dari dunia modern ke dunia sihir berpenghuni banyak ras oleh ker
 
 ## Dunia dan sejarah
 
-- Antar ras tidak akur dan kawin antar ras dianggap tabu.
-- Leluhur Castellan adalah petani, penggembala, dan pemburu yang berbatasan dengan kerajaan ras lain. Ratusan tahun perang antar ras menempa mereka.
+- Antar ras tidak akur dan kawin antar ras dianggap tabu. Di Castellan hal itu masih rumit dan asing, tetapi tidak ditolak keras.
+- Leluhur Castellan adalah petani, penggembala, penempa, dan nelayan yang berbatasan dengan kerajaan ras lain. Ratusan tahun perang antar ras menempa mereka (lihat "Castellan").
 - Castellan dulu kaya dari menyewakan prajurit bayaran dan wilayahnya luas.
 - Sekitar 9 tahun lalu: perselisihan dengan kekaisaran utama. Castellan mengimbangi koalisinya, lalu Kekaisaran menawarkan perundingan damai.
 - Sekitar 9 tahun lalu juga persekongkolan Kekaisaran dengan elf dimulai.
@@ -48,6 +48,44 @@ Neoth dipanggil dari dunia modern ke dunia sihir berpenghuni banyak ras oleh ker
 - **Kekaisaran**: kekuatan utama manusia, di ujung barat benua. Pasukan daratnya biasa saja bila tanpa zirah dan senjata sihir mahal. Gemar menekan kerajaan kecil. Memiliki mata-mata di perbatasan (petugas bea palsu di Tundreos, pedagang garam palsu di Castellan).
 - **Griffin Guard**: pasukan elit penunggang griffin. Griffin konon dipanggil leluhur kaisar pertama, dan rahasia pengendaliannya dimonopoli keluarga Constantine. Berbahaya karena menyerang dari udara.
 - Salinan tembusan daftar upeti lama (satu manusia dari dunia lain) sudah terkirim ke ibu kota Kekaisaran sebelum Neoth menolak. Surat ralat menyusul. Nama Neoth belum tercantum di surat pertama.
+
+## Castellan
+
+### Asal dan watak
+
+- Leluhur tanpa latar militer. Perkakas kerja diubah menjadi senjata.
+- Tidak punya kehormatan ksatria, dan karena itu sangat mematikan. Mereka berperang karena dendam, keinginan bertahan hidup, dan untuk membuktikan manusia bukan ras lemah.
+- Tidak pernah unggul jumlah. Keunggulan datang dari individu dan persenjataan.
+- Penempa dan perajin membuat teknologi berkembang pesat. Intinya disiplin kerja, pembagian tugas, dan jadwal ketat.
+- Tidak memandang ras, hanya ada kawan dan lawan.
+
+### Prajurit dan tradisi
+
+- Satu orang merangkap berbagai unit. Perlengkapannya halberd, quiver, dan busur komposit.
+- Tradisinya: sejak bisa berdiri sudah dikenalkan pada halberd, busur, dan kuda. Kekaisaran melarangnya.
+- Di awal perang tidak berjalan lancar karena satu orang butuh banyak keahlian. Hanya yang kuat bertahan, dan generasi berikutnya sangat mahir.
+- Sejak pasukan dibatasi tidak ada personel baru, sehingga semua yang ada tumbuh dengan tradisi itu. Jumlahnya masih lebih dari cukup untuk menaklukkan sebuah kota.
+- Castellan sangat jarang keluar dari kastil, tetapi saat keluar, suatu kota bisa tunduk.
+- Hadrik, Selwyn, Ysolde, dan Tyberos bisa saling menggantikan. Pembagian per unit hanya perintah Kekaisaran agar kekuatan Castellan terbaca sesuai standar. Tiap jenderal memegang unit yang paling ia cintai.
+
+### Persenjataan
+
+|Senjata|Catatan|
+|:--|:--|
+|**Halberd** (fangtian ji)|Karya terbaik penempa dan perajin. Untuk infanteri maupun kavaleri. Disita Kekaisaran bersama semua senjata berbentuk aneh; Hadrik hanya mengganti matanya dengan mata tombak|
+|**Busur komposit**|Pendek dan ringkas, kekuatannya tidak jauh beda dari busur biasa|
+|**Zirah bongkar pasang**|Kulit di dalam, besi di luar. Membuat prajurit makin fleksibel|
+|**Panah jaring**|Dipakai di awal perang, sebelum ada batu sihir|
+|**Katrol pengokang**|Balista dan trebuchet cukup dilayani sedikit orang|
+|**Balista dan trebuchet batu sihir**|Ujung tombak di perang yang makin larut; pertempuran infanteri dan kavaleri jadi jarang|
+
+### Kekalahan dan sesudahnya
+
+- Bangsawan korup lolos karena perang menyita perhatian semua pihak; pengaruh Kekaisaran memperparahnya.
+- Di rapat, keempat jenderal memandangi Raja seolah berharap salah dengar, lalu berdebat sengit. Raja: "Kita bukan bangsawan! Aku hanya ingin rakyatku hidup, aku tidak peduli dengan kehormatan! Aku mohon." Ia menunduk sampai dahinya menyentuh meja.
+- Empat tahun kemudian rakyat tidak bersorak, tidak untung atau rugi. Mereka hidup.
+- Yang rewel adalah veteran yang menyesal karena tidak pernah diterjunkan.
+- Pekerja bengkel awalnya tidak selaras karena banyak yang masih muda dan tidak merasakan disiplin sekeras para sesepuh.
 
 ## Ras dan bangsa
 
@@ -110,6 +148,8 @@ Konsep yang belum diungkap di bab.
 - Ayahnya salah satu perajin dwarf terbaik yang diminta Castellan. Keluarganya tinggal di wilayah terluar.
 - Ayahnya ditangkap, diadili, dan dihukum mati di alun-alun Kekaisaran.
 - Corswain, umur 10, mengejar sampai ke Kekaisaran dan hanya pulang membawa surat kabar berisi daftar nama dwarf yang tertangkap beserta apa yang mereka alami.
+- Yang keras menolak pernikahan orang tuanya adalah dwarf tua dan beberapa dwarf pekerja. Penerimaan hanya ada di Castellan yang pragmatis.
+- Corswain mirip ibunya.
 - Ibunya jatuh sakit sejak itu dan meninggal dua tahun kemudian.
 - Bisa menjadi alasan Corswain pendiam dan dingin.
 
@@ -172,6 +212,10 @@ Konsep yang belum diungkap di bab.
 
 ## Disimpan untuk nanti
 
+- Halberd dan hal baru lain diselipkan dulu sebelum bab aneksasi Valerian dan pelabuhan pertama. Ide: Neoth melihat lukisan bertulisan "infanteri Castellan" dengan mata tombak yang aneh.
+- Neoth menemukan zirah lama bongkar pasang dan bingung dengan mekanismenya.
+- Dialog Hadrik: "Sejak pertama bisa berdiri, aku sudah dikenalkan pada semuanya. Halberd, busur, kuda. Dulu itu tradisi. Sampai Kekaisaran melarangnya." Ditanya berapa yang tersisa: "Sejak pasukan dibatasi, kami tidak pernah menambah personil lagi. Jadi bisa dipastikan semua yang ada tumbuh dengan tradisi itu."
+- Dwarf tua bertanya pada Neoth, "Siapa anak itu?" Neoth: "Bukan siapa-siapa, memangnya ada apa?" Dwarf: "Wajah itu, rasanya aku pernah menolaknya."
 - Masa lalu Corswain di rumah hutan: pertemuan pertama dengan Tyberos sudah diceritakan di bab 10. Belum diceritakan di bab: nasib orang tua Corswain (konsepnya ada di "Latar keluarga Corswain"), siapa dua orang yang tewas di gubuk, dan benda berharga yang dibawa Tyberos dari sana.
 - Corswain berumur 14 tahun saat pengepungan Kastil Bulan (konteks saja, tidak ditulis langsung di cerita).
 - Isi bisikan Corswain kepada perwira di Kastil Bulan tidak diungkap.
