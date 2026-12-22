@@ -62,6 +62,15 @@ Neoth dipanggil dari dunia modern ke dunia sihir berpenghuni banyak ras oleh ker
 - Penempa dan perajin membuat teknologi berkembang pesat. Intinya disiplin kerja, pembagian tugas, dan jadwal ketat.
 - Tidak memandang ras, hanya ada kawan dan lawan.
 
+### Benteng dan doktrin pertahanan
+
+- **Keahlian utama Castellan**: pertahanan benteng merupakan keunggulan strategis yang dibangun dan disempurnakan selama ratusan tahun. Desain serta sistem setiap benteng berkembang melalui pengalaman nyata dalam perang.
+- **Pengembangan berdasarkan pengalaman**: kelemahan yang ditemukan ketika sebuah benteng diserang dicatat dan diperbaiki pada rancangan benteng berikutnya. Keunggulan Castellan bukan berasal dari satu rancangan sempurna, melainkan akumulasi pelajaran dari banyak pengepungan dan generasi insinyur.
+- **Benteng tidak tak tertembus**: benteng Castellan tetap bisa direbut, tetapi biaya uang, personel, perlengkapan, dan waktu untuk menembusnya sangat besar. Jika satu benteng akhirnya jatuh, kemenangan itu dapat dibayar dengan kerugian luar biasa bagi pengepung.
+- **Dampak strategis pengepungan**: ketika sebuah benteng Castellan runtuh, laporan di meja jenderal elf dapat mencatat ratusan wyvern gugur serta berbagai operasi yang dilakukan Castellan di wilayah lain selama pengepungan panjang tersebut. Merebut benteng tidak otomatis berarti memenangkan keseluruhan perang.
+- **Kebiasaan membangun pertahanan**: Castellan cenderung memasang senjata dalam jumlah sangat banyak pada setiap benteng. Tanpa merasa sedang melakukan sesuatu yang luar biasa, mereka dapat melengkapi satu benteng dengan ratusan balista dan puluhan trebuchet.
+- **Alasan stagnansi front timur**: Castellan sangat ahli mempertahankan wilayah yang telah dipersiapkan, tetapi benteng tidak dapat dibawa maju. Keunggulan pertahanan itu membuat elf dan lizard kesulitan menembus perbatasan, sementara Castellan tidak otomatis dapat mengubah keunggulan tersebut menjadi kemampuan menaklukkan wilayah musuh.
+
 ### Prajurit dan tradisi
 
 - Satu orang merangkap berbagai unit. Perlengkapannya halberd, quiver, dan busur komposit.
@@ -73,6 +82,15 @@ Neoth dipanggil dari dunia modern ke dunia sihir berpenghuni banyak ras oleh ker
 - **Cara bertempur**: tidak mengerahkan infanteri dalam perang frontal. Baru turun bila informasi Luna Wolves benar-benar akurat, target benar-benar berharga, dan logistik siap; satu legiun keluar benteng berarti sebuah kota jatuh. Melawan elf mereka bertumpu pada benteng, balista, dan artileri batu sihir. Persaingannya sengit dan tidak pernah membosankan, bedanya Castellan tidak pernah lelah.
 - **Kota lama**: semua kota adalah kota pangan dan prajuritnya juga berladang; spesialisasi hanya kota pelatih dan kota perajin. Setelah kalah, Kekaisaran menyuruh Raja secara pribadi (di luar perjanjian) menyebar penduduk dan meninggalkan pekerjaan khas tiap kota, penyebab awal bengkel berantakan.
 - Hadrik, Selwyn, Ysolde, dan Tyberos bisa saling menggantikan. Pembagian per unit hanya perintah Kekaisaran agar kekuatan Castellan terbaca sesuai standar. Tiap jenderal memegang unit yang paling ia cintai.
+
+### Teknologi batu sihir
+
+- **Asal pengembangan**: gagasan awal untuk menjinakkan dan memanfaatkan batu sihir muncul dari kerja sama Castellan dengan dwarf. Kerja sama itu hanya berlangsung pada tahap awal proyek.
+- **Perpisahan proyek**: dwarf menghentikan keterlibatan mereka karena menilai proyek tersebut terlalu mahal dan berisiko. Para insinyur Castellan tetap bersikeras melanjutkan pengembangan.
+- **Keahlian khusus Castellan**: batu sihir sangat sulit dijinakkan dan dikendalikan. Dalam perkembangan teknologi berikutnya, hanya Castellan yang berhasil menguasai pemanfaatannya untuk sistem persenjataan.
+- **Pengembangan berabad-abad**: teknologi balista antiudara dan artileri batu sihir terus disempurnakan selama ratusan tahun. Balista yang dahulu hanya menjangkau sasaran pada jarak puluhan meter akhirnya mampu mencapai ketinggian awan.
+- **Trebuchet**: sistem katrol dan loader yang efisien memungkinkan trebuchet batu sihir dioperasikan oleh sedikit personel dan memiliki waktu pengisian ulang yang cepat.
+- Detail teknis, batas penggunaan, kebutuhan amunisi, dan risiko pengoperasian batu sihir belum ditetapkan.
 
 ### Persenjataan
 
@@ -131,6 +149,7 @@ Neoth dipanggil dari dunia modern ke dunia sihir berpenghuni banyak ras oleh ker
 ### Dwarf
 
 - **Awal perang:** dibayar elf untuk merencanakan pengepungan dan membuat alat kepung. Lama-lama sadar benteng macam apa yang mereka hadapi.
+- **Kerja sama awal dengan Castellan**: dwarf pernah bekerja sama dengan insinyur Castellan dalam proyek awal untuk menjinakkan dan memanfaatkan batu sihir. Dwarf kemudian mundur karena menganggap proyek itu terlalu mahal dan berisiko; insinyur Castellan meneruskannya sendiri. Rincian proyek dan alasan teknis kegagalan/keberhasilan tiap tahap belum ditentukan.
 - **Sesudahnya:** netral, hanya berdagang, dengan pakta netralitas.
 - **Hubungan dengan Castellan:** Castellan berdagang dengan dwarf dan meminta perajin terbaik mereka. Kebanyakan tinggal di wilayah terluar Castellan.
 - **Perburuan:** saat Castellan diserang dari belakang, Kekaisaran memburu semua non-manusia. Para dwarf lengah karena merasa dilindungi pakta, dan Castellan tidak bisa melindungi mereka. Kekaisaran tidak peduli pada pakta, hanya pada ras. Hanya yang tinggal di ibu kota yang selamat dan bisa pulang.
@@ -149,6 +168,9 @@ Neoth dipanggil dari dunia modern ke dunia sihir berpenghuni banyak ras oleh ker
 
 - Dipimpin Kekaisaran. Macet karena Kekaisaran, elf, dan lizard sama-sama lemah, bukan karena lomba teknologi.
 - Kekaisaran menyebutnya kemenangan.
+- **Faktor pertahanan Castellan**: di perbatasan timur, Castellan mampu menahan dua ras tua yang kekuatannya sebanding. Sistem benteng yang berkembang selama ratusan tahun, ratusan balista, puluhan trebuchet, dan teknologi batu sihir membuat setiap upaya penembusan sangat mahal.
+- Benteng-benteng itu bukan tidak bisa direbut. Namun, pengepungan dapat berlangsung sangat lama dan menelan kerugian besar, termasuk ratusan wyvern. Selama musuh terikat pada satu pengepungan, Castellan masih dapat melakukan operasi di wilayah lain.
+- **Batas keunggulan**: kekuatan tersebut terutama berlaku pada pertahanan wilayah yang telah dipersiapkan. Benteng tidak dapat dibawa maju, sehingga keunggulan defensif Castellan tidak otomatis menjadi keunggulan ofensif.
 
 ### Sifat Kekaisaran
 
