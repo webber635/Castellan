@@ -40,7 +40,7 @@ Neoth dipanggil dari dunia modern ke dunia sihir berpenghuni banyak ras oleh ker
 - **Griffin Guard**: pasukan elit penunggang griffin milik Kekaisaran. Griffin konon dipanggil leluhur kaisar pertama, dan rahasia pengendaliannya dimonopoli keluarga Constantine.
 - **Tundreos**: kerajaan manusia di utara, dingin hampir sepanjang tahun.
 - **Kerajaan Valerian**: di selatan Castellan, menguasai beberapa garis pantai milik Castellan. Rajanya, Valerian Bile, bertangan besi, paranoid, dulu pemimpin Kastil Bulan dan masih dendam ("kali ini aku tidak akan dipermalukan lagi"). Varric dan bangsawan terusir bersekongkol dengannya. Rakyatnya muak pada tirani dan kelak mendesak Castellan mencaplok mereka.
-- **Kerajaan-kerajaan tengah** (dari laporan, bab 12): harga garam di kota pasar timur naik dua kali lipat; penyakit kuku ternak membuat kulit mentah langka sampai musim semi; dua penguasa berebut jembatan; ada jembatan jalur gerobak yang runtuh, bea masuk yang diturunkan diam-diam, dan kepala pasar yang bisa dibeli.
+- **Kerajaan-kerajaan tengah** (dari laporan, bab 12): harga garam di negara kota pasar barat naik dua kali lipat; penyakit kuku ternak membuat kulit mentah langka sampai musim semi; dua penguasa berebut jembatan; ada jembatan jalur gerobak yang runtuh, bea masuk yang diturunkan diam-diam, dan kepala pasar yang bisa dibeli.
 - **Kastil Bulan**: bertembok putih melengkung, dibangun di atas tebing.
 - Salinan daftar upeti lama (satu manusia dari dunia lain) sudah terkirim ke ibu kota Kekaisaran sebelum Neoth menolak. Surat ralat menyusul. Nama Neoth belum tercantum di surat pertama.
 
