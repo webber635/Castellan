@@ -29,27 +29,27 @@ Neoth dipanggil dari dunia modern ke dunia sihir berpenghuni banyak ras oleh ker
 |**Rusk**|Pandai besi tua kerajaan|Berjanggut kelabu, awalnya iba pada rancangan Neoth, lalu terbuka pada masukan. Menyediakan batu pasir tahan api dari tambang lama|
 |**Constantine Arabele**|Adik Empress, panglima tertinggi Kekaisaran|Disiplin, tegas seperti komandan, terus terang, tidak suka basa-basi, melunak jika menyebut kakaknya. Penyamarannya jelek (terlalu tegak, makan cepat, menghadap pintu)|
 |**Empress Constantine Erda**|Penguasa Kekaisaran|Ramah, suka penasaran, tertawa lepas. Tertarik pada Neoth. Mewarisi takhta beserta cerita kesucian Kekaisaran, tahu sebagian, dan mulai curiga|
-|**The Oldest One**|Pemersatu suku-suku lizard (mendiang)|Satu-satunya penyihir sekaligus cenayang lizard yang sangat kuat. Bertahan hidup 300 tahun dengan sihir|
+|**The Oldest One**|Pemersatu suku-suku lizard (mendiang)|Satu-satunya cenayang lizard yang sangat kuat. Bertahan hidup 300 tahun dengan sihir|
 |**Dwarf tua** (belum bernama)|Penyintas perburuan dwarf|Tinggal di ibu kota Castellan sehingga selamat dan bisa pulang. Kelak mengenali Corswain|
 
 ## Dunia dan sejarah
 
 - Antar ras tidak akur dan kawin antar ras dianggap tabu. Di Castellan hal itu masih rumit dan asing, tetapi tidak ditolak keras.
 - **Geografi**: "barat" adalah sebutan untuk ras manusia di belakang Castellan. Dulu wilayah Castellan menutupi garis tengah benua.
-- **Kekaisaran**: kekuatan utama manusia di ujung barat benua. Pasukan daratnya biasa saja bila tanpa zirah dan senjata sihir mahal. Menjaga citra suci dan membenci ras non-manusia tanpa mengakuinya, sehingga kerja sama dengan mereka dianggap pengkhianatan sekalipun sah. Gemar menekan kerajaan kecil dan memiliki mata-mata di perbatasan (petugas bea palsu di Tundreos, pedagang garam palsu di Castellan).
+- **Kekaisaran**: kekuatan utama manusia di ujung barat benua. Pasukan daratnya biasa saja bila tanpa zirah mahal, senjata suci, atau artefak langka. Menjaga citra suci dan membenci ras non-manusia tanpa mengakuinya, sehingga kerja sama dengan mereka dianggap pengkhianatan sekalipun sah. Gemar menekan kerajaan kecil dan memiliki mata-mata di perbatasan (petugas bea palsu di Tundreos, pedagang garam palsu di Castellan).
 - **Griffin Guard**: pasukan elit penunggang griffin milik Kekaisaran. Griffin konon dipanggil leluhur kaisar pertama, dan rahasia pengendaliannya dimonopoli keluarga Constantine.
 - **Tundreos**: kerajaan manusia di utara, dingin hampir sepanjang tahun.
-- **Kerajaan Valerian**: di selatan Castellan, menguasai beberapa garis pantai milik Castellan. Rajanya, Valerian Bile, bertangan besi, paranoid, dulu pemimpin Kastil Bulan dan masih dendam ("kali ini aku tidak akan dipermalukan lagi"). Varric dan bangsawan terusir bersekongkol dengannya. Rakyatnya muak pada tirani dan kelak mendesak Castellan mencaplok mereka.
-- **Kerajaan-kerajaan tengah** (dari laporan, bab 12): harga garam di negara kota pasar barat naik dua kali lipat; penyakit kuku ternak membuat kulit mentah langka sampai musim semi; dua penguasa berebut jembatan; ada jembatan jalur gerobak yang runtuh, bea masuk yang diturunkan diam-diam, dan kepala pasar yang bisa dibeli.
-- **Kastil Bulan**: bertembok putih melengkung, dibangun di atas tebing.
+- **Kerajaan Valerian**: di selatan Castellan, menguasai beberapa garis pantai milik Castellan. Rajanya, Valerian Bile, bertangan besi, paranoid, sudah raja saat pengepungan Kastil Bulan dan masih dendam ("kali ini aku tidak akan dipermalukan lagi"). Varric dan bangsawan terusir bersekongkol dengannya. Rakyatnya muak pada tirani dan kelak mendesak Castellan mencaplok mereka.
+- **Kerajaan-kerajaan tengah** (dari laporan, bab 12): harga garam di kota pasar timur naik dua kali lipat; penyakit kuku ternak membuat kulit mentah langka sampai musim semi; dua penguasa berebut jembatan; ada jembatan jalur gerobak yang runtuh, bea masuk yang diturunkan diam-diam, dan kepala pasar yang bisa dibeli.
+- **Kastil Bulan**: bertembok putih melengkung, di atas tebing, menjorok ke barat. Dulunya milik Castellan.
 - Salinan daftar upeti lama (satu manusia dari dunia lain) sudah terkirim ke ibu kota Kekaisaran sebelum Neoth menolak. Surat ralat menyusul. Nama Neoth belum tercantum di surat pertama.
 
 ### Linimasa
 
 1. Sekitar 300 tahun lalu: perang antar ras pecah. The Oldest One menyatukan suku lizard dan mengucapkan sabda.
 2. Elf membakar kerajaan di timur, lalu tertahan di Castellan.
-3. Sekitar 9 tahun lalu: perselisihan dengan Kekaisaran. Castellan mengimbangi koalisinya, lalu Kekaisaran menawarkan perundingan damai. Persekongkolan Kekaisaran-elf dimulai dan The Oldest One meninggal di sekitar waktu itu.
-4. Sekitar 4 tahun lalu: para bangsawan menyewa pasukan luar memakai biaya operasional pasukan utama. Perjanjian dilanggar, Castellan dicap penjahat perang dan kalah di akhir perebutan Kastil Bulan. Wilayahnya menyusut, wajib membayar upeti tahunan, dan pasukannya dibatasi. Perjanjian tidak melarang berdagang.
+3. Sekitar 9 tahun lalu: persekongkolan Kekaisaran-elf dimulai dan The Oldest One meninggal di sekitar waktu itu. Selagi Castellan menghadapi timur, Kekaisaran dan koalisinya menyerang dari belakang (barat); perburuan non-manusia terjadi di masa ini. Castellan mengimbangi koalisi itu, lalu Kekaisaran menawarkan perundingan damai.
+4. Sekitar 4 tahun lalu: karena stagnan, Kekaisaran menyuap dan memengaruhi para bangsawan Castellan, yang menyewa pasukan luar memakai biaya operasional pasukan utama. Perjanjian dilanggar, Castellan dicap penjahat perang dan kalah. Raja menjalankan rencana mengalah, lalu di akhir perang mengizinkan Tyberos beraksi di Kastil Bulan. Wilayah menyusut, wajib membayar upeti tahunan, dan pasukan dibatasi. Perjanjian tidak melarang berdagang.
 5. Sekarang: Neoth muncul, waktu sabda yang sebenarnya tiba.
 
 ## Castellan
@@ -80,6 +80,11 @@ Neoth dipanggil dari dunia modern ke dunia sihir berpenghuni banyak ras oleh ker
 - Benteng tidak bisa dibawa maju, sehingga keunggulan bertahan ini tidak otomatis menjadi kemampuan menaklukkan.
 - Melawan elf, persaingannya sengit dan tidak pernah membosankan, bedanya Castellan tidak pernah lelah.
 
+### Sihir
+
+- Tidak dramatis dan tidak praktis (tidak ada bola api dan sejenisnya). Wujudnya ritual dan benda yang mengandung energi.
+- Hanya segelintir individu punya sihir internal yang cukup untuk dipakai, misalnya The Oldest One dan beberapa elf. Mereka lebih tepat disebut cenayang daripada penyihir.
+
 ### Batu sihir dan persenjataan
 
 - Gagasan menjinakkan batu sihir berawal dari kerja sama dengan dwarf. Dwarf mundur di tahap awal karena terlalu mahal dan berisiko; insinyur Castellan meneruskannya sendiri, dan hanya mereka yang berhasil menguasainya untuk persenjataan.
@@ -103,7 +108,7 @@ Neoth dipanggil dari dunia modern ke dunia sihir berpenghuni banyak ras oleh ker
 
 ### Kekalahan dan sesudahnya
 
-- Bangsawan korup lolos karena perang menyita perhatian semua pihak; pengaruh Kekaisaran memperparahnya.
+- Raja Bron tahu para bangsawan disuap, tetapi tidak menghukum mereka karena kurang bukti, dan tuduhan frontal bisa membuat Castellan makin terpecah. Karena itu mereka tetap ada sampai Neoth tiba.
 - Di rapat, keempat jenderal memandangi Raja seolah berharap salah dengar, lalu berdebat sengit. Raja: "Kita bukan bangsawan! Aku hanya ingin rakyatku hidup, aku tidak peduli dengan kehormatan! Aku mohon." Ia menunduk sampai dahinya menyentuh meja.
 - Empat tahun kemudian rakyat tidak bersorak, tidak untung atau rugi. Mereka hidup.
 - Yang rewel adalah veteran yang menyesal karena tidak pernah diterjunkan.
@@ -111,14 +116,14 @@ Neoth dipanggil dari dunia modern ke dunia sihir berpenghuni banyak ras oleh ker
 
 ## Luna Wolves
 
-- **Peran**: pada dasarnya unit intelijen, sabotase, dan infiltrasi, merangkap pasukan pendobrak (shock troops). Raja tahu, tetapi hanya menerima ringkasan soal ancaman militer.
+- **Peran**: pada dasarnya unit intelijen, sabotase, dan infiltrasi, merangkap pasukan pendobrak (shock troops). Raja tahu, tetapi hanya menerima ringkasan soal ancaman militer. Menurut standar Kekaisaran, unit intelijen tidak dihitung sebagai unit aktif.
 - **Asal**: ada sejak puluhan tahun setelah perang antar ras dimulai, direkrut dari pencuri yang terbiasa bekerja senyap. Diturunkan dari mulut ke telinga, sehingga tidak bisa disita Kekaisaran.
 - **Mentor dan murid**: berkembang otonom, anggota bisa mengambil murid sehingga sulit didata. Perekrut tidak sembarangan; rekrutan kebanyakan orang wilayah operasi luar yang sudah tidak punya apa-apa, dari berbagai ras.
 - **Doktrin (masih dipertimbangkan)**: kebanyakan murid direkrut sejak kecil saat rumahnya hangus karena perang. Mentor menawarkan rumah, yaitu Castellan, dan Luna Wolves adalah keluarga.
-- **Jumlah**: 1000 yang paling dikenal, sebenarnya bisa lebih. Operasi biasa tidak lebih dari 10 orang.
+- **Jumlah**: 1000 yang paling dikenal, sebenarnya bisa lebih. Operasi biasa tidak lebih dari 10 orang. Tidak semua orang Kekaisaran percaya kisah 1000 Luna Wolves; sebagian menganggapnya mitos.
 - **Penempatan**: dua pertiga di barak, sepertiga menyamar di dalam dan luar negeri (penjual sayur, pengurus kandang, tukang roti), kebanyakan sebagai pekerja kasar. Anggota wanita bertugas di luar negeri.
 - **Kelelawar dan burung hantu**: dua tradisi tidak resmi, bukan divisi. Burung hantu senyap dan bersih; kelelawar haus darah, yang penting misi selesai. Yang fisiknya kuat sering jadi kelelawar walau pribadinya lembut. Bisa bentrok dalam misi, tetapi tetap minum di bar yang sama. Di barak kebanyakan kelelawar, di luar kebanyakan burung hantu. Corswain di antara keduanya: "Secara fisik, seharusnya dia burung hantu. Tapi apa salahnya burung hantu yang bisa mencabik?"
-- **Kastil Bulan**: 1000 orang pimpinan Tyberos dikirim untuk mengobrak-abrik; lewat penyusupan dan gerilya Bile menyerah dalam 5 jam, padahal Tyberos ingin lebih lama untuk menghabisi tiap prajurit. Corswain menyamar sebagai pelayan dapur.
+- **Kastil Bulan**: Bile (sudah raja) membentuk koalisi kerajaan kecil, mencaplok pesisir Castellan, dan mengumpulkan koalisinya di Kastil Bulan sebagai basis menyerang sekaligus bertahan. Setelah rencana mengalahnya selesai, Bron mengizinkan 1000 orang pimpinan Tyberos mengobrak-abriknya. Lewat penyusupan dan gerilya Bile menyerah dalam 5 jam, padahal Tyberos ingin lebih lama untuk menghabisi tiap prajurit. Corswain menyamar sebagai pelayan dapur. Castellan terpaksa menerima kembali kastil itu; Bron tidak mau karena letaknya menjorok ke barat.
 - **Nama**: dulu tanpa nama resmi. "Luna Wolves" dari surat menyerah Kastil Bulan, dipakai agar administrasi mudah. "Night Lords" sebutan musuh untuk kelelawar, tidak lagi ditulis, hanya disebut musuh saat ketakutan. Burung hantu hampir tidak diketahui siapa pun.
 
 ## Ras dan bangsa
@@ -153,6 +158,7 @@ Neoth dipanggil dari dunia modern ke dunia sihir berpenghuni banyak ras oleh ker
 ## Front perang
 
 - **Sebelum kekalahan**: tiga front (Kekaisaran dan koalisinya di barat, elf di timur, lizard yang akhirnya hanya fokus ke Castellan). Perbatasan Castellan tidak bergeser sejengkal pun.
+- **Benteng bekas Castellan**: Castellan tidak lagi berbatasan dengan elf dan lizard, tetapi benteng dan kastilnya masih berdiri di perbatasan dan dipakai Kekaisaran. Balista dan trebuchetnya sudah dilucuti oleh Kekaisaran sendiri, karena ego dan karena mereka tidak punya akses ke batu sihir.
 - **Sekarang**: front timur dipimpin Kekaisaran dan macet karena Kekaisaran, elf, dan lizard sama-sama lemah, bukan karena lomba teknologi. Kekaisaran menyebutnya kemenangan.
 
 ## Latar keluarga Corswain
@@ -160,7 +166,7 @@ Neoth dipanggil dari dunia modern ke dunia sihir berpenghuni banyak ras oleh ker
 Konsep yang belum diungkap di bab.
 
 - Ayahnya salah satu perajin dwarf terbaik yang diminta Castellan. Keluarganya tinggal di wilayah terluar.
-- Waktu kejadian: sekitar 8 tahun lalu atau lebih awal, agar cocok dengan umur Corswain (10 tahun saat itu, 14 tahun saat pengepungan Kastil Bulan sekitar 4 tahun lalu).
+- Garis waktu: saat perang sekitar 9 tahun lalu Corswain berumur sekitar 9-10 tahun; ayahnya ditangkap ketika Kekaisaran menyerang dari belakang. Ibunya meninggal dua tahun kemudian. Tyberos bertemu Corswain sekitar setahun sebelum Kastil Bulan (umur 13), saat mengejar mata-mata yang membawa sesuatu yang berharga, di masa Kekaisaran mulai bermain suap. Di Kastil Bulan umurnya 14 tahun.
 - Ayahnya ditangkap, diadili, dan dihukum mati di alun-alun Kekaisaran.
 - Corswain, umur 10, mengejar sampai ke Kekaisaran dan hanya pulang membawa surat kabar berisi daftar nama dwarf yang tertangkap beserta apa yang mereka alami.
 - Yang keras menolak pernikahan orang tuanya adalah dwarf tua dan beberapa dwarf pekerja. Penerimaan hanya ada di Castellan yang pragmatis.
@@ -227,6 +233,7 @@ Kejadiannya ada di "Ringkasan per bab"; di sini hanya keadaan hubungannya.
 
 ## Disimpan untuk nanti
 
+- Ide lore: menyelipkan nama-nama jenderal atau individu legendaris dari berbagai masa, yang ditakuti lawannya. Tidak hanya Castellan; Kekaisaran dan ras lain yang berperang di timur juga punya nama legendarisnya masing-masing. Kerajaan manusia di barat tidak termasuk.
 - Halberd dan hal baru lain diselipkan sebelum bab aneksasi Valerian dan pelabuhan pertama.
 - Adegan lukisan: Neoth melihat lukisan bertulisan "infanteri Castellan", mengenali mata tombaknya (senjata jenderal berkuda merah dari dunia lamanya), lalu Raja menjelaskan senjata dan cara membuatnya disita Kekaisaran.
 - Neoth menemukan zirah lama bongkar pasang dan bingung dengan mekanismenya.
