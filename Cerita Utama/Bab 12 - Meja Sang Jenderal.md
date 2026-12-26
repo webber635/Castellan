@@ -316,7 +316,7 @@ Neoth menatap gelas bir di meja, lalu bangku yang ia duduki, lalu teringat bahwa
 
 "Tentang kelakuan para bangsawan sebelumnya?"
 
-"Tidak kuceritakan. Beliau juga tampak tidak ingin mendengarnya."
+"Dia sudah tahu." Tyberos memutar gelasnya. "Yang tidak dia punya itu bukti."
 
 Neoth tidak melanjutkan. Ia memungut gulungan yang tadi jatuh, membukanya, lalu membuka satu lagi. Jembatan yang runtuh di sebuah jalur gerobak. Bea masuk yang diturunkan diam-diam untuk pedagang tertentu. Seorang kepala pasar yang bisa dibeli, dan harganya. Setiap lembar menjawab satu pertanyaan yang pagi tadi dibiarkan menggeletak di atas peta, lalu melahirkan tiga pertanyaan baru yang jauh lebih bagus.
 
