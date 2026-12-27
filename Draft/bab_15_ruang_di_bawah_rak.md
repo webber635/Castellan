@@ -70,33 +70,61 @@ Neoth terdiam sesaat, lalu mengembuskan napas pelan. _Seharusnya aku ingat,_ pik
 
 ## Rak yang Sunyi
 
-Perpustakaan istana Castellan selalu berbau kertas tua, debu kering, dan sedikit aroma kayu cedar. Pada jam-jam seperti ini, ruangan itu biasanya hanya diisi oleh Corswain yang duduk di dekat jendela dengan sebatang anak panah yang sudah diraut atau sebuah buku tebal di pangkuannya.
+Perpustakaan istana selalu memiliki bau yang sama: debu kering, lem kulit tua, dan tinta yang sudah mengendap puluhan tahun. Menjelang sore, cahaya matahari masuk miring dari jendela tinggi, membelah ruangan menjadi garis-garis terang dan bayangan panjang.
 
-Namun siang itu, kursi favorit Corswain kosong. Yang menyambut Neoth dan Pim hanyalah deretan rak kayu tinggi yang membentang hingga ke sudut timur ruangan—bagian arsip militer.
+Neoth sudah berdiri di depan deretan rak paling belakang sejak setengah jam lalu. Jemarinya menelusuri punggung-punggung buku tebal yang dilapisi kain cokelat kusam dan kulit kambing yang mulai mengelupas. Ia menarik satu jilid bertulisan _Arsip Pengepungan Selatan_, membukanya, lalu mengembuskan napas panjang.
 
-Neoth melangkah masuk dengan langkah cepat, lalu seketika berhenti.
+Kosong. Bukan halaman putih—melainkan halaman yang disayat rapi tepat di dekat jahitan jilidnya, meninggalkan sisa kertas tipis yang tajam.
 
-"Tuan..." bisik Pim di belakangnya.
+Ia mengembalikan buku itu dan menarik jilid berikutnya. Kali ini isinya masih ada, tetapi seluruh paragraf mengenai struktur menara, sudut tembak, dan jumlah pasokan dicoret tebal dengan tinta hitam yang menembus sampai ke halaman belakang. Buku ketiga hanya menyisakan sampul depan dan belakang.
 
-Rak-rak kayu di sudut timur itu memang masih berdiri utuh, tetapi hampir seluruh isinya sudah tidak layak disebut buku. Banyak punggung kulit yang kosong. Sebagian besar jilid tebal yang tersisa tampak seperti habis dirobek dengan paksa, halaman-halamannya terpotong kasar atau hangus terbakar di bagian tepi lalu dibiarkan berjajar kembali seolah-olah hanya untuk mengisi ruang.
+Di dekat jendela, tidak jauh darinya, Corswain duduk tenang di kursi kayu favoritnya dengan satu kaki terlipat. Rambut hitamnya dikuncir rapi. Sebuah buku sejarah peradaban utara terbuka di pangkuannya, tetapi ia tidak benar-benar sedang mencari sesuatu.
 
-Neoth menarik satu jilid bersampul hitam tebal dengan tulisan pudar di punggungnya: _Tata Letak Benteng dan Pertahanan Perbatasan Selatan_.
+"Tidak ada," gumam Neoth sambil menutup buku kelima yang juga sudah terpotong di bagian tengah. Ia melirik ke arah pemanah itu. "Seharusnya ada catatan tentang Avignon di sini. Atau setidaknya cetak biru dinding lamanya."
 
-Ketika ia membukanya, setengah dari isi buku itu sudah lenyap. Yang tersisa hanyalah lembaran-lembaran kosong, beberapa baris indeks, dan bekas sobekan pisau yang rapi di sepanjang jahitan punggung buku.
+Corswain membalik satu halaman bukunya tanpa mengangkat wajah. "Memang tidak ada."
 
-"Ini bukan karena rayap atau air hujan," gumam Neoth pelan. Ia menelusuri rak berikutnya—catatan logistik, formasi pengepungan, buku teknik pembuatan pelat zirah, hingga peta kontur wilayah. Semuanya mengalami nasib yang sama. Di bagian paling bawah, bahkan masih tercium bau jelaga samar dari kertas yang pernah dibakar.
+"Kau sudah mencarinya juga?"
 
-"Siapa yang melakukan ini, Tuan?" tanya Pim cemas.
+"Dua tahun lalu," jawab Corswain datar. "Waktu pertama kali aku punya waktu luang di ruangan ini. Semua rak yang berhubungan dengan perang, pengepungan, atau senjata sudah kosong."
 
-Neoth menutup buku bersampul hitam itu perlahan, lalu mengembalikannya ke tempat semula.
+Neoth terdiam, lalu menoleh sepenuhnya. "Semuanya?"
 
-"Bukan siapa," jawabnya dingin. "Kekaisaran."
+"Yang tersisa hanya daftar panen, silsilah bangsawan, dan resep anggur." Corswain menutup bukunya sebentar, menandai halaman dengan sepotong pita kain. "Buku-buku militer itu masih ada sampulnya supaya raknya tidak terlihat bolong. Tapi isinya sudah tidak ada gunanya."
 
-Ia seharusnya sudah menduga hal ini. Sekitar empat tahun lalu, setelah Castellan kalah dan dipaksa menandatangani perjanjian damai, Kekaisaran tidak hanya membatasi jumlah prajurit dan menyita senjata-senjata aneh milik kerajaan kecil ini. Mereka juga ingin memastikan bahwa generasi berikutnya tidak akan pernah lagi tahu cara membangun benteng yang tidak bisa ditembus, atau cara bertempur seperti leluhur mereka.
+_Kerja yang sangat rapi,_ pikir Neoth, merasakan dingin merambat pelan di tengkuknya. _Orang yang merusak ini tidak sedang terburu-buru._
 
-Pedang bisa disita dan ditempa ulang. Prajurit bisa dibatasi jumlahnya. Namun, ingatan di atas kertas adalah hal yang paling ditakuti oleh para pemenang.
+Pintu kayu perpustakaan berderit pelan. Suara langkah kaki yang tenang tetapi berat terdengar melintasi lantai batu. Neoth segera berbalik dan merapikan posisinya, sementara Corswain ikut bangkit berdiri dengan punggung tegak—tanda hormat tanpa kata yang hanya ia berikan kepada sedikit orang.
 
-"Kita kembali, Pim," ucap Neoth akhirnya. "Tidak ada yang bisa kita baca di sini."
+Raja Castellan Bron melangkah masuk sendirian, tanpa pengawal, tanpa jubah kebesaran. Hanya kemeja kerja berwarna abu-abu gelap dan bahu yang sedikit lebih tegak dibanding tadi pagi.
+
+"Kau masih mencari di sini, Neoth?" tanya sang raja pelan.
+
+"Benar, Yang Mulia. Saya ingin memeriksa ulang catatan struktur dan pertahanan kota Avignon sebelum menghitung biayanya. Tapi seluruh rak ini..." Neoth menunjuk jilid yang masih berada di tangannya.
+
+Raja Bron mendekat, menatap buku bersampul cokelat yang terbuka itu tanpa terkejut. Tatapannya bahkan tidak berubah sedikit pun, seperti orang yang sudah terlalu sering melihat bekas luka yang sama.
+
+"Yang paling bersih itu," ucapnya sambil menunjuk baris paling atas, "adalah laporan taktik dan formasi perang. Disita utuh oleh utusan Kekaisaran sekitar empat tahun lalu, bahkan sebelum tinta perjanjian damai kita benar-benar kering."
+
+Ia bergeser setengah langkah, menyentuh punggung buku lain yang halaman tengahnya terpotong rapi.
+
+"Yang ini catatan perajin dan cetak biru dinding benteng. Mereka tidak membawanya—mereka merobeknya di depan mataku sendiri, halaman demi halaman, supaya kami tidak bisa mengira-ngira apa yang masih tersisa."
+
+Jari Raja Bron berhenti pada satu jilid tebal yang penuh coretan tinta hitam.
+
+"Dan yang dicoret seperti itu adalah buku hitungan logistik perang. Mereka membiarkannya tetap di rak hanya untuk memastikan siapa pun yang membukanya tahu bahwa tidak ada lagi yang boleh dihitung di luar batas upeti."
+
+Keheningan menggantung di antara rak-rak tinggi itu. Corswain tidak berkomentar sepatah kata pun, hanya berdiri diam di samping jendela dengan tangan bertumpu ringan di pinggangnya.
+
+"Yang Mulia," ucap Neoth hati-hati, "kalau seluruh catatan itu sudah dihancurkan, bagaimana kita bisa yakin hitungan tentang Avignon tadi bukan sekadar ingatan lama?"
+
+Raja Bron memandangnya beberapa detik. Lalu sudut mulutnya terangkat tipis—bukan senyum, melainkan semacam kelelahan yang sudah berdamai dengan dirinya sendiri.
+
+"Kekaisaran pandai menyita kertas yang bisa mereka lihat, Neoth," katanya pelan. "Mereka tidak pernah repot-repot memeriksa apa yang berada di bawahnya."
+
+Sang raja menoleh ke arah Corswain sejenak. "Swain, tolong jaga pintunya."
+
+Corswain mengangguk singkat tanpa bertanya, melangkah ringan tanpa suara ke dekat pintu masuk perpustakaan, lalu bersandar tenang menghadap lorong luar.
 
 ## Di Balik Rak Timur
 
