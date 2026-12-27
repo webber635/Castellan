@@ -8,9 +8,33 @@ Keheningan yang menyusul pertanyaan Tyberos berlangsung cukup lama sampai Neoth 
 
 "Kau tidak berniat mempertahankannya?" tanya Selwyn, alisnya terangkat tipis.
 
-"Mempertahankannya dengan apa?" balas Tyberos. "Jumlah kita terbatas. Jika kita memaksa menahan mereka di sana dalam pengepungan panjang, mereka tinggal memotong jalur pasokan dan menunggu kita kelaparan."
+Hadrik yang menjawab lebih dulu, suaranya berat dan pelan. "Mempertahankannya dengan apa?" Jari telunjuknya yang bengkok mengetuk pelan permukaan peta. "Jumlah kita terbatas. Jika kita memaksa menahan mereka di sana dalam pengepungan panjang, mereka tinggal memotong jalur pasokan dan menunggu kita kelaparan."
 
-Hadrik mengangguk lambat, jari telunjuknya yang bengkok berhenti mengetuk meja. "Jadi kau ingin mengosongkannya."
+"Kita masih punya cadangan gandum yang cukup di lumbung timur," sanggah Selwyn cepat, kali ini tanpa sedikit pun nada santai. "Dan tembok Avignon bukan tembok tanah liat yang bisa dirobohkan dalam dua hari. Selama gerbangnya tertutup, satu prajurit kita di atas menara cukup untuk menahan lima orang di bawah."
+
+"Lima orang bisa kita tahan di hari pertama," balas Hadrik tenang, tetapi rahangnya mengeras. "Bagaimana di bulan ketiga? Ketika panah mulai habis, kuda-kuda kurus, dan Bile tetap duduk nyaman di belakang tendanya sambil menunggu kita keluar menyerah? Pasukan kita tidak bisa ditambah. Setiap satu orang yang tumbang di atas tembok itu tidak punya pengganti."
+
+"Kalau begitu kita keluar dan hantam garis belakang mereka sebelum bulan ketiga," kata Selwyn. "Kau sendiri tahu pasukan berkuda kita jauh lebih cepat daripada infanteri barat."
+
+"Dan meninggalkan tembok dengan jumlah penjaga yang makin tipis?" Hadrik mendengus pendek. "Itu bukan strategi, Selwyn. Itu namanya judi."
+
+Keduanya saling pandang dengan tajam di seberang meja. Perdebatan itu mulai memanas sampai Tyberos mengetukkan buku jarinya yang besar ke permukaan kayu—dua kali, pelan, namun cukup keras untuk membungkam seluruh ruangan.
+
+"Cukup," ujar Tyberos datar. "Kalian berdua benar, dan kalian berdua juga melewatkan intinya."
+
+Selwyn dan Hadrik menoleh ke arah panglima tertinggi itu.
+
+"Castellan tidak punya masalah jika memang terjadi pengepungan di Avignon," lanjut Tyberos, matanya berpindah dari Hadrik ke Selwyn. "Kalau hanya soal memutus jalur pasokan Valerian, Luna Wolves sudah lebih dari cukup untuk mengurusnya. Terutama _Night Lords_. Mereka bisa masuk ke perkemahan musuh malam ini juga, membakar gerobak gandum, meracuni sumur, dan membuat pasukan Bile tidak bisa tidur sampai musim semi."
+
+Suasana ruangan seketika meredup. Di sudut belakang, Pim menelan ludahnya dengan susah payah saat mendengar sebutan yang jarang sekali diucapkan di dalam balairung itu.
+
+"Tapi," sambung Tyberos lebih pelan, "menyabotase logistik itu memakan waktu yang lama. Dan memutus jalur pasokan hanya akan membuat mereka kelaparan lalu mundur kembali ke selatan."
+
+Ia menatap lurus ke arah peta, tepat di atas titik kecil bertuliskan _Avignon_.
+
+"Mengusir mereka pulang tidak akan menyelesaikan apa pun. Dua tahun lagi, ketika Bile selesai mengumpulkan uang dan keberaniannya yang menyedihkan itu, dia akan datang lagi. Aku tidak mau hanya mengusir mereka," katanya dingin. "Aku mau ancaman itu benar-benar hilang."
+
+"Jadi kau ingin mengosongkannya," gumam Hadrik, kali ini tidak lagi membantah.
 
 "Bukan sekadar mengosongkannya," kata Tyberos. "Kita pindahkan seluruh warga Avignon ke dalam, kita biarkan Bile masuk dengan penuh rasa kemenangan, lalu kita kunci dan kita bakar semuanya dari dalam."
 
@@ -18,7 +42,7 @@ Pim, yang sejak tadi menulis dengan patuh di sudut ruangan, menghentikan pena bu
 
 Neoth sendiri terdiam sejenak sebelum insting menteri keuangannya langsung mengambil alih. "Jika kota itu dibakar habis, kerugian kita bukan hanya bangunan dan tembok. Biaya memindahkan seluruh penduduk, menampung mereka selama musim dingin, kehilangan pajak tahunan dari kota itu, ditambah biaya membangun ulang... itu jumlah yang tidak kecil."
 
-"Lebih murah daripada kalah perang dan kehilangan ibu kota," potong Tyberos tanpa ragu.
+"Lebih murah daripada kalah perang, atau harus membiayai perang yang sama dua kali," potong Tyberos tanpa ragu.
 
 "Aku setuju soal risiko kekalahan," ujar Neoth tenang. "Tapi jika kita memakai strategi itu, kita tidak boleh melakukannya hanya berdasarkan tebakan. Berapa lama waktu yang dibutuhkan untuk memindahkan warga? Bagaimana struktur gerbang dan lorong bawah tanah Avignon? Dan yang paling penting, bagaimana cara memastikan pasukan Valerian benar-benar mau masuk ke perangkap itu?"
 
@@ -48,7 +72,7 @@ Neoth melangkah masuk dengan langkah cepat, lalu seketika berhenti.
 
 Rak-rak kayu di sudut timur itu memang masih berdiri utuh, tetapi hampir seluruh isinya sudah tidak layak disebut buku. Banyak punggung kulit yang kosong. Sebagian besar jilid tebal yang tersisa tampak seperti habis dirobek dengan paksa, halaman-halamannya terpotong kasar atau hangus terbakar di bagian tepi lalu dibiarkan berjajar kembali seolah-olah hanya untuk mengisi ruang.
 
-Neoth menarik satu jilid bersampul hitam tebal dengan tulisan pudar di punggungnya: *Tata Letak Benteng dan Pertahanan Perbatasan Selatan*.
+Neoth menarik satu jilid bersampul hitam tebal dengan tulisan pudar di punggungnya: _Tata Letak Benteng dan Pertahanan Perbatasan Selatan_.
 
 Ketika ia membukanya, setengah dari isi buku itu sudah lenyap. Yang tersisa hanyalah lembaran-lembaran kosong, beberapa baris indeks, dan bekas sobekan pisau yang rapi di sepanjang jahitan punggung buku.
 
@@ -82,7 +106,7 @@ Tyberos mendengus kasar dari belakang, tetapi tidak menyela.
 
 Raja Bron meletakkan lentera di lantai, lalu berjongkok dan menekan dua buah papan kayu di bagian paling bawah rak paling ujung—tepat di belakang barisan buku-buku logistik yang sudah tinggal sampulnya.
 
-*Klik.*
+_Klik._
 
 Bunyi mekanisme besi tua bergema pelan dari balik dinding batu. Rak kayu besar itu tidak berayun ke samping, melainkan bergeser sedikit ke dalam, lalu menyingkap sebuah celah sempit yang mengarah ke tangga batu menurun.
 
@@ -108,11 +132,11 @@ Tulisannya rapi, dingin, dan tidak mengenal bahasa berbunga-bunga. Itu adalah ba
 
 Semakin dalam ia membaca, semakin pelan napasnya.
 
-Di bab-bab awal, ia tidak menemukan catatan tentang pasukan tombak atau kavaleri biasa seperti yang lazim di kerajaan manusia barat. Yang tertulis justru laporan pengamatan mengenai *wyvern*—monster bersayap dari wilayah elf yang mampu menukik menembus awan, menjatuhkan batu-batu berat dari langit, dan menyemburkan api yang sanggup melelehkan papan kayu dalam hitungan detik.
+Di bab-bab awal, ia tidak menemukan catatan tentang pasukan tombak atau kavaleri biasa seperti yang lazim di kerajaan manusia barat. Yang tertulis justru laporan pengamatan mengenai _wyvern_—monster bersayap dari wilayah elf yang mampu menukik menembus awan, menjatuhkan batu-batu berat dari langit, dan menyemburkan api yang sanggup melelehkan papan kayu dalam hitungan detik.
 
-*Elf tidak bertempur dengan rasa takut,* bunyi salah satu catatan pinggir yang ditulis dengan tinta pudar. *Mereka menganggap dirinya penguasa benua, dan satu kota timur hangus dalam semalam saat mereka pertama kali turun. Yang menyelamatkan Castellan bukanlah sihir, melainkan kesabaran dan jarak.*
+_Elf tidak bertempur dengan rasa takut,_ bunyi salah satu catatan pinggir yang ditulis dengan tinta pudar. _Mereka menganggap dirinya penguasa benua, dan satu kota timur hangus dalam semalam saat mereka pertama kali turun. Yang menyelamatkan Castellan bukanlah sihir, melainkan kesabaran dan jarak._
 
-Neoth membalik halaman berikutnya. Di sana tergambar sketsa kasar ratusan alat besar yang dipasang berjajar di atas tembok benteng: balista raksasa dengan katrol pengokang dan *loader* mekanis agar bisa diisi ulang dengan cepat oleh sedikit prajurit, serta trebuchet yang ditenagai oleh pecahan batu sihir. Awalnya, jangkauan balista itu hanya puluhan meter—prajurit Castellan harus menunggu wyvern menukik cukup rendah sebelum melepaskan tembakan. Namun di halaman-halaman berikutnya, rancangan itu terus berevolusi, bertambah rumit, hingga akhirnya muncul sketsa panah ledakan dua tahap yang mampu menembus awan tinggi.
+Neoth membalik halaman berikutnya. Di sana tergambar sketsa kasar ratusan alat besar yang dipasang berjajar di atas tembok benteng: balista raksasa dengan katrol pengokang dan _loader_ mekanis agar bisa diisi ulang dengan cepat oleh sedikit prajurit, serta trebuchet yang ditenagai oleh pecahan batu sihir. Awalnya, jangkauan balista itu hanya puluhan meter—prajurit Castellan harus menunggu wyvern menukik cukup rendah sebelum melepaskan tembakan. Namun di halaman-halaman berikutnya, rancangan itu terus berevolusi, bertambah rumit, hingga akhirnya muncul sketsa panah ledakan dua tahap yang mampu menembus awan tinggi.
 
 "Batu sihir," gumam Neoth pelan. "Kalian benar-benar menjinakkannya menjadi senjata."
 
@@ -120,21 +144,21 @@ Neoth membalik halaman berikutnya. Di sana tergambar sketsa kasar ratusan alat b
 
 Neoth melanjutkan ke tumpukan gulungan lain di sebelah kiri meja. Di sana tersimpan arsip yang lebih tua—peta-peta lautan yang luas dengan gambar kapal-kapal perang raksasa yang belum pernah ia bayangkan ada di dunia ini.
 
-*Grand Fleet Hydra.*
+_Grand Fleet Hydra._
 
-Neoth membaca daftar kelas kapal itu satu per satu dengan kening berkerut takjub: *Carcarodont*, kapal kecil ramping pengangkut infanteri yang dirancang untuk menabrak lambung musuh. *Kraken*, kapal perusak sedang yang membawa trebuchet mini batu sihir. *Behemoth*, kapal lapis baja berat yang penuh dengan balista antiudara. Dan yang paling baru di bagian paling akhir: *Leviathan*, sebuah kapal induk raksasa.
+Neoth membaca daftar kelas kapal itu satu per satu dengan kening berkerut takjub: _Carcarodont_, kapal kecil ramping pengangkut infanteri yang dirancang untuk menabrak lambung musuh. _Kraken_, kapal perusak sedang yang membawa trebuchet mini batu sihir. _Behemoth_, kapal lapis baja berat yang penuh dengan balista antiudara. Dan yang paling baru di bagian paling akhir: _Leviathan_, sebuah kapal induk raksasa.
 
 Di pinggir salah satu peta laut, ada sebuah catatan singkat yang tampak seperti ditulis terburu-buru:
 
-*Penunggang wyvern elf menerobos saat angin tenang dan membakar satu Leviathan sampai tenggelam setengah. Keesokan paginya, kapal itu sudah diperbaiki seadanya dan berlabuh kembali bersama dua saudaranya.*
+_Penunggang wyvern elf menerobos saat angin tenang dan membakar satu Leviathan sampai tenggelam setengah. Keesokan paginya, kapal itu sudah diperbaiki seadanya dan berlabuh kembali bersama dua saudaranya._
 
 Neoth menatap halaman itu lama sekali. Ia mencoba membayangkan skala pertempuran seperti itu, lalu membandingkannya dengan Kerajaan Castellan yang ia kenal sekarang—sebuah kerajaan kecil yang terkurung di daratan tanpa satu jengkal pun garis pantai, yang harus repot-repot memperbaiki lubang jalan ke gudang sepatu bot.
 
 "Kami dulu punya laut," ujar Tyberos pelan, suaranya sedikit berbeda dari biasanya—bukan kasar atau mengejek, melainkan ada sesuatu yang jauh di balik nada beratnya. "Sekarang bahkan sungai kecil di kota ini tidak ada."
 
-Neoth menoleh ke halaman terakhir di meja, sebuah lembaran tipis bersegel kuno milik Kekaisaran. Di dalamnya tertulis catatan mengenai *Griffin Guard*—pasukan penunggang griffin elit milik Kekaisaran yang diwariskan keluarga Constantine. Penunggangnya berasal dari pegunungan tinggi dan terbiasa dengan udara tipis, sehingga griffin mereka hanya bisa terbang rendah dan melambat bila membawa batu sihir di kaki.
+Neoth menoleh ke halaman terakhir di meja, sebuah lembaran tipis bersegel kuno milik Kekaisaran. Di dalamnya tertulis catatan mengenai _Griffin Guard_—pasukan penunggang griffin elit milik Kekaisaran yang diwariskan keluarga Constantine. Penunggangnya berasal dari pegunungan tinggi dan terbiasa dengan udara tipis, sehingga griffin mereka hanya bisa terbang rendah dan melambat bila membawa batu sihir di kaki.
 
-Dibandingkan wyvern elf yang sanggup menyemburkan api dan membawa beban jauh lebih berat, catatan itu menyimpulkan satu kalimat pendek yang dingin: *Griffin bukan tandingan wyvern di langit terbuka.*
+Dibandingkan wyvern elf yang sanggup menyemburkan api dan membawa beban jauh lebih berat, catatan itu menyimpulkan satu kalimat pendek yang dingin: _Griffin bukan tandingan wyvern di langit terbuka._
 
 Neoth menutup buku kulit tebal itu perlahan. Ujung jarinya terasa sedikit berdebu, tetapi pikirannya justru terasa lebih jernih dari sebelumnya.
 
