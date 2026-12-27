@@ -1,0 +1,167 @@
+## Harga Sebuah Kota
+
+Keheningan yang menyusul pertanyaan Tyberos berlangsung cukup lama sampai Neoth bisa mendengar bunyi sumbu lilin yang berdesis pelan di dinding balairung.
+
+"Kota benteng?" ulang Neoth, kali ini lebih pelan. Ia melirik Raja Bron, berharap sang raja akan menganggap celetukan itu sebagai humor kering sang jenderal. Namun, Raja Bron tidak tersenyum. Matanya tetap menatap lurus ke arah peta di meja.
+
+"Avignon," sahut Tyberos datar. Ia mencondongkan tubuhnya ke depan, membuat kursi kayu di bawahnya kembali mengeluarkan erangan panjang yang mencemaskan. "Kota benteng tua di selatan. Dinding batunya masih utuh, jalannya sempit, dan gudang-gudangnya besar. Kalau Valerian memang bergerak dari pesisir, mereka pasti harus melewati atau merebut tempat itu lebih dulu sebelum bisa mendekati ibu kota."
+
+"Kau tidak berniat mempertahankannya?" tanya Selwyn, alisnya terangkat tipis.
+
+"Mempertahankannya dengan apa?" balas Tyberos. "Jumlah kita terbatas. Jika kita memaksa menahan mereka di sana dalam pengepungan panjang, mereka tinggal memotong jalur pasokan dan menunggu kita kelaparan."
+
+Hadrik mengangguk lambat, jari telunjuknya yang bengkok berhenti mengetuk meja. "Jadi kau ingin mengosongkannya."
+
+"Bukan sekadar mengosongkannya," kata Tyberos. "Kita pindahkan seluruh warga Avignon ke dalam, kita biarkan Bile masuk dengan penuh rasa kemenangan, lalu kita kunci dan kita bakar semuanya dari dalam."
+
+Pim, yang sejak tadi menulis dengan patuh di sudut ruangan, menghentikan pena bulunya begitu saja. Mulutnya sedikit terbuka.
+
+Neoth sendiri terdiam sejenak sebelum insting menteri keuangannya langsung mengambil alih. "Jika kota itu dibakar habis, kerugian kita bukan hanya bangunan dan tembok. Biaya memindahkan seluruh penduduk, menampung mereka selama musim dingin, kehilangan pajak tahunan dari kota itu, ditambah biaya membangun ulang... itu jumlah yang tidak kecil."
+
+"Lebih murah daripada kalah perang dan kehilangan ibu kota," potong Tyberos tanpa ragu.
+
+"Aku setuju soal risiko kekalahan," ujar Neoth tenang. "Tapi jika kita memakai strategi itu, kita tidak boleh melakukannya hanya berdasarkan tebakan. Berapa lama waktu yang dibutuhkan untuk memindahkan warga? Bagaimana struktur gerbang dan lorong bawah tanah Avignon? Dan yang paling penting, bagaimana cara memastikan pasukan Valerian benar-benar mau masuk ke perangkap itu?"
+
+Ysolde, yang sejak awal rapat berdiri diam di dekat pilar, akhirnya bersuara. "Umpan," katanya pendek. "Bile paranoid. Dia tidak akan masuk jika tidak yakin kita sedang lemah."
+
+"Itu bagian yang akan kita urus bersama Luna Wolves," sahut Tyberos. "Tapi sebelum kita menyentuh satu pun rencana di atas kertas, aku mau tahu dulu apakah dinding dan menara Avignon masih punya celah lama yang bisa dipakai."
+
+Raja Bron mengembuskan napas panjang, lalu menatap Neoth. "Catatan struktur benteng Avignon seharusnya ada di perpustakaan istana, di bagian timur rak militer."
+
+"Kalau begitu, saya akan segera memeriksanya sekarang, Yang Mulia."
+
+"Pergilah bersama Pim," ujar Raja Bron. Suaranya terdengar sedikit ragu, seperti orang yang sedang menahan sesuatu di ujung lidahnya. "Dan Neoth..."
+
+"Ya, Yang Mulia?"
+
+"Jika kau tidak menemukan apa yang kau cari di sana, kembali temui aku malam ini. Jangan bertanya kepada para juru tulis perpustakaan."
+
+## Rak yang Sunyi
+
+Perpustakaan istana Castellan selalu berbau kertas tua, debu kering, dan sedikit aroma kayu cedar. Pada jam-jam seperti ini, ruangan itu biasanya hanya diisi oleh Corswain yang duduk di dekat jendela dengan sebatang anak panah yang sudah diraut atau sebuah buku tebal di pangkuannya.
+
+Namun siang itu, kursi favorit Corswain kosong. Yang menyambut Neoth dan Pim hanyalah deretan rak kayu tinggi yang membentang hingga ke sudut timur ruangan—bagian arsip militer.
+
+Neoth melangkah masuk dengan langkah cepat, lalu seketika berhenti.
+
+"Tuan..." bisik Pim di belakangnya.
+
+Rak-rak kayu di sudut timur itu memang masih berdiri utuh, tetapi hampir seluruh isinya sudah tidak layak disebut buku. Banyak punggung kulit yang kosong. Sebagian besar jilid tebal yang tersisa tampak seperti habis dirobek dengan paksa, halaman-halamannya terpotong kasar atau hangus terbakar di bagian tepi lalu dibiarkan berjajar kembali seolah-olah hanya untuk mengisi ruang.
+
+Neoth menarik satu jilid bersampul hitam tebal dengan tulisan pudar di punggungnya: *Tata Letak Benteng dan Pertahanan Perbatasan Selatan*.
+
+Ketika ia membukanya, setengah dari isi buku itu sudah lenyap. Yang tersisa hanyalah lembaran-lembaran kosong, beberapa baris indeks, dan bekas sobekan pisau yang rapi di sepanjang jahitan punggung buku.
+
+"Ini bukan karena rayap atau air hujan," gumam Neoth pelan. Ia menelusuri rak berikutnya—catatan logistik, formasi pengepungan, buku teknik pembuatan pelat zirah, hingga peta kontur wilayah. Semuanya mengalami nasib yang sama. Di bagian paling bawah, bahkan masih tercium bau jelaga samar dari kertas yang pernah dibakar.
+
+"Siapa yang melakukan ini, Tuan?" tanya Pim cemas.
+
+Neoth menutup buku bersampul hitam itu perlahan, lalu mengembalikannya ke tempat semula.
+
+"Bukan siapa," jawabnya dingin. "Kekaisaran."
+
+Ia seharusnya sudah menduga hal ini. Sekitar empat tahun lalu, setelah Castellan kalah dan dipaksa menandatangani perjanjian damai, Kekaisaran tidak hanya membatasi jumlah prajurit dan menyita senjata-senjata aneh milik kerajaan kecil ini. Mereka juga ingin memastikan bahwa generasi berikutnya tidak akan pernah lagi tahu cara membangun benteng yang tidak bisa ditembus, atau cara bertempur seperti leluhur mereka.
+
+Pedang bisa disita dan ditempa ulang. Prajurit bisa dibatasi jumlahnya. Namun, ingatan di atas kertas adalah hal yang paling ditakuti oleh para pemenang.
+
+"Kita kembali, Pim," ucap Neoth akhirnya. "Tidak ada yang bisa kita baca di sini."
+
+## Di Balik Rak Timur
+
+Malam harinya, ketika lorong-lorong istana sudah sunyi dan sebagian besar lilin di koridor padam, Neoth kembali ke perpustakaan bersama Jenderal Tyberos.
+
+Raja Castellan Bron sudah menunggu mereka di sudut timur, tepat di depan rak arsip militer yang rusak. Sang raja tidak mengenakan mahkota maupun jubah upacara yang berat, hanya mantel wol gelap yang sederhana. Di tangannya tergantung sebuah lentera minyak kecil.
+
+"Kau sudah melihatnya," kata Raja Bron pelan tanpa menoleh.
+
+"Sudah, Yang Mulia," jawab Neoth. "Hampir seluruh catatan militer dirusak dan dirobek."
+
+"Mereka datang bersama utusan perjanjian sekitar empat tahun lalu," ujar Raja Bron. Nada suaranya datar, namun rahangnya mengeras tipis di bawah cahaya lentera. "Selama tiga hari penuh, para juru tulis Kekaisaran masuk ke ruangan ini. Aku hanya bisa berdiri di luar pintu dan mendengar bunyi halaman yang disobek."
+
+Tyberos mendengus kasar dari belakang, tetapi tidak menyela.
+
+Raja Bron meletakkan lentera di lantai, lalu berjongkok dan menekan dua buah papan kayu di bagian paling bawah rak paling ujung—tepat di belakang barisan buku-buku logistik yang sudah tinggal sampulnya.
+
+*Klik.*
+
+Bunyi mekanisme besi tua bergema pelan dari balik dinding batu. Rak kayu besar itu tidak berayun ke samping, melainkan bergeser sedikit ke dalam, lalu menyingkap sebuah celah sempit yang mengarah ke tangga batu menurun.
+
+Udara dingin yang berbau batu kapur dan lilin leleh langsung menyeruak keluar.
+
+"Mereka boleh mengambil kertas-kertas yang dipajang," kata Raja Bron sambil mengambil kembali lenteranya. "Mereka tidak pernah berpikir untuk memeriksa apa yang disembunyikan di bawah tanah."
+
+Neoth mengikuti langkah sang raja dan Tyberos menuruni anak tangga batu yang curam dan sempit. Setelah belasan langkah, ruangan itu melebar menjadi sebuah ruang arsip bawah tanah yang kering dan tertata rapi. Tidak ada rak mewah di sini, hanya meja-meja kayu kokoh dan deretan peti besi bersegel lilin tua yang disimpan di atas penyangga agar tidak terkena lembap lantai.
+
+"Di sinilah tempat seluruh arsip asli Castellan disimpan?" tanya Neoth, matanya memindai tumpukan gulungan dan buku-buku tebal yang tidak tersentuh sedikit pun.
+
+"Sebagian," jawab Raja Bron. "Lebih tepatnya, ini bukan sekadar catatan tentang kita. Ini catatan tentang musuh-musuh kita."
+
+Ia meletakkan lentera di tengah meja kayu terbesar dan menarik sebuah buku kulit tebal berikat tali rami.
+
+"Jika kau ingin mengerti mengapa Valerian tidak pernah benar-benar membuat kami takut," ujar Tyberos sambil bersandar di salah satu peti besi, "bacalah apa yang dulu kami hadapi di timur."
+
+## Bayangan dari Timur
+
+Neoth duduk di bangku kayu di depan meja, membuka tali rami itu, dan mulai membaca halaman demi halaman.
+
+Tulisannya rapi, dingin, dan tidak mengenal bahasa berbunga-bunga. Itu adalah bahasa para insinyur, pengintai, dan panglima perang yang terbiasa menghitung nyawa dengan angka.
+
+Semakin dalam ia membaca, semakin pelan napasnya.
+
+Di bab-bab awal, ia tidak menemukan catatan tentang pasukan tombak atau kavaleri biasa seperti yang lazim di kerajaan manusia barat. Yang tertulis justru laporan pengamatan mengenai *wyvern*—monster bersayap dari wilayah elf yang mampu menukik menembus awan, menjatuhkan batu-batu berat dari langit, dan menyemburkan api yang sanggup melelehkan papan kayu dalam hitungan detik.
+
+*Elf tidak bertempur dengan rasa takut,* bunyi salah satu catatan pinggir yang ditulis dengan tinta pudar. *Mereka menganggap dirinya penguasa benua, dan satu kota timur hangus dalam semalam saat mereka pertama kali turun. Yang menyelamatkan Castellan bukanlah sihir, melainkan kesabaran dan jarak.*
+
+Neoth membalik halaman berikutnya. Di sana tergambar sketsa kasar ratusan alat besar yang dipasang berjajar di atas tembok benteng: balista raksasa dengan katrol pengokang dan *loader* mekanis agar bisa diisi ulang dengan cepat oleh sedikit prajurit, serta trebuchet yang ditenagai oleh pecahan batu sihir. Awalnya, jangkauan balista itu hanya puluhan meter—prajurit Castellan harus menunggu wyvern menukik cukup rendah sebelum melepaskan tembakan. Namun di halaman-halaman berikutnya, rancangan itu terus berevolusi, bertambah rumit, hingga akhirnya muncul sketsa panah ledakan dua tahap yang mampu menembus awan tinggi.
+
+"Batu sihir," gumam Neoth pelan. "Kalian benar-benar menjinakkannya menjadi senjata."
+
+"Bukan gagasan kami sendiri di awalnya," sahut Raja Bron yang berdiri di seberang meja. "Dulu kami bekerja sama dengan para dwarf. Tapi mereka mundur di tahap awal karena menganggapnya terlalu mahal dan terlalu berisiko. Para insinyur Castellan yang meneruskannya sendiri."
+
+Neoth melanjutkan ke tumpukan gulungan lain di sebelah kiri meja. Di sana tersimpan arsip yang lebih tua—peta-peta lautan yang luas dengan gambar kapal-kapal perang raksasa yang belum pernah ia bayangkan ada di dunia ini.
+
+*Grand Fleet Hydra.*
+
+Neoth membaca daftar kelas kapal itu satu per satu dengan kening berkerut takjub: *Carcarodont*, kapal kecil ramping pengangkut infanteri yang dirancang untuk menabrak lambung musuh. *Kraken*, kapal perusak sedang yang membawa trebuchet mini batu sihir. *Behemoth*, kapal lapis baja berat yang penuh dengan balista antiudara. Dan yang paling baru di bagian paling akhir: *Leviathan*, sebuah kapal induk raksasa.
+
+Di pinggir salah satu peta laut, ada sebuah catatan singkat yang tampak seperti ditulis terburu-buru:
+
+*Penunggang wyvern elf menerobos saat angin tenang dan membakar satu Leviathan sampai tenggelam setengah. Keesokan paginya, kapal itu sudah diperbaiki seadanya dan berlabuh kembali bersama dua saudaranya.*
+
+Neoth menatap halaman itu lama sekali. Ia mencoba membayangkan skala pertempuran seperti itu, lalu membandingkannya dengan Kerajaan Castellan yang ia kenal sekarang—sebuah kerajaan kecil yang terkurung di daratan tanpa satu jengkal pun garis pantai, yang harus repot-repot memperbaiki lubang jalan ke gudang sepatu bot.
+
+"Kami dulu punya laut," ujar Tyberos pelan, suaranya sedikit berbeda dari biasanya—bukan kasar atau mengejek, melainkan ada sesuatu yang jauh di balik nada beratnya. "Sekarang bahkan sungai kecil di kota ini tidak ada."
+
+Neoth menoleh ke halaman terakhir di meja, sebuah lembaran tipis bersegel kuno milik Kekaisaran. Di dalamnya tertulis catatan mengenai *Griffin Guard*—pasukan penunggang griffin elit milik Kekaisaran yang diwariskan keluarga Constantine. Penunggangnya berasal dari pegunungan tinggi dan terbiasa dengan udara tipis, sehingga griffin mereka hanya bisa terbang rendah dan melambat bila membawa batu sihir di kaki.
+
+Dibandingkan wyvern elf yang sanggup menyemburkan api dan membawa beban jauh lebih berat, catatan itu menyimpulkan satu kalimat pendek yang dingin: *Griffin bukan tandingan wyvern di langit terbuka.*
+
+Neoth menutup buku kulit tebal itu perlahan. Ujung jarinya terasa sedikit berdebu, tetapi pikirannya justru terasa lebih jernih dari sebelumnya.
+
+Ia akhirnya mengerti.
+
+Kekaisaran tidak menghancurkan buku-buku di atas rak karena Castellan berbahaya sebagai kerajaan kecil. Mereka menghancurkannya karena takut Castellan mengingat kembali siapa mereka sebenarnya—sebuah bangsa petani, penempa, dan nelayan yang tidak punya kehormatan ksatria, tidak pernah unggul jumlah, tetapi pernah menahan naga udara, membangun armada raksasa, dan membuat semua ras di benua ini enggan maju satu langkah pun.
+
+## Menuju Avignon
+
+"Jadi, Yang Mulia," ucap Neoth pelan, memecah kesunyian di ruang bawah tanah itu. "Catatan tentang Avignon ada di sini juga?"
+
+Raja Bron mengangguk, lalu mengambil satu gulungan tipis dari peti besi di sudut meja dan menyerahkannya kepada Neoth. "Peta struktur kota benteng Avignon yang asli. Lengkap dengan saluran air lama dan jalur keluar bawah tanah di bawah gudang utara."
+
+Neoth menerimanya dengan kedua tangan, lalu melirik ke arah Tyberos.
+
+"Jika kita memang akan memancing Bile ke sana," kata Neoth, kali ini menggunakan nada santai yang akrab karena hanya ada mereka bertiga di ruangan itu, "dia tidak akan mau masuk kalau hanya melihat tembok kosong. Dia pasti curiga."
+
+"Benar," sahut Tyberos. "Karena itu kita tidak akan memberinya tembok kosong. Kita akan memberinya alasan yang terlalu bagus untuk ditolak."
+
+"Seperti apa?"
+
+Sudut mulut sang jenderal naik sedikit, membentuk seringai kering yang sama seperti di balairung tadi siang.
+
+"Kabar baik yang 'tidak sengaja' dicuri," katanya datar. "Tentang perpecahan di dalam Castellan sendiri."
+
+Neoth terdiam sejenak, menimbang-nimbang risiko dan biayanya di dalam kepala, lalu akhirnya mengangguk pelan.
+
+"Baiklah," gumamnya. "Mulai besok, aku akan mulai menghitung berapa harga sebuah kota benteng—dan siapa saja yang perlu kita panggil pulang dari masa pensiun mereka."
+
+Di atas kepala mereka, perpustakaan istana yang dirusak Kekaisaran tetap sunyi dan gelap. Namun jauh di bawah rak-rak kosong itu, lentera minyak kecil terus menyala terang di atas peta tua Avignon.
