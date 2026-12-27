@@ -24,19 +24,19 @@ Keduanya saling pandang dengan tajam di seberang meja. Perdebatan itu mulai mema
 
 Selwyn dan Hadrik menoleh ke arah panglima tertinggi itu.
 
-"Castellan tidak punya masalah jika memang terjadi pengepungan di Avignon," lanjut Tyberos, matanya berpindah dari Hadrik ke Selwyn. "Kalau hanya soal memutus jalur pasokan Valerian, Luna Wolves sudah lebih dari cukup untuk mengurusnya. Terutama _Night Lords_. Mereka bisa masuk ke perkemahan musuh malam ini juga, membakar gerobak gandum, meracuni sumur, dan membuat pasukan Bile tidak bisa tidur sampai musim semi."
+"Castellan tidak punya masalah jika memang terjadi pengepungan di Avignon," lanjut Tyberos, matanya berpindah dari Hadrik ke Selwyn. "Kalau hanya soal memutus jalur pasokan Valerian, Luna Wolves sudah lebih dari cukup untuk mengurusnya. Terutama *Night Lords*. Mereka bisa masuk ke perkemahan musuh malam ini juga, membakar gerobak gandum, meracuni sumur, dan membuat pasukan Bile tidak bisa tidur sampai musim semi."
 
 Suasana ruangan seketika meredup. Di sudut belakang, Pim menelan ludahnya dengan susah payah saat mendengar sebutan yang jarang sekali diucapkan di dalam balairung itu.
 
 "Tapi," sambung Tyberos lebih pelan, "menyabotase logistik itu memakan waktu yang lama. Dan memutus jalur pasokan hanya akan membuat mereka kelaparan lalu mundur kembali ke selatan."
 
-Ia menatap lurus ke arah peta, tepat di atas titik kecil bertuliskan _Avignon_.
+Ia menatap lurus ke arah peta, tepat di atas titik kecil bertuliskan *Avignon*.
 
 "Mengusir mereka pulang tidak akan menyelesaikan apa pun. Dua tahun lagi, ketika Bile selesai mengumpulkan uang dan keberaniannya yang menyedihkan itu, dia akan datang lagi. Aku tidak mau hanya mengusir mereka," katanya dingin. "Aku mau ancaman itu benar-benar hilang."
 
 "Jadi kau ingin mengosongkannya," gumam Hadrik, kali ini tidak lagi membantah.
 
-"Bukan sekadar mengosongkannya," kata Tyberos. "Kita evakuasi seluruh warga Avignon, kita biarkan Bile masuk dengan penuh rasa kemenangan, lalu kita kunci dan kita bakar semuanya dari dalam."
+"Bukan sekadar mengosongkannya," kata Tyberos. "Kita pindahkan seluruh warga Avignon ke dalam, kita biarkan Bile masuk dengan penuh rasa kemenangan, lalu kita kunci dan kita bakar semuanya dari dalam."
 
 Pim, yang sejak tadi menulis dengan patuh di sudut ruangan, menghentikan pena bulunya begitu saja. Mulutnya sedikit terbuka.
 
@@ -64,15 +64,25 @@ Hadrik mengangguk lambat, telunjuknya yang bengkok mengetuk garis batas kota Avi
 
 "Kami mungkin kalah jumlah," tambah Tyberos sambil melirik Neoth lurus-lurus, "tapi kami bukan amatir dalam urusan membunuh orang yang datang mengetuk pintu."
 
-Neoth terdiam sesaat, lalu mengembuskan napas pelan. _Seharusnya aku ingat,_ pikirnya. _Di kota ini, aku satu-satunya orang yang tidak dibesarkan di atas medan perang._
+Neoth terdiam sesaat, lalu mengembuskan napas pelan. *Seharusnya aku ingat,* pikirnya. *Di kota ini, aku satu-satunya orang yang tidak dibesarkan di atas medan perang.*
 
 "Baiklah," katanya pelan. "Kalau begitu, biarkan aku melihat catatan struktur dan pertahanan kota itu. Setidaknya aku harus tahu berapa harga yang harus kubayar—dan apa yang tersisa di buku kas nanti."
+
+Raja Bron mengembuskan napas panjang, lalu menatap Neoth. "Catatan struktur benteng Avignon seharusnya ada di perpustakaan istana, di bagian paling belakang rak militer."
+
+"Kalau begitu, saya akan segera memeriksanya, Yang Mulia."
+
+"Pergilah," ujar Raja Bron. "Jika kau tidak menemukan apa yang kau cari di sana, tunggu saja. Aku akan menyusulmu sore ini."
 
 ## Rak yang Sunyi
 
 Perpustakaan istana selalu memiliki bau yang sama: debu kering, lem kulit tua, dan tinta yang sudah mengendap puluhan tahun. Menjelang sore, cahaya matahari masuk miring dari jendela tinggi, membelah ruangan menjadi garis-garis terang dan bayangan panjang.
 
-Neoth sudah berdiri di depan deretan rak paling belakang sejak setengah jam lalu. Jemarinya menelusuri punggung-punggung buku tebal yang dilapisi kain cokelat kusam dan kulit kambing yang mulai mengelupas. Ia menarik satu jilid bertulisan _Arsip Pengepungan Selatan_, membukanya, lalu mengembuskan napas panjang.
+Neoth sudah berdiri di depan deretan rak paling belakang sejak setengah jam lalu. Sebenarnya ia sudah tahu apa yang kemungkinan besar akan ditemukannya. Beberapa waktu lalu, sepulang dari Tundreos, ia pernah datang ke ruangan yang sama dan melihat sendiri bagaimana buku-buku sejarah perang di sini bolong di sana-sini—satu jilid bahkan melompat begitu saja dari bab *Pasukan Musuh Berkumpul* langsung ke bab *Perayaan Kemenangan*.
+
+Namun kali ini ia tidak mencari kisah kemenangan lama. Ia mencari cetak biru, hitungan dinding, dan catatan teknis kota Avignon.
+
+Jemarinya menelusuri punggung-punggung buku tebal yang dilapisi kain cokelat kusam dan kulit kambing yang mulai mengelupas. Ia menarik satu jilid bertulisan *Arsip Pengepungan Selatan*, membukanya, lalu mengembuskan napas panjang.
 
 Kosong. Bukan halaman putih—melainkan halaman yang disayat rapi tepat di dekat jahitan jilidnya, meninggalkan sisa kertas tipis yang tajam.
 
@@ -80,7 +90,7 @@ Ia mengembalikan buku itu dan menarik jilid berikutnya. Kali ini isinya masih ad
 
 Di dekat jendela, tidak jauh darinya, Corswain duduk tenang di kursi kayu favoritnya dengan satu kaki terlipat. Rambut hitamnya dikuncir rapi. Sebuah buku sejarah peradaban utara terbuka di pangkuannya, tetapi ia tidak benar-benar sedang mencari sesuatu.
 
-"Tidak ada," gumam Neoth sambil menutup buku kelima yang juga sudah terpotong di bagian tengah. Ia melirik ke arah pemanah itu. "Seharusnya ada catatan tentang Avignon di sini. Atau setidaknya cetak biru dinding lamanya."
+"Tidak ada," gumam Neoth sambil menutup buku kelima yang juga sudah terpotong di bagian tengah. Ia melirik ke arah pemanah itu. "Dulu kukira yang hilang hanya bagian sejarah perang besarnya saja. Ternyata catatan teknis tentang Avignon dan cetak biru dinding lamanya juga habis."
 
 Corswain membalik satu halaman bukunya tanpa mengangkat wajah. "Memang tidak ada."
 
@@ -92,7 +102,7 @@ Neoth terdiam, lalu menoleh sepenuhnya. "Semuanya?"
 
 "Yang tersisa hanya daftar panen, silsilah bangsawan, dan resep anggur." Corswain menutup bukunya sebentar, menandai halaman dengan sepotong pita kain. "Buku-buku militer itu masih ada sampulnya supaya raknya tidak terlihat bolong. Tapi isinya sudah tidak ada gunanya."
 
-_Kerja yang sangat rapi,_ pikir Neoth, merasakan dingin merambat pelan di tengkuknya. _Orang yang merusak ini tidak sedang terburu-buru._
+*Kerja yang sangat rapi,* pikir Neoth, merasakan dingin merambat pelan di tengkuknya. *Orang yang merusak ini tidak sedang terburu-buru.*
 
 Pintu kayu perpustakaan berderit pelan. Suara langkah kaki yang tenang tetapi berat terdengar melintasi lantai batu. Neoth segera berbalik dan merapikan posisinya, sementara Corswain ikut bangkit berdiri dengan punggung tegak—tanda hormat tanpa kata yang hanya ia berikan kepada sedikit orang.
 
@@ -160,7 +170,7 @@ Raja Bron menarik keluar satu gulungan yang cukup tebal, lalu meletakkannya tepa
 
 Neoth mendekat dan membaca label kecil yang diikat di bagian luarnya. Satu kata tertulis rapi dengan tinta hitam yang sudah agak kecokelatan.
 
-_Avignon._
+*Avignon.*
 
 "Buka," kata Bron singkat.
 
@@ -180,7 +190,7 @@ Gudang gandum di dekat alun-alun. Barisan ruko kayu di sisi timur. Loteng-loteng
 
 Neoth melirik kembali ke dalam peti kayu yang masih terbuka di belakang sang raja.
 
-Di sana, berjajar rapi di samping bekas tempat gulungan _Avignon_, ada puluhan gulungan serupa dengan label-label nama lain yang ia kenali dari peta besar Castellan. Sebagian kota perbatasan, sebagian titik penyeberangan sungai, sebagian lagi benteng-benteng tua yang bahkan sudah tidak lagi memiliki banyak penduduk.
+Di sana, berjajar rapi di samping bekas tempat gulungan *Avignon*, ada puluhan gulungan serupa dengan label-label nama lain yang ia kenali dari peta besar Castellan. Sebagian kota perbatasan, sebagian titik penyeberangan sungai, sebagian lagi benteng-benteng tua yang bahkan sudah tidak lagi memiliki banyak penduduk.
 
 Tidak hanya Avignon.
 
@@ -196,5 +206,28 @@ Neoth terdiam.
 
 "Batu bisa dibangun ulang. Kayu bisa ditebang lagi di musim berikutnya," lanjut sang raja sambil mengangkat lentera minyaknya. "Selama orang-orang kami keluar lebih dulu, sebuah kota hanyalah tumpukan dinding. Tapi kalau musuh masuk ke dalamnya dan kehilangan segalanya dalam satu malam—pasukan, logistik, keberanian—mereka tidak akan punya alasan lagi untuk kembali."
 
-_Orang-orang ini,_ pikir Neoth pelan, merasakan sesuatu yang dingin sekaligus menakutkan mengendap di dadanya, _sejak awal memang tidak pernah berniat membiarkan tanah mereka direbut dalam keadaan utuh._
+*Orang-orang ini,* pikir Neoth pelan, merasakan sesuatu yang dingin sekaligus menakutkan mengendap di dadanya, *sejak awal memang tidak pernah berniat membiarkan tanah mereka direbut dalam keadaan utuh.*
 
+## Pintu yang Kembali Tertutup
+
+Neoth menggulung kembali peta *Avignon* dengan sangat hati-hati, mengikat tali raminya tepat seperti semula, lalu meletakkannya di bawah lengannya. Sebelum berbalik mengikuti sang raja menuju tangga batu, matanya sempat melirik sekali lagi ke arah rak sebelah kiri—tempat tumpukan surat dan jurnal musuh-musuh Castellan yang belum sempat ia sentuh.
+
+"Yang Mulia," tanyanya pelan, "apakah suatu hari nanti saya boleh membaca rak yang itu?"
+
+Raja Bron berhenti di anak tangga pertama, menoleh sedikit ke arah Neoth dengan cahaya lentera menyinari separuh wajahnya yang lelah.
+
+"Setelah urusan di selatan selesai," jawab sang raja. "Kalau kita masih punya waktu untuk membaca sejarah, berarti rencana kita berhasil."
+
+Mereka naik kembali ke permukaan. Bunyi batu yang bergeser menutup celah di bawah rak timur terdengar tuntas, mengembalikan perpustakaan itu ke keheningannya yang semula—rak-rak berdebu yang tampak kosong dan tidak berbahaya di mata siapa pun yang kebetulan melintas.
+
+Di dekat pintu masuk, Corswain langsung mendorong dirinya lepas dari dinding begitu melihat keduanya muncul.
+
+"Ada orang?" tanya Raja Bron pendek.
+
+"Hanya dua pelayan pembawa kayu bakar di ujung lorong," jawab Corswain datar. "Sudah lewat."
+
+"Bagus. Terima kasih, Swain." Sang raja melangkah keluar lebih dulu menuju ruang kerjanya, meninggalkan Neoth dan Corswain sebentar di ambang perpustakaan.
+
+Neoth menatap gulungan tebal bertuliskan *Avignon* di bawah lengannya. Malam sudah turun sepenuhnya di luar jendela tinggi, dan angin selatan terasa sedikit lebih dingin daripada kemarin.
+
+"Besok," gumam Neoth pelan, lebih kepada dirinya sendiri daripada kepada Corswain, "kita mulai menyiapkan umpannya."
