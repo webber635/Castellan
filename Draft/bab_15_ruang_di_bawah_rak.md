@@ -36,7 +36,7 @@ Ia menatap lurus ke arah peta, tepat di atas titik kecil bertuliskan _Avignon_.
 
 "Jadi kau ingin mengosongkannya," gumam Hadrik, kali ini tidak lagi membantah.
 
-"Bukan sekadar mengosongkannya," kata Tyberos. "Kita pindahkan seluruh warga Avignon ke dalam, kita biarkan Bile masuk dengan penuh rasa kemenangan, lalu kita kunci dan kita bakar semuanya dari dalam."
+"Bukan sekadar mengosongkannya," kata Tyberos. "Kita evakuasi seluruh warga Avignon, kita biarkan Bile masuk dengan penuh rasa kemenangan, lalu kita kunci dan kita bakar semuanya dari dalam."
 
 Pim, yang sejak tadi menulis dengan patuh di sudut ruangan, menghentikan pena bulunya begitu saja. Mulutnya sedikit terbuka.
 
