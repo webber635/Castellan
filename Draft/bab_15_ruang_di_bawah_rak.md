@@ -1,3 +1,4 @@
+
 ## Harga Sebuah Kota
 
 Keheningan yang menyusul pertanyaan Tyberos berlangsung cukup lama sampai Neoth bisa mendengar bunyi sumbu lilin yang berdesis pelan di dinding balairung.
