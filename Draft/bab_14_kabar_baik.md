@@ -42,7 +42,7 @@ Menteri Lumbung, yang usianya sedikit lebih tua dari rekannya, meremas ujung len
 
 "Kalian berdua tidak perlu berdiri seperti menunggu hukuman mati," ujar Raja Bron datar, meski ada sedikit kelelahan yang melunak di sudut matanya. "Kalian bekerja dengan baik. Tetap jaga catatan kalian sebersih ini."
 
-Kedua menteri itu tampak nyaris meneteskan air mata karena lega. Neoth sendiri harus menahan senyum kecilnya. Di balik semua ancaman mata-mata Kekaisaran dan ingatan kelam dari ruang bawah tanah semalam, pagi ini terasa seperti sebuah tarikan napas yang panjang dan bersih. Untuk pertama kalinya sejak ia terlempar ke dunia ini, Castellan benar-benar terdengar seperti sebuah negeri yang sedang pulih.
+Kedua menteri itu tampak nyaris meneteskan air mata karena lega. Neoth sendiri harus menahan senyum kecilnya. Di balik semua ancaman mata-mata Kekaisaran dan segala kesulitan yang sebelumnya mereka alami, pagi ini terasa seperti sebuah tarikan napas yang panjang dan bersih. Untuk pertama kalinya sejak ia terlempar ke dunia ini, Castellan benar-benar terdengar seperti sebuah negeri yang sedang pulih.
 
 "Satu hal lagi, Yang Mulia," tambah Neoth setelah kedua menteri baru itu kembali ke tempatnya. "Mengenai sisa gulungan laporan dari luar negeri. Saya dan Jenderal Tyberos belum selesai memilah tumpukan sebelah kanan di barak. Kami akan menyelesaikannya sebelum siang."
 
