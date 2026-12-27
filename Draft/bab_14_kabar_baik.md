@@ -50,7 +50,7 @@ Tyberos mendengus pelan. "Kalau ada yang bau bawang, kau saja yang buka."
 
 "Anda sendiri yang bilang tidak perlu ditanyakan," balas Neoth sopan, sengaja menjaga nada resminya di dalam balairung.
 
-Raja Bron memandang keduanya bergantian. "Selesaikan saja. Jika tidak ada yang mendesak, sore ini kita bisa mulai menyusun draf surat dagang untuk kota pasar timur."
+Raja Bron memandang keduanya bergantian. "Selesaikan saja. Jika tidak ada yang mendesak, sore ini kita bisa mulai menyusun draf surat dagang untuk kota pasar barat."
 
 ## Balairung di Selatan
 
