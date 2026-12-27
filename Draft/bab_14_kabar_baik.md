@@ -72,7 +72,7 @@ Bile menyandarkan punggungnya ke sandaran takhta, tetapi genggaman tangannya di 
 
 "Castellan ya," gumamnya pelan, matanya menyipit menatap celah jendela tinggi. "Aku masih tidak bisa melupakan apa yang mereka lakukan di Kastil Bulan."
 
-Senyum Varric sedikit menipis, tetapi ia cepat menutupinya dengan anggukan penuh simpati. "Sebuah luka yang tidak seharusnya dilupakan, Yang Mulia. Dan justru karena itulah waktu ini sangat tepat. Kali ini mereka tidak lagi punya halberd, tidak punya senjata aneh, dan tidak berani melanggar batas pasukan dari Kekaisaran. Begitu pasukan Yang Mulia bergerak dari selatan, Castellan tidak akan sempat menutup gerbangnya."
+Senyum Varric sedikit menipis, tetapi ia cepat menutupinya dengan anggukan penuh simpati. "Sebuah luka yang tidak seharusnya dilupakan, Yang Mulia. Dan justru karena itulah waktu ini sangat tepat. Kali ini mereka tidak punya persiapan tempur, tidak punya uang dan tidak berani melanggar batas pasukan dari Kekaisaran. Begitu pasukan Yang Mulia bergerak dari selatan, Castellan tidak akan sempat menutup gerbangnya."
 
 Bile berdiri perlahan. Bayangannya jatuh panjang ke lantai batu.
 
