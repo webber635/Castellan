@@ -186,5 +186,15 @@ Tidak hanya Avignon.
 
 Setiap kota yang tersisa di peta kerajaan ini rupanya sudah memiliki versi "pembakarannya" sendiri—sudah diukur, sudah dihitung arah anginnya, sudah ditentukan siapa yang pergi lebih dulu dan bangunan mana yang akan dikorbankan untuk mengubur siapa pun yang datang menyerang.
 
+"Yang Mulia..." Neoth menelan ludah, matanya masih tertahan pada deretan label nama kota di dalam peti. "Kenapa sejauh ini?"
+
+Raja Bron menutup penutup peti kayu itu perlahan, membiarkan bunyi kayunya meredam keheningan ruangan. Ia tidak tampak bangga, tidak pula terlihat menyesal. Wajahnya hanya tenang dan datar, seperti seorang tukang yang sedang menjelaskan cara memakai alat kerjanya.
+
+"Karena kami tidak pernah punya kemewahan untuk menang dengan cara biasa," jawabnya pelan. "Itu adalah cara paling sederhana bagi kami untuk memenangkan perang secara total."
+
+Neoth terdiam.
+
+"Batu bisa dibangun ulang. Kayu bisa ditebang lagi di musim berikutnya," lanjut sang raja sambil mengangkat lentera minyaknya. "Selama orang-orang kami keluar lebih dulu, sebuah kota hanyalah tumpukan dinding. Tapi kalau musuh masuk ke dalamnya dan kehilangan segalanya dalam satu malam—pasukan, logistik, keberanian—mereka tidak akan punya alasan lagi untuk kembali."
+
 _Orang-orang ini,_ pikir Neoth pelan, merasakan sesuatu yang dingin sekaligus menakutkan mengendap di dadanya, _sejak awal memang tidak pernah berniat membiarkan tanah mereka direbut dalam keadaan utuh._
 
