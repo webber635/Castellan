@@ -108,7 +108,7 @@ Neoth berhenti di baris kelima. Napasnya terasa sedikit lebih berat dari biasany
 
 Hening seketika menyelimuti ruangan itu.
 
-Neoth meletakkan gulungan tersebut perlahan di atas meja kayu, tepat di sebelah ringkasan harga garam dan proyeksi dagang kota pasar timur yang tadi pagi baru saja membuatnya tersenyum.
+Neoth meletakkan gulungan tersebut perlahan di atas meja kayu, tepat di sebelah ringkasan harga garam dan proyeksi dagang kota pasar barat yang tadi pagi baru saja membuatnya tersenyum.
 
 "Tumpukan kiri dan kanan ternyata terhubung," gumamnya pelan.
 
