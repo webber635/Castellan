@@ -150,16 +150,24 @@ Neoth menatap lembaran catatan di tangannya. Angka-angka penjualan sepatu bot ke
 
 "Yang Mulia," ucap Neoth hati-hati, kembali menggunakan nada resminya. "Apakah kita memiliki catatan mengenai kekuatan pasukan Valerian atau taktik yang biasa mereka gunakan?"
 
-Seluruh kepala di ruangan itu menoleh sedikit ke arahnya.
+Tyberos yang mendengus lebih dulu, sebelum Raja Bron sempat membuka mulut. Suara beratnya menggema di ruang rapat yang muram itu.
 
-Raja Bron terdiam lama. Ia melipat gulungan bersegel hitam itu dengan sangat pelan, meletakkannya di sandaran takhta, lalu bangkit berdiri dengan tangan bertumpu pada kedua lengannya.
+"Catatan? Tidak perlu buang-buang kertas untuk mereka." Sang jenderal menyandarkan punggungnya ke kursi kayu yang belum juga diganti itu, lalu menyilangkan tangan di dada. "Orang-orang barat jarang merasakan perang yang benar-benar sengit. Taktik mereka biasa saja. Baris lurus, tombak ke depan, tunggu komandan teriak, lalu maju. Trik-trik mereka sudah usang sejak pertempuran ketiga di timur."
 
-"Kita punya beberapa catatan lama," kata sang raja akhirnya, suaranya rendah dan lelah. "Tapi sebagian besar buku militer kita sudah tidak utuh lagi."
+Ia berhenti sejenak, membiarkan ucapannya menggantung.
 
-"Tidak utuh?" tanya Neoth heran.
+"Yang jadi masalah," lanjut Tyberos lebih pelan, "bukan cara mereka bertempur. Tapi jumlah mereka."
 
-"Nanti malam temui aku di perpustakaan istana, Neoth," ujar Raja Bron datar, tidak menjawab pertanyaan itu di depan para jenderal. "Tyberos, kau ikut juga. Siapkan laporan kekuatan kita yang sebenarnya—bukan yang ditulis untuk Kekaisaran."
+Seluruh ruangan mendadak hening. Hadrik memandang peta di meja tanpa berkedip, jari telunjuknya yang bengkok mengetuk pelan permukaan kayu. Selwyn tidak lagi bersandar santai di kursinya, sementara Ysolde menatap lurus ke arah lilin yang tinggal separuh. Semua orang di ruangan itu tahu betul hitungan kasarnya: pasukan Castellan mungkin unggul dalam disiplin dan mutu, tetapi jumlah mereka sudah terikat perjanjian selama sekitar empat tahun terakhir. Melawan koalisi atau pasukan penuh Valerian di medan terbuka adalah urusan lain.
 
-Tyberos mengangguk pendek. "Baik, Yang Mulia."
+Raja Bron memejamkan mata sejenak, bahunya kembali turun. "Satu lawan tiga masih bisa kita tahan," gumamnya. "Tapi di luar tembok—"
 
-Di luar celah jendela balairung, awan tipis mulai bergerak menutupi matahari siang. Kabar baik yang tadi pagi baru saja menghangatkan meja kerja Neoth kini terasa seperti sesuatu yang berasal dari minggu lalu.
+"Hei, Menteri."
+
+Celetukan Tyberos memotong keheningan begitu saja, datar dan tanpa beban. Ia menoleh ke arah Neoth, seolah pertanyaan itu sama wajarnya dengan menanyakan harga garam di pasar.
+
+"Berapa harga sebuah kota benteng?"
+
+Neoth berkedip. Di sampingnya, Pim langsung berhenti menulis, ujung pena bulunya menggantung di atas buku catatan. "Kota... benteng?"
+
+"Iya. Dindingnya, menaranya, gudang-gudangnya, semuanya," kata Tyberos santai. Sudut mulutnya terangkat sedikit, membentuk seringai kering yang membuat bulu kuduk Neoth meremang.
