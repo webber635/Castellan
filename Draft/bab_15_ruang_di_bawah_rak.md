@@ -46,19 +46,27 @@ Neoth sendiri terdiam sejenak sebelum insting menteri keuangannya langsung menga
 
 "Aku setuju soal risiko kekalahan," ujar Neoth tenang. "Tapi jika kita memakai strategi itu, kita tidak boleh melakukannya hanya berdasarkan tebakan. Berapa lama waktu yang dibutuhkan untuk memindahkan warga? Bagaimana struktur gerbang dan lorong bawah tanah Avignon? Dan yang paling penting, bagaimana cara memastikan pasukan Valerian benar-benar mau masuk ke perangkap itu?"
 
-Ysolde, yang sejak awal rapat berdiri diam di dekat pilar, akhirnya bersuara. "Umpan," katanya pendek. "Bile paranoid. Dia tidak akan masuk jika tidak yakin kita sedang lemah."
+Keheningan sejenak turun di atas meja peta, bukan karena para jenderal terkejut, melainkan karena tiga pasang mata kini menatap Neoth dengan ekspresi yang hampir seragam.
 
-"Itu bagian yang akan kita urus bersama Luna Wolves," sahut Tyberos. "Tapi sebelum kita menyentuh satu pun rencana di atas kertas, aku mau tahu dulu apakah dinding dan menara Avignon masih punya celah lama yang bisa dipakai."
+Hadrik mendengus pelan. Selwyn menyeringai tipis, sementara Ysolde kembali menunduk untuk merapikan serutan kayu di dekat sikunya.
 
-Raja Bron mengembuskan napas panjang, lalu menatap Neoth. "Catatan struktur benteng Avignon seharusnya ada di perpustakaan istana, di bagian timur rak militer."
+"Menteri," kata Tyberos datar. Ia menyandarkan kedua lengannya ke tepi meja, membuat kayu tua itu berderit pelan. "Kau mengurus uang, jadi wajar kalau kau khawatir kami bekerja asal-asalan. Tapi jangan lupa dengan siapa kau duduk."
 
-"Kalau begitu, saya akan segera memeriksanya sekarang, Yang Mulia."
+Ia menunjuk peta wilayah selatan dengan dagu.
 
-"Pergilah bersama Pim," ujar Raja Bron. Suaranya terdengar sedikit ragu, seperti orang yang sedang menahan sesuatu di ujung lidahnya. "Dan Neoth..."
+"Avignon sudah dihitung sejak sebelum kau jatuh ke lantai ruang takhta. Jalur evakuasi warga lewat lembah barat sudah dipetakan tiga tahun lalu; tiga hari cukup untuk mengosongkan kota itu tanpa terlihat tergesa-gesa. Gerbang selatannya memang lebar untuk memancing pasukan berkuda masuk, tapi lorong bawah tanah di bawah alun-alun sudah dirancang untuk ditutup dengan satu balok pengunci dari luar."
 
-"Ya, Yang Mulia?"
+Tyberos berhenti sebentar, membiarkan ucapannya meresap.
 
-"Jika kau tidak menemukan apa yang kau cari di sana, kembali temui aku malam ini. Jangan bertanya kepada para juru tulis perpustakaan."
+"Dan soal memancing mereka?" Sudut mulut sang jenderal terangkat kering. "Biarkan saja mereka mengira kita sedang retak dari dalam. Orang seperti Bile selalu lebih cepat percaya pada kabar buruk tentang musuhnya daripada matanya sendiri. Apalagi kalau yang membawa kabar itu adalah surat yang 'tidak sengaja' dicuri dari kurir kita."
+
+Hadrik mengangguk lambat, telunjuknya yang bengkok mengetuk garis batas kota Avignon. "Yang tersisa hanya catatan lama soal daya tahan dinding dan cadangan minyak bakar di gudang kota. Selebihnya bukan tebakan, Menteri."
+
+"Kami mungkin kalah jumlah," tambah Tyberos sambil melirik Neoth lurus-lurus, "tapi kami bukan amatir dalam urusan membunuh orang yang datang mengetuk pintu."
+
+Neoth terdiam sesaat, lalu mengembuskan napas pelan. _Seharusnya aku ingat,_ pikirnya. _Di kota ini, aku satu-satunya orang yang tidak dibesarkan di atas medan perang._
+
+"Baiklah," katanya pelan. "Kalau begitu, biarkan aku melihat catatan struktur dan pertahanan kota itu. Setidaknya aku harus tahu berapa harga yang harus kubayar—dan apa yang tersisa di buku kas nanti."
 
 ## Rak yang Sunyi
 
