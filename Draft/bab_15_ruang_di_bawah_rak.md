@@ -126,7 +126,7 @@ Sang raja menoleh ke arah Corswain sejenak. "Swain, tolong jaga pintunya."
 
 Corswain mengangguk singkat tanpa bertanya, melangkah ringan tanpa suara ke dekat pintu masuk perpustakaan, lalu bersandar tenang menghadap lorong luar.
 
-## Apa Yang tersimpan Di
+## Apa yang Tersimpan di Bawah
 
 Bunyi batu yang bergeser terdengar berat dan tertahan, seolah-olah dinding perpustakaan sendiri enggan terbuka.
 
