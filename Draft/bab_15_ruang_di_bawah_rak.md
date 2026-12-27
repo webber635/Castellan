@@ -126,39 +126,67 @@ Sang raja menoleh ke arah Corswain sejenak. "Swain, tolong jaga pintunya."
 
 Corswain mengangguk singkat tanpa bertanya, melangkah ringan tanpa suara ke dekat pintu masuk perpustakaan, lalu bersandar tenang menghadap lorong luar.
 
-## Di Balik Rak Timur
+## Apa Yang tersimpan Di
 
-Malam harinya, ketika lorong-lorong istana sudah sunyi dan sebagian besar lilin di koridor padam, Neoth kembali ke perpustakaan bersama Jenderal Tyberos.
+Bunyi batu yang bergeser terdengar berat dan tertahan, seolah-olah dinding perpustakaan sendiri enggan terbuka.
 
-Raja Castellan Bron sudah menunggu mereka di sudut timur, tepat di depan rak arsip militer yang rusak. Sang raja tidak mengenakan mahkota maupun jubah upacara yang berat, hanya mantel wol gelap yang sederhana. Di tangannya tergantung sebuah lentera minyak kecil.
+Raja Bron menekan dua bilah kayu hiasan di sisi paling bawah rak kosong yang tadi disentuhnya, lalu menariknya pelan. Tidak ada mekanisme ajaib, tidak ada cahaya pucat seperti lingkaran pemanggil yang pernah membawa Neoth ke dunia ini. Hanya katrol besi yang dirawat dengan minyak agar tidak berkarat, dan sebuah tangga batu sempit yang menurun ke kegelapan yang berbau kapur kering.
 
-"Kau sudah melihatnya," kata Raja Bron pelan tanpa menoleh.
+Sang raja menyalakan sebatang lentera minyak kecil dari ceruk dinding, lalu menuruni anak tangga pertama. "Hati-hati pada anak tangga keempat," ucapnya tanpa menoleh. "Sudah agak aus."
 
-"Sudah, Yang Mulia," jawab Neoth. "Hampir seluruh catatan militer dirusak dan dirobek."
+Neoth mengikutinya dengan langkah pelan. Udara di bawah ternyata tidak pengap atau lembap seperti ruang bawah tanah istana pada umumnya. Ada lubang-lubang udara kecil tersembunyi di antara sambungan batu yang menjaga kelembapan tetap rendah, cukup kering untuk menyimpan perkamen selama puluhan tahun tanpa berjamur.
 
-"Mereka datang bersama utusan perjanjian sekitar empat tahun lalu," ujar Raja Bron. Nada suaranya datar, namun rahangnya mengeras tipis di bawah cahaya lentera. "Selama tiga hari penuh, para juru tulis Kekaisaran masuk ke ruangan ini. Aku hanya bisa berdiri di luar pintu dan mendengar bunyi halaman yang disobek."
+Begitu tiba di dasar tangga, Neoth berhenti sejenak dan memandangi sekelilingnya.
 
-Tyberos mendengus kasar dari belakang, tetapi tidak menyela.
+Ruangan itu tidak terlalu luas, mungkin seukuran ruang kerja Tyberos di barak, tetapi setiap jengkal dindingnya dipenuhi rak kayu ek dan peti-peti panjang yang berlabel rapi. Tidak ada tumpukan emas. Tidak ada zirah berkilauan. Hanya kertas, gulungan kulit, dan peta yang terikat tali rami.
 
-Raja Bron meletakkan lentera di lantai, lalu berjongkok dan menekan dua buah papan kayu di bagian paling bawah rak paling ujung—tepat di belakang barisan buku-buku logistik yang sudah tinggal sampulnya.
+"Yang Mulia," ucap Neoth pelan, matanya menyapu deretan rak di hadapannya. "Apa saja sebenarnya yang ada di sini?"
 
-_Klik._
+Raja Bron meletakkan lenteranya di atas meja kayu di tengah ruangan. Cahaya keemasan itu merambat pelan, memantul pada tinta pudar dan lilin-lilin segel yang sudah retak dimakan usia.
 
-Bunyi mekanisme besi tua bergema pelan dari balik dinding batu. Rak kayu besar itu tidak berayun ke samping, melainkan bergeser sedikit ke dalam, lalu menyingkap sebuah celah sempit yang mengarah ke tangga batu menurun.
+"Hinaan," jawab sang raja datar. "Pujian. Iri. Dan amarah."
 
-Udara dingin yang berbau batu kapur dan lilin leleh langsung menyeruak keluar.
+Neoth berkedip. "Maaf?"
 
-"Mereka boleh mengambil kertas-kertas yang dipajang," kata Raja Bron sambil mengambil kembali lenteranya. "Mereka tidak pernah berpikir untuk memeriksa apa yang disembunyikan di bawah tanah."
+"Dari lawan-lawan kami," lanjut Bron sambil melangkah mendekati salah satu rak di sisi kiri. Tangannya menyentuh tepi seikat dokumen tua yang kulit pengikatnya sudah menghitam. "Sebagian besar kertas di ruangan ini bukan tentang kami, Neoth. Ini adalah cara musuh-musuh kami memandang Castellan. Surat-surat yang dikirim para jenderal asing, catatan perang yang tertinggal, jurnal yang tidak pernah mereka kira akan sampai ke tangan kami."
 
-Neoth mengikuti langkah sang raja dan Tyberos menuruni anak tangga batu yang curam dan sempit. Setelah belasan langkah, ruangan itu melebar menjadi sebuah ruang arsip bawah tanah yang kering dan tertata rapi. Tidak ada rak mewah di sini, hanya meja-meja kayu kokoh dan deretan peti besi bersegel lilin tua yang disimpan di atas penyangga agar tidak terkena lembap lantai.
+Ia berhenti sebentar, memandang nyala lentera.
 
-"Di sinilah tempat seluruh arsip asli Castellan disimpan?" tanya Neoth, matanya memindai tumpukan gulungan dan buku-buku tebal yang tidak tersentuh sedikit pun.
+"Tapi yang paling penting," ucapnya lebih pelan, "semua hal yang diperlukan untuk mempertahankan Castellan tersimpan di sini."
 
-"Sebagian," jawab Raja Bron. "Lebih tepatnya, ini bukan sekadar catatan tentang kita. Ini catatan tentang musuh-musuh kita."
+Sang raja tidak langsung menuju rak dokumen asing itu. Ia berbalik ke sisi kanan ruangan, tempat belasan peti kayu panjang tersusun rapat dari lantai hingga hampir menyentuh langit-langit. Ia membuka penutup peti paling dekat, lalu merogoh di antara setumpuk gulungan perkamen yang diikat erat.
 
-Ia meletakkan lentera di tengah meja kayu terbesar dan menarik sebuah buku kulit tebal berikat tali rami.
+Raja Bron menarik keluar satu gulungan yang cukup tebal, lalu meletakkannya tepat di tengah meja kayu.
 
-"Jika kau ingin mengerti mengapa Valerian tidak pernah benar-benar membuat kami takut," ujar Tyberos sambil bersandar di salah satu peti besi, "bacalah apa yang dulu kami hadapi di timur."
+Neoth mendekat dan membaca label kecil yang diikat di bagian luarnya. Satu kata tertulis rapi dengan tinta hitam yang sudah agak kecokelatan.
+
+_Avignon._
+
+"Buka," kata Bron singkat.
+
+Neoth melepas ikatan raminya dan membentangkan gulungan itu perlahan, menahan ujung-ujungnya dengan pemberat batu agar tidak kembali menggulung.
+
+Itu bukan peta biasa.
+
+Garis-garis tipisnya digambar dengan ketelitian yang hampir menyakitkan. Setiap gang sempit, setiap sumur tua, setiap tembok pembatas pasar diberi nomor dan penanda kecil. Ada garis putus-putus berwarna biru pucat yang membelah kota dari gerbang utara hingga lembah barat—jalur evakuasi lengkap dengan titik kumpul dan perkiraan waktu tempuh untuk gerobak warga maupun pejalan kaki.
+
+Namun, yang membuat napas Neoth tertahan adalah tanda-tanda silang berwarna merah tua yang tersebar di berbagai sudut.
+
+Gudang gandum di dekat alun-alun. Barisan ruko kayu di sisi timur. Loteng-loteng menara jaga yang menghadap ke jalan utama. Di tepi peta, tertulis catatan ringkas mengenai arah angin di tiap musim, jarak lompatan api antar-atap, hingga berapa banyak minyak tanah atau kayu kering yang perlu disiapkan agar sebuah blok bangunan bisa runtuh menutup jalan keluar tanpa sempat dipadamkan.
+
+"Ini..." Neoth menatap peta itu, lalu mengangkat wajahnya menatap sang raja. "Bukan dibuat kemarin malam."
+
+"Tentu saja tidak," balas Bron tenang. "Jenderal Tyberos tidak berbohong di ruang rapat tadi. Kami tidak pernah merencanakan sesuatu di atas tebakan."
+
+Neoth melirik kembali ke dalam peti kayu yang masih terbuka di belakang sang raja.
+
+Di sana, berjajar rapi di samping bekas tempat gulungan _Avignon_, ada puluhan gulungan serupa dengan label-label nama lain yang ia kenali dari peta besar Castellan. Sebagian kota perbatasan, sebagian titik penyeberangan sungai, sebagian lagi benteng-benteng tua yang bahkan sudah tidak lagi memiliki banyak penduduk.
+
+Tidak hanya Avignon.
+
+Setiap kota yang tersisa di peta kerajaan ini rupanya sudah memiliki versi "pembakarannya" sendiri—sudah diukur, sudah dihitung arah anginnya, sudah ditentukan siapa yang pergi lebih dulu dan bangunan mana yang akan dikorbankan untuk mengubur siapa pun yang datang menyerang.
+
+_Orang-orang ini,_ pikir Neoth pelan, merasakan sesuatu yang dingin sekaligus menakutkan mengendap di dadanya, _sejak awal memang tidak pernah berniat membiarkan tanah mereka direbut dalam keadaan utuh._
 
 ## Bayangan dari Timur
 
