@@ -50,11 +50,11 @@ Di permukaan tanah, neraka yang sesungguhnya baru saja dimulai.
 
 Ketika celah di dinding timur Bastion Ironmaw akhirnya terbuka cukup lebar, sepuluh ribu infanteri Elf menerjang masuk melewati parit yang kini penuh dengan mayat yang saling menumpuk. Di dalam parit itu, tidak ada lagi ruang untuk bertarung dengan anggun.
 
-Di sana, menunggu **Legiun Baja** Castellan. Tidak ada perisai besar atau tombak panjang yang rapi; di jarak sedekat ini, mereka menggenggam **_ji_**—tombak kapak bermata satu dengan belati paruh burung yang melengkung tajam di sisinya—dan busur komposit yang ditembakkan langsung dari jarak satu langkah ke wajah musuh. Bentuk senjatanya masih kasar dan sederhana, warisan alat tani yang ditempa ulang, namun bilah paruh burungnya diciptakan khusus untuk satu tujuan: mengait, merobek zirah, dan mematahkan leher di tengah kekacauan.
+Di sana, menunggu **Legiun ke-14 sampai Legiun ke-20** masing-masing berisi 2500 orang. Legiun yang masih berumur sangat muda. Tidak ada perisai besar atau tombak panjang yang rapi; di jarak sedekat ini, mereka menggenggam tombak kapak bermata satu dengan belati paruh burung yang melengkung tajam di sisinya—dan busur komposit yang ditembakkan langsung dari jarak satu langkah ke wajah musuh. Bentuk senjatanya masih kasar dan sederhana, warisan alat tani yang ditempa ulang, namun bilah paruh burungnya diciptakan khusus untuk satu tujuan: mengait, merobek zirah, dan mematahkan leher di tengah kekacauan.
 
 Seorang perwira Elf yang telah hidup tiga ratus tahun menebas leher dua prajurit Castellan sekaligus dengan pedang kristalnya yang berkilau. Sebelum ia sempat menarik pedangnya kembali, tiga prajurit Castellan lain langsung melompat menerjangnya tanpa memedulikan bilah tajam yang menembus perut mereka sendiri.
 
-Satu orang mengaitkan belati paruh burung pada **_ji_**-nya ke celah zirah ketiak sang Elf dan menariknya jatuh ke lumpur. Orang kedua menahan lengan lawannya dengan seluruh berat tubuh agar tidak bisa bergerak. Orang ketiga menghancurkan helmnya dengan gagang besi berulang kali sampai suara tulang pecah tenggelam oleh dentuman trebuchet di atas kepala mereka.
+Satu orang mengaitkan kapak belatinya ke celah zirah ketiak sang Elf dan menariknya jatuh ke lumpur. Orang kedua menahan lengan lawannya dengan seluruh berat tubuh agar tidak bisa bergerak. Orang ketiga menghancurkan helmnya dengan gagang besi berulang kali sampai suara tulang pecah tenggelam oleh dentuman trebuchet di atas kepala mereka.
 
 Mereka mati dalam hitungan detik. Dan sedetik kemudian, gelombang berikutnya dari kedua belah pihak langsung menginjak-injak tubuh mereka yang masih hangat untuk memperebutkan setengah meter tanah yang sama.
 
